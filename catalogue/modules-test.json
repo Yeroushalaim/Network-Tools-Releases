@@ -11,8 +11,8 @@
       "icone": "Earth",
       "expert": false,
       "fichier": "NetworkTools.Module.LookingGlass.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.LookingGlass_v1.0.0_eebeae63.dll",
-      "sha256": "eebeae634189d5f8364b83a3c42a87a41cc8edd4863b2bc8f88bbceba30bcb65",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.LookingGlass_v1.0.0_b8fbf5eb.dll",
+      "sha256": "b8fbf5ebb2b2bceecb3b355ffbc5168d6c60fccf45b1cea52b7b769b3a18059e",
       "taille": 14336
     },
     {
@@ -25,23 +25,23 @@
       "icone": "ServerNetwork",
       "expert": true,
       "fichier": "NetworkTools.Module.Serveurs.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Serveurs_v1.1.2_1bccba5a.dll",
-      "sha256": "1bccba5aaef16b7339e669ba40c6968e5e064c8af9998e9b71b30b991fe7d11f",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Serveurs_v1.1.2_572b56e4.dll",
+      "sha256": "572b56e443407ae08f0d832ead9dc53560c25dd42e56a41aca5ad0012b52f7d7",
       "taille": 151552
     },
     {
       "id": "Starlink",
       "nom": "Constellations de satellites",
       "description": "Starlink, Amazon Leo, OneWeb, Guowang, Qianfan, Iridium et Inmarsat en temps réel sur un globe ou une carte (pays, villes, statut des satellites), et satellites visibles depuis votre position.",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "socleMinimum": "3.1",
       "socleMaximum": "",
       "icone": "SatelliteUplink",
       "expert": false,
       "fichier": "NetworkTools.Module.Starlink.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Starlink_v1.2.2_39e8ca5e.dll",
-      "sha256": "39e8ca5ee4b472318be652cd9edc8859933be5fdcf5c20701e60911a7fd356c5",
-      "taille": 672256
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Starlink_v1.2.3_a12aae26.dll",
+      "sha256": "a12aae262af57af9c2d36f01bc462915e95e055dd597dce143101e090159d859",
+      "taille": 674816
     },
     {
       "id": "Terminal",
@@ -53,8 +53,8 @@
       "icone": "Console",
       "expert": false,
       "fichier": "NetworkTools.Module.Terminal.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Terminal_v1.1.0_6f82b8f1.dll",
-      "sha256": "6f82b8f1d3e4c8a5577ddd0ce9ae7fe976475797cb67976b290207af3b50ef88",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Terminal_v1.1.0_fc867c68.dll",
+      "sha256": "fc867c681e76f1eab96bccd801479cc2f85c5d7458827f7b437dc5b2d7916cdc",
       "taille": 56832
     },
     {
@@ -67,8 +67,8 @@
       "icone": "SatelliteVariant",
       "expert": false,
       "fichier": "NetworkTools.Module.Vsat.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Vsat_v1.0.0_2a944021.dll",
-      "sha256": "2a9440217f704bf5f5c493e0ab88eda75d6b7ba9557bb100c867a31547314a05",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Vsat_v1.0.0_b0671710.dll",
+      "sha256": "b0671710f209e7be0548dcabfc45f974f25b435363a60f91a2acb7a1193cf519",
       "taille": 54784
     }
   ]
