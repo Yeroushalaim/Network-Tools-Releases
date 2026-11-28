@@ -87,7 +87,7 @@ Les versions estables es publiquen a les **[Releases de Network-Tools-Releases](
 
 L'exe no està signat: en el primer inici, Windows pot mostrar «Windows ha protegit l'ordinador»; feu clic a «Més informació» i després a «Executa igualment».
 
-**Versió 2.4**: carpeta `Network Tools v2.4`, darrera versió 2.4.32 (PowerShell i Windows Forms). Només rep correccions. Executar `Network-Tools.lnk` des de la carpeta.
+**Versió 2.4**: darrera versió 2.4.32 (PowerShell i Windows Forms), conservada a la branca `v2.4.32` del dipòsit privat i publicada a la Release `2.4.32` (ZIP, accés restringit). Només rep correccions. Descomprimir el ZIP, copiar la carpeta `Network Tools` a `C:\Program Files` i executar `Network-Tools.lnk` (la drecera apunta a aquesta carpeta).
 
 Els ajustos, registres i informes són a `C:\ProgramData\Network Tools`, comuns a totes les versions.
 
