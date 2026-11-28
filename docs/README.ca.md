@@ -1,4 +1,4 @@
-<p align="center"><a href="../README.md">Français</a> · <a href="README.es.md">Español</a> · <b>Català</b> · <a href="README.en.md">English</a></p>
+<p align="center"><a href="../README.md">English</a> · <a href="README.fr.md">Français</a> · <a href="README.es.md">Español</a> · <b>Català</b></p>
 
 <p align="center">
   <img src="../logo.png" width="96" alt="Logotip de Network Tools">
