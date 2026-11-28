@@ -8,7 +8,7 @@ Contact: admin-network-tools@alejandro-nicolas.fr
 
 - Update from the tool: checks GitHub for the latest version at startup and on demand (Options › Version), verified download (SHA-256 hash), silent installation then restart. Optional automatic update (off by default), with confirmation. Portable version: link to the download page.
 - Module catalogue (Options › Modules): install, update or uninstall a single module without reinstalling the tool; incompatible modules flagged. Modules are no longer shipped in the installer or the ZIP.
-- New Starlink Constellation module: 3D globe or map in real time (mouse rotation and zoom, borders, country names, capitals and major cities when zooming), satellite status (operational by default, filters), place search, satellites visible from your position (elevation, direction, distance, visibility time).
+- New Satellite constellations module (Satellites tab): Starlink, Amazon Leo, OneWeb, Guowang, Qianfan, Iridium and Inmarsat, each with its own colour; 3D globe or map in real time (mouse rotation and zoom, borders, country names, capitals and major cities when zooming), satellite status (operational by default, filters), place search, satellites visible from your position (elevation, direction, distance, visibility time).
 - Version history on GitHub, in all four languages (Version history button).
 
 ## 3.0.1 "Sparky" — 28/11/2026
