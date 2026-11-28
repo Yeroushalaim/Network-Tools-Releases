@@ -8,7 +8,7 @@ Contacte: admin-network-tools@alejandro-nicolas.fr
 
 - Actualització des de l'eina: cerca de la darrera versió a GitHub en iniciar i a petició (Opcions › Versió), baixada verificada (empremta SHA-256), instal·lació silenciosa i reinici. Actualització automàtica opcional (desactivada per defecte), amb confirmació. Versió portable: enllaç a la pàgina de baixada.
 - Catàleg de mòduls (Opcions › Mòduls): instal·lar, actualitzar o desinstal·lar un mòdul sense reinstal·lar l'eina; mòduls incompatibles indicats. Els mòduls ja no s'inclouen a l'instal·lador ni al ZIP.
-- Nou mòdul Constel·lació Starlink: globus 3D o mapa en temps real (rotació i zoom amb el ratolí, fronteres, noms dels països, capitals i grans ciutats en fer zoom), estat dels satèl·lits (operatius per defecte, filtres), cerca del lloc, satèl·lits visibles des de la vostra posició (elevació, direcció, distància, durada de visibilitat).
+- Nou mòdul Constel·lacions de satèl·lits (pestanya Satèl·lits): Starlink, Amazon Leo, OneWeb, Guowang, Qianfan, Iridium i Inmarsat, cadascuna amb el seu color; globus 3D o mapa en temps real (rotació i zoom amb el ratolí, fronteres, noms dels països, capitals i grans ciutats en fer zoom), estat dels satèl·lits (operatius per defecte, filtres), cerca del lloc, satèl·lits visibles des de la vostra posició (elevació, direcció, distància, durada de visibilitat).
 - Historial de versions a GitHub, en els quatre idiomes (botó Historial de versions).
 
 ## 3.0.1 « Sparky » — 28/11/2026
