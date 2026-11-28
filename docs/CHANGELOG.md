@@ -1,0 +1,632 @@
+<p align="center"><b>Français</b> · <a href="CHANGELOG.es.md">Español</a> · <a href="CHANGELOG.ca.md">Català</a> · <a href="CHANGELOG.en.md">English</a></p>
+
+# Network Tools — Historique des versions
+
+Contact : admin-network-tools@alejandro-nicolas.fr
+
+## 3.1.0 bêta 1 « Sparky » — 28/11/2026
+
+- Mise à jour depuis l'outil : recherche de la dernière version sur GitHub au démarrage et sur demande (Options › Version), téléchargement contrôlé (empreinte SHA-256), installation silencieuse puis relance. Mise à jour automatique au choix (désactivée par défaut), avec confirmation. Version portable : lien vers la page de téléchargement.
+- Catalogue de modules (Options › Modules) : installer, mettre à jour ou désinstaller un module seul, sans réinstaller l'outil ; modules incompatibles signalés. Les modules ne sont plus livrés dans l'installateur ni dans le ZIP.
+- Nouveau module Constellation Starlink : globe 3D ou carte en temps réel (rotation et zoom à la souris, frontières, noms des pays, capitales et grandes villes au zoom), statut des satellites (opérationnels par défaut, filtres), recherche du lieu, satellites visibles depuis votre position (hauteur, direction, distance, durée de visibilité).
+- Historique des versions sur GitHub, dans les quatre langues (bouton Historique des versions).
+
+## 3.0.1 « Sparky » — 28/11/2026
+
+- Installateur : installation dans Program Files, menu Démarrer, raccourci Bureau, mise à jour sur place en gardant les réglages, désinstallation depuis Paramètres › Applications (avec proposition de supprimer les réglages). Version portable (ZIP) toujours disponible.
+- Téléchargement public des versions stables.
+
+## 3.0.0 « Sparky » — 28/11/2026
+
+- Première version stable de la 3.0 (C#, WPF, Material Design).
+
+## 3.0.0 bêta 8 « Sparky » — 28/11/2026
+
+- Test sous charge : barème selon le type de connexion, historique des tests avec suppression, lien Waveform. Fast.com par défaut pour le débit.
+- Modules Serveurs (TFTP, FTP, SFTP, récepteur de traps SNMP, clients SNMP, SCP, TFTP et SFTP) et Terminal (PowerShell), en mode expert.
+- Scan réseau : colonnes alignées, objets connectés (IoT), recherche en ligne des fabricants inconnus en option.
+- Tous les tableaux : copier une cellule, une ligne, tout le tableau ou seulement une commande. Diagnostic MTU : MTU efficace et commande pour la régler.
+- Démarrage toujours sur le Tableau de bord.
+
+## 3.0.0 bêta 7 « Sparky » — 21/11/2026
+
+- Scan réseau : scan rapide par défaut (ping, ARP, fabricant, noms DNS) ; NetBIOS et ports courants en options en haut au milieu ; appareils affichés au fur et à mesure ; lignes à vérifier marquées d'une barre fine à gauche dans la couleur du thème. Direct : interrupteurs marche / arrêt sur les 3 tuiles ; Débit en direct visible avec deux pistes de paquets au moins. Légende des canaux Wi-Fi : nom de la couleur du thème, éléments espacés et centrés. Liens personnels : un seul bouton +. Dialogues : bouton OK toujours plein et lisible, barre de titre au thème.
+- Barre défilante « En bas » : toujours juste au-dessus de la ligne Prêt / Fermer, au démarrage comme après un changement.
+- Canaux Wi-Fi : dans la légende, les mots de couleur sont écrits dans leur couleur.
+- Onglets : contour gris discret sur les onglets inactifs ; petite clé devant les onglets et les fonctions du mode expert (boutons, liens, Options). Mode expert placé en bas de Démarrage et accès, séparé des autres options. Cartes secondaires : vert si connectée, bleu si activée mais déconnectée, sans couleur si désactivée. Barre défilante : bonne place dès le démarrage.
+- Wi-Fi : Connecter active d'abord la carte Wi-Fi si elle est désactivée ; Déconnecter ne touche pas à la carte. Liens personnels toujours en haut de l'onglet Liens utiles. Texte 3 par défaut : FortiGuard Outbreak Alerts, Microsoft Security Response Center, Zataz.
+- Options › Liens utiles en accordéon : seuls les titres des cartes au départ, une seule carte dépliée à la fois, Liens personnels en tête ; petite clé du mode expert, noms lisibles en entier.
+- Réglages : correction d'un défaut qui empêchait parfois l'enregistrement (« TypeInfoResolver »).
+- Barre défilante : texte 3 en 5 lignes au plus (flux RSS ou texte libre), 3 flux par défaut (FortiGuard, Microsoft, Zataz), période « Dernière semaine », message quand un flux n'a rien dans la période ; section des Options compacte, flux modifiés dans une fenêtre.
+- Options › Tableau de bord : actualisation automatique, cartes Trafic en direct, Ping continu et Débit en direct affichables ou masquables (la place libre est reprise), animation de Débit en direct. Lignes des Options plus espacées.
+- Noms conviviaux (repris de la 2.4) : colonne dans le Scan réseau, double-clic ou clic droit « Renommer », export et import Excel au format de la 2.4 dans Données et configuration.
+- Fichiers de l'outil débloqués à chaque démarrage (marque « provenant d'Internet »), bouton dans Données et configuration. Historique 2.4 traduit en catalan et en anglais.
+- Barre défilante : en haut sous les onglets ou en bas au-dessus de l'adresse ; trois textes activables (description du nom de la version, alertes du CERT national CERT-FR / INCIBE-CERT / CISA, texte libre ou flux au choix, FortiGuard, Microsoft, Zataz par défaut), à la suite ou en alternance, dans la langue de l'outil ; arrêt au survol, clic pour lire l'article ; réglages dans Options › Barre défilante, appliqués tout de suite.
+- Onglets : un peu d'espace sous la barre d'onglets, plus de rectangle de sélection dans l'onglet cliqué. Historique des versions aussi en catalan et en anglais.
+- En-tête : bouton Infographie en icône juste avant Options, bouton pour masquer ou afficher la barre de titre Windows juste avant l'épingle.
+- Modules : dans Options › Modules, chaque module a « Ouvrir dans une fenêtre » et la paire Attacher / Détacher ; l'onglet Modules est retiré ; les onglets des modules attachés se déplacent à la souris (Tableau de bord reste le premier), ordre gardé.
+- Réseau et tests : les seuils affichés sont ceux du type de connexion choisi (Auto : type détecté), en lecture seule sauf Personnalisé ; seuils par défaut revus (fibre, ADSL / VDSL, 4G / 5G, Starlink).
+- Champs : texte lisible et petits titres sur le fond réel (fini le rectangle gris).
+- Boutons : Ajouter, Modifier, Redémarrer et Page de test en vert ; Effacer, Arrêter et Redémarrer le spouleur à droite sur la première ligne ; Arrêter du scan en rouge.
+- Tableau de bord : la durée de l'actualisation automatique se règle seulement dans les Options.
+- Direct : boutons Démarrer / Arrêter sur Trafic en direct, Ping continu et Débit en direct (pause gardée) ; Débit en direct sans valeurs en double ; graphique masqué sous 60 px au lieu d'une courbe tassée ; 5 animations au choix pour Débit en direct (Paquets, Courbe, Barres, Jauges, Onde) dans Options › Tableau de bord.
+- Wi-Fi : Connecter et Déconnecter au-dessus de la liste des réseaux. Imprimantes : cartes mieux présentées sous les boutons, Propriétés après Page de test.
+
+## 3.0.0 bêta 6 « Sparky » — 21/11/2026
+
+- Modules : liste du clic sur « Modules » à un seul niveau, au thème (nom du module puis ses deux choix) ; page Modules en grille de 3 colonnes avec la description de chaque module.
+- Boutons des modules : « Ouvrir dans une fenêtre » en vert plein, paire « Attacher comme onglet » (vert) / « Détacher l'onglet » (rouge) selon l'état ; après « Attacher », le nouvel onglet s'affiche ; marque de module alignée sur le nom de l'onglet.
+- Looking Glass devient un module : il s'ouvre dans une fenêtre ou s'attache comme onglet depuis l'onglet Modules.
+- Champs arrondis (zones de texte, listes, mots de passe), comme les cartes et les boutons.
+- Pointage VSAT : recherche de lieu avec choix quand plusieurs lieux portent le même nom, lieu réel affiché pour les coordonnées gardées ; bouton de localisation visible.
+- Pointage VSAT : cartes sur toute la largeur, boussole à droite alignée en haut sur la carte Satellite et de la hauteur des cartes (sous les cartes en fenêtre étroite) ; flèches qui ne cachent plus les graduations, aiguille boussole plus fine.
+- Fenêtre d'un module : centrée sur la fenêtre principale à la première ouverture, puis position et taille gardées.
+
+## 3.0.0 bêta 5 « Sparky » — 21/11/2026
+
+- Graphiques (Trafic, Ping, Surveillance, Débit de la carte) : axe Y gradué à chaque ligne de grille avec l'unité, une valeur sur deux quand la courbe est basse, 0 et le maximum seulement quand elle l'est très peu ; échelle sur des valeurs rondes.
+- Petite fenêtre : Trafic, Ping et Débit en direct se partagent la hauteur restante ; Débit en direct est prioritaire, Trafic et Ping se réduisent jusqu'à leur ligne de titre (valeurs visibles) et retrouvent leur graphique dès qu'il y a la place.
+- Menus du clic droit au thème de l'outil : fond de carte, coins arrondis, ombre légère, icônes dans la couleur dominante.
+- Tableaux : marge à gauche de la première colonne.
+- Barre de progression à place fixe au milieu de la barre du bas ; le texte d'état s'arrête avant elle (complet au survol).
+
+## 3.0.0 bêta 4 « Sparky » — 21/11/2026
+
+- Infographie de l'outil : bouton bleu « Infographie » en bas de la fenêtre, avant l'adresse de contact. Elle s'ouvre dans une fenêtre de l'outil sans barre de titre (bouton Fermer, Échap pour fermer), à la couleur, au thème et dans la langue en cours : onglets, dépannage en 4 étapes, modules, lecture des couleurs, bon à savoir.
+- Imprimer / PDF : impression de l'infographie sur une page (ou PDF avec « Microsoft Print to PDF »).
+- Modules : chaque module fournit sa description et son icône, reprises automatiquement dans l'infographie.
+
+## 3.0.0 bêta 3 « Sparky » — 21/11/2026
+
+- Boutons selon la règle du thème : vert plein pour les actions, rouge plein pour Fermer, Effacer, Arrêter et Déconnecter, choix automatique d'après le verbe ; paires à deux états (Connecter / Déconnecter, Démarrer / Arrêter, Lancer le scan / Arrêter) selon l'état réel.
+- Boîtes de dialogue de l'outil à la place de celles de Windows ; toutes les fenêtres prennent l'icône à jour, les coins arrondis de Windows 11 et l'option sans barre de titre.
+- Choix en pilules lisibles en sombre, interrupteurs plus petits, champs à la hauteur des boutons, onglets sur une seule ligne.
+- Colonnes des tableaux réorganisables, ordre et largeur gardés tout de suite ; « Rétablir les colonnes » au clic droit sur l'en-tête et dans les Options.
+- Tableau de bord : en-tête comme la 2.4 (Analyser, actualisation, dernière analyse à gauche, verdict à droite) ; Trafic et Ping côte à côte, Débit en direct en dessous sur toute la largeur ; titres des cartes entiers ; textes des tuiles sur une ligne avec « … » ; titres des tuiles plus grands ; tuile IP / Passerelle plus claire ; tuiles collées en haut quand la fenêtre est agrandie.
+- Onglet Modules : chaque module s'ouvre dans sa fenêtre ou s'attache comme onglet (deux au plus, petite marque de module, clic droit pour le détacher).
+- Diagnostic : cibles du test de connexion modifiables (Options et clic droit), retour à Gmail par défaut.
+- Wi-Fi : séparateur réglable entre les deux tableaux ; Tests qualité : Démarrer à gauche et champs alignés.
+- Services : Digi sur digimobil.es ; Okta, CrowdStrike et Intune retirés ; catégorie « Microsoft » avec Windows Update ; liste du poste mise à jour une fois au démarrage.
+- Liens utiles : liens modifiables dans chaque carte, carte Liens personnels (export et import), retour aux liens par défaut dans les Options ; carte Consoles retirée.
+- Options : la dernière section ouverte est gardée tant que l'outil est ouvert. Nouvelle adresse de contact : admin-network-tools@alejandro-nicolas.fr.
+
+## 3.0.0 bêta 2 « Sparky » — 21/11/2026
+
+- Barre du bas : texte de l'action en cours à la place de « Prêt » et barre de progression fine à côté ; boutons d'action verts, qui changent de couleur pendant l'action ; Arrêter et Fermer en couleur pleine, même icône partout.
+- Tableaux : colonnes redimensionnables (largeurs gardées), lignes copiables (Ctrl+C, Copier, Copier tout) ; clic droit « Copier » sur les textes affichés ; ligne sélectionnée lisible.
+- Noms des onglets et choix en pilules (thème, langue, couleur, sous-pages) entièrement visibles ; version alignée sur le nom de l'outil ; taille minimale de la fenêtre.
+- Accents corrects dans les résultats des commandes Windows (proxy, Wi-Fi…).
+- Icône de la couleur du thème partout : fenêtres, zone de notification, raccourcis du Bureau et du menu Démarrer.
+- Tableau de bord : résultats posés en bas des tuiles, actualisation automatique réglable dans l'en-tête, carte « Débit en direct » (animation de paquets de la 2.4), rangée du direct qui s'adapte à la hauteur et valeurs en haut au milieu, plus de carte Wi-Fi en double « Désactivée », tuile Ordinateur sans nom répété, position des tuiles détachées gardée.
+- Diagnostic : test de connexion, sécurité du réseau et traceroute affichent leurs résultats (ils restaient bloqués) ; Page de connexion ouvre google.com.
+- Tests qualité : échelle de la surveillance ajustée aux mesures ; commandes sur des lignes fixes, Arrêter à droite ; cartes du débit sur toute la largeur.
+- Wi-Fi, Services, Looking Glass (dates lisibles), Imprimantes (adresse des imprimantes WSD), Liens sur trois colonnes, Outils, Pointage VSAT (alignements, boussole centrée sur la partie gauche).
+- Options : section Modules, menu sans double surlignage, seuils alignés, indications des champs VLAN, option pour masquer la barre de titre Windows (fenêtre principale, Options et tuiles détachées).
+
+## 3.0.0 bêta 1 « Sparky » — 21/11/2026
+
+- Première bêta : tous les onglets de la 2.4.32 sont repris, pour les essais sous Windows.
+- Options › Démarrage et accès : raccourcis « Network Tools 3.0 » sur le Bureau et dans le menu Démarrer (pour tous les utilisateurs), à côté de ceux de la 2.4.
+- Pas encore repris : rapport complet HTML, documents Manuel et Infographie.
+
+## 3.0.0 alpha 10 « Sparky » — 21/11/2026
+
+- Mode expert : interrupteur dans Options › Démarrage et accès, sans phrase secrète. Il affiche les onglets Scan réseau, Réparation et Mots de passe, et les fonctions avancées des autres onglets (liens experts, redémarrage du spouleur, activation du client Telnet, fichier hosts, vidage de la table ARP).
+- Onglet Scan réseau : plages du poste et des VLAN, appareils (nom, MAC, fabricant, type, ports), suivi par rapport au scan précédent, page web, Wake-on-LAN, serveurs DHCP, export HTML.
+- Onglet Réparation : neuf actions de dépannage, chacune confirmée, déroulé affiché et noté au journal.
+- Onglet Mots de passe : identifiants d'usine des principaux constructeurs, filtrables ; un mot de passe contenant « ; » ne décale plus les colonnes.
+- Base complète des fabricants (OUI) livrée avec le programme.
+
+## 3.0.0 alpha 9 « Sparky » — 21/11/2026
+
+- Onglet Imprimantes : une carte par imprimante (connexion TCP/IP, WSD ou USB, adresse, ports 9100 / IPP / web, file d'attente, état), page web, file d'attente, propriétés, page de test.
+- Onglet Looking Glass : routes vues par les collecteurs RIPE RIS pour un domaine, une IP ou un préfixe (IP publique par défaut), liens vers les looking glass publics.
+- Onglet Liens utiles : cartes de liens en grille adaptative.
+- Onglet Outils : SSH / Telnet avec hôtes enregistrés (mots de passe chiffrés, plink), fabricant d'une adresse MAC (base IEEE), équipements du site, mots de passe, dossiers, Wireshark, calculatrice de sous-réseaux, comparateur de fichiers (WinMerge ou intégré), contact.
+
+## 3.0.0 alpha 8 « Sparky » — 20/11/2026
+
+- Position, taille et état des fenêtres gardés d'une session à l'autre : fenêtre principale, Options, tuiles détachées du Tableau de bord et éditeur des services (correction d'un défaut de la 2.4.32 : une tuile rattachée perdait sa géométrie).
+- Tests qualité : sous-page Surveillance (une ou deux cibles chaque seconde, courbes avec seuils du profil, moyenne, gigue, pertes, durée de 1 à 60 min ou continue).
+- Tests qualité : sous-page Débit et aptitudes (speedtest de 5 à 50 Mo avec latence, débit de la carte en temps réel, aptitudes Teams et Zoom).
+- Tests qualité : sous-page Commandes (ping, traceroute, DNS, port TCP, table ARP, ports en écoute, DHCP, routes, hosts, certificat HTTPS).
+- Onglet Wi-Fi : état de la carte et du réseau, réseaux voisins, occupation des canaux et canaux conseillés, connexion au réseau enregistré choisi, déconnexion, rapport Wi-Fi de Windows, accès à la localisation.
+
+## 3.0.0 alpha 7 « Sparky » — 20/11/2026
+
+- Onglet Diagnostic repris de la 2.4 : test de connexion guidé (carte, adresse IP, passerelle, DNS, Internet, qualité, Gmail), MTU, heure (NTP), proxy, indicateur Windows, sécurité du réseau, ping et traceroute vers 8.8.8.8, page de connexion.
+- Onglet Services repris de la 2.4 : test des services et éditeur (activer ou couper, ajouter, supprimer), enregistré dans Config\Services.json.
+- Options › Données et configuration : éditeur des services testés.
+- Liste d'origine avec un drapeau Supprimable par catégorie. Un fichier illisible est mis de côté, jamais écrasé.
+- Fenêtres détachées : plus d'entrée dans la barre des tâches, rattachées à la fenêtre principale.
+
+## 3.0.0 alpha 6 « Sparky » — 20/11/2026
+
+- Premier module : Pointage VSAT (fichier NetworkTools.Module.Vsat.dll dans le dossier Modules ; sans lui, l'onglet et ses options n'apparaissent pas).
+- Pointage : satellite, position de l'antenne (ma position, recherche d'une ville ou de coordonnées, sites enregistrés), déclinaison magnétique WMM2025, azimut vrai et magnétique, élévation, inclinaison du LNB, boussole.
+- Options › Pointage VSAT : sites enregistrés, partagés avec la version 2.4.
+
+## 3.0.0 alpha 5 « Sparky » — 20/11/2026
+
+- Révision et restructuration du code, sans changement à l'écran : interface commune (partagée avec les modules), mesures découpées par sujet, analyse du Tableau de bord séparée de l'affichage, une partie des Options par fichier, noms des réglages regroupés.
+- Fiabilité : erreurs des actions en arrière-plan notées au journal ; tests automatiques et vérification des traductions à chaque compilation.
+
+## 3.0.0 alpha 4 « Sparky » — 20/11/2026
+
+- Options › Réseau et tests : type de connexion, profil personnalisé (nom et seuils), carte analysée, fournisseur du test de débit (Cloudflare ou LibreSpeed), actualisation automatique du Tableau de bord.
+- Options › VLAN et plages réseau : liste nom + plage (avec des exemples neutres) ; le VLAN du poste s'affiche dans la tuile IP / Passerelle.
+- Options › Données et configuration : export et import de la configuration (fichier .json).
+- Options › Version : bouton « Historique des versions » à côté de « Connaître Sparky ».
+
+## 3.0.0 alpha 3 « Sparky » — 20/11/2026
+
+- Tableau de bord : trafic en direct et ping continu (courbes), détachables dans une fenêtre épinglable.
+- Interrupteurs des tuiles : connexion Wi-Fi, activation des cartes, client VPN ; cartes désactivées affichées.
+- Pictogrammes dessinés Wi-Fi et VPN ; info-bulle de l'icône près de l'horloge (débits et ping continu).
+
+## 3.0.0 alpha 2 « Sparky » — 20/11/2026
+
+- Tableau de bord : tuiles de la 2.4 dans le même ordre, couleurs d'état, verdict, analyse complète et légère, mesures réécrites en C#.
+- Options : « Buy me a coffee » sous la navigation, au-dessus de Fermer.
+
+## 3.0.0 alpha 1 « Sparky » — 20/11/2026
+
+- Refonte en C# (.NET 8, WPF, Material Design) : socle, onglets, Options, zone de notification, modules.
+
+## 2.4.32 « Sparky » — 20/11/2026
+
+- Historique des versions : le titre de la page prend la couleur complémentaire du thème et le numéro de version la couleur du thème ; dans la tuile de présentation, « Sparky : » reprend la couleur du texte.
+
+## 2.4.31 « Sparky » — 20/11/2026
+
+- Options : « Buy me a coffee » passe dans la barre du bas, à gauche, à la hauteur du bouton Fermer.
+- Options › Version : « Connaître Sparky » et « Historique des versions » côte à côte, alignés à gauche.
+
+## 2.4.30 « Sparky » — 20/11/2026
+
+- Options › Version : « Connaître Sparky » sur sa propre ligne ; sur la ligne du bas, « Buy me a coffee » à gauche et « Historique des versions » à droite.
+
+## 2.4.29 « Sparky » — 20/11/2026
+
+- Historique des versions : la tuile de présentation du nom de version est encadrée de la couleur du thème sur un fond teinté, et son titre prend la couleur complémentaire (bleu pour l'orange, framboise pour le vert, vert pour la framboise, orange pour le bleu), lisible en thème clair comme en sombre.
+
+## 2.4.28 « Sparky » — 20/11/2026
+
+- Historique des versions : une première tuile présente le nom de la version (« Sparky : … ») avec le lien vers ses photos ; la dernière version porte la mention « (actuelle) ».
+
+## 2.4.27 « Sparky » — 20/11/2026
+
+- Tuiles : « Latence · Gigue · Pertes » et « IP / Passerelle » échangent leurs places.
+
+## 2.4.26 « Sparky » — 20/11/2026
+
+- Tuiles : « Profil et Seuils à surveiller » passe en tête de la troisième rangée, avant « IP / Passerelle ».
+
+## 2.4.25 « Sparky » — 20/11/2026
+
+- Info-bulle de l'icône près de l'horloge : la ligne du ping continu est alignée à gauche comme les autres (pictogramme retiré).
+
+## 2.4.24 « Sparky » — 20/11/2026
+
+- Tuile VPN : grise quand le client VPN est fermé (comme la tuile Signal Wi-Fi non connectée), jaune quand il est ouvert sans être connecté, verte quand le tunnel est actif.
+- Tuiles : « Profil et Seuils à surveiller » passe avant la tuile VPN.
+- Options › Version : le bouton « Écrire à l'admin » est remplacé par un bouton jaune « Buy me a coffee » ; le titre de la carte ne se coupe plus.
+
+## 2.4.23 « Sparky » — 20/11/2026
+
+- Démarrage : les couleurs et les pictogrammes de la dernière analyse s'affichent tout de suite, en attendant la nouvelle.
+- Tuile Signal Wi-Fi : son interrupteur connecte ou déconnecte le Wi-Fi (grisé quand la carte est désactivée).
+- Tuiles de cartes : leur interrupteur active ou désactive la carte ; titre « Carte secondaire », ou « Carte Wi-Fi », « Carte Ethernet »… dès trois cartes ; l'état (connectée, déconnectée, désactivée) passe en tête de la première ligne.
+- Rattacher le ping continu ou le trafic en direct : plus de barre de défilement, le trafic en direct reprend toute la place libre.
+
+## 2.4.22 « Sparky » — 20/11/2026
+
+- Tuile Signal Wi-Fi : un seul interrupteur, sans texte, pour activer ou désactiver la carte Wi-Fi (la connexion se fait depuis la tuile de la carte).
+- Ping continu détaché : le titre est aligné sur les boutons.
+- Ping continu rattaché : la tuile reprend la pleine hauteur si la place le permet, sinon la demi-hauteur.
+
+## 2.4.21 « Sparky » — 20/11/2026
+
+- Tuile Signal Wi-Fi : une carte désactivée est bien reconnue ; l'interrupteur de la carte suit son état réel et la réactive. « ON / OFF » est écrit plus grand.
+- Tuile VPN : un seul interrupteur, sans texte, pour démarrer ou fermer le client VPN.
+- Pictogrammes : traits plus nets.
+- Ping continu détaché : seulement le titre et les boutons ; la courbe prend toute la place.
+- Zone de notification : « Lancer le ping continu » / « Arrêter le ping continu » dans le menu de l'icône ; l'info-bulle suit le résultat.
+- Trafic en direct : débits écrits un peu plus gros dans le Tableau de bord.
+- Libellés « Ping continu », « Carte », « Cible », « Connexion » et « Rafraîchissement auto » alignés sur leurs champs.
+
+## 2.4.20 « Sparky » — 20/11/2026
+
+- Tuile Signal Wi-Fi : la carte Wi-Fi est trouvée même quand Windows ne la classe pas comme carte physique ; ses deux interrupteurs et ses pictogrammes apparaissent.
+- Tuiles : interrupteurs éteints ou grisés et bouton Éditer lisibles sur tous les fonds, y compris jaunes et orangés.
+- Après un changement de thème, de couleur ou de langue, les couleurs et les pictogrammes des tuiles s'affichent tout de suite.
+- Options : « Écrire à Yerou » devient « Écrire à l'admin ».
+- Ping continu détaché : la fenêtre garde toujours assez de hauteur pour voir la courbe.
+- Boutons à icône seule : icône bien centrée.
+- Nouveau bouton Épingler (punaise) à gauche d'Options : garde la fenêtre principale au premier plan.
+
+## 2.4.19 « Sparky » — 20/11/2026
+
+- Options : la fenêtre s'ouvre sans délai.
+- Démarrage avec Windows : l'outil démarre caché, seulement dans la zone de notification.
+- Les onglets Scan réseau, Réparation et Mots de passe sont rangés à droite de la barre d'onglets.
+- Tuile Profil et seuils : le bouton Éditer garde sa petite taille dans toutes les langues et reste lisible en thème clair.
+- Tuile Signal Wi-Fi : deux interrupteurs, la carte (ON / OFF) puis la connexion ; pictogrammes « carte désactivée » et « non connecté ».
+- Tuile VPN : deux interrupteurs, le client (ON / OFF, démarrer ou fermer l'application) puis le tunnel (connecter ou déconnecter) ; pictogramme bouclier pour chaque état. Un seul client : MEGA VPN s'il est installé, sinon le client trouvé. NordVPN est piloté directement ; pour les autres, connecter ouvre la fenêtre du client et déconnecter coupe un instant la carte du tunnel.
+- Ces quatre interrupteurs sont visibles dès l'ouverture, dans leur état réel, dans tous les thèmes, couleurs et langues.
+- Fenêtres détachées : plus de barre en haut ; Épingler et Rattacher sont dans la tuile, à la place du bouton pour détacher.
+
+## 2.4.18 « Sparky » — 20/11/2026
+
+- Mise à jour : le dossier du programme peut de nouveau être supprimé ou remplacé après la fermeture de l'outil. Une application lancée par l'outil (l'application VPN par exemple) gardait le dossier Scripts ouvert tant qu'elle tournait.
+- Fermeture : avec le bouton Fermer ou « Quitter » de l'icône, les tests en arrière-plan sont arrêtés et PowerShell se termine complètement. La croix garde le comportement choisi dans les Options.
+- Options, Raccourcis : interrupteur « Démarrer avec Windows (session de l'utilisateur) », sans demande de confirmation de Windows à l'ouverture de session.
+
+## 2.4.17 « Sparky » — 20/11/2026
+
+- Zone de notification : l'info-bulle de l'icône affiche bien le nom, les débits et le ping continu (elle montrait « System.Collections.Hashtable »).
+- Tableau de bord : la sélection du texte des tuiles est retirée.
+- Tuiles : interrupteurs et boutons à la même distance du bord droit que du bord haut ; le bouton Éditer n'est plus coupé.
+- Ping continu et Trafic en direct : boutons pour détacher identiques. Fenêtres détachées : deux petits boutons à droite, Épingler au premier plan puis Rattacher, et une taille minimale où rien n'est coupé.
+- Ping continu : quand la largeur manque, les boutons restent sur la ligne du titre et la carte, la cible et l'interrupteur de réduction passent sur la seconde ligne.
+- Ping continu : deux tailles seulement. Faute de place en hauteur, la tuile passe en demi-hauteur, puis disparaît s'il ne reste même plus la place de la moitié.
+- Trafic en direct : quand la largeur manque, les libellés des débits puis le nom de la carte disparaissent au lieu de se chevaucher.
+
+## 2.4.16 « Sparky » — 20/11/2026
+
+- Tuiles de cartes : la carte du VPN n'y apparaît plus du tout, ni connectée ni désactivée.
+- Tuile VPN : l'interrupteur est sur la bonne position dès l'ouverture de l'outil.
+- Les boutons Actualiser des tuiles sont retirés ; un clic sur la tuile Débit relance de nouveau la mesure. Le bouton Éditer de la tuile Profil est plus petit.
+- Pictogrammes : plus petits, à la hauteur des deux lignes de résultat ; la ligne du titre reste libre pour les interrupteurs et boutons.
+- Zone de notification : l'icône de l'outil est toujours présente ; son info-bulle donne les débits descendant et montant en temps réel, et le résultat du ping continu s'il tourne.
+- Historique des versions : présenté en page HTML aux couleurs de l'outil ; bouton dans la carte Version des Options.
+- Tableau de bord : on peut sélectionner le texte d'une tuile en glissant la souris sur ses lignes, puis le copier (clic droit ou Ctrl+C).
+- Ping continu : interrupteur après la cible pour réduire la tuile de moitié en hauteur.
+- Ping continu et Trafic en direct : bouton pour détacher la tuile dans sa propre fenêtre, épinglable au premier plan ; fermer la fenêtre remet la tuile à sa place.
+
+## 2.4.15 « Sparky » — 20/11/2026
+
+- Le premier onglet s'appelle maintenant « Tableau de bord ».
+- Tuiles Internet, Débit Internet, Latence, IP / Passerelle et DNS : petit bouton Actualiser en haut à droite, qui ne remet à jour que cette tuile. Le clic sur la tuile Débit ne relance plus la mesure.
+- Tuile Profil et seuils à surveiller : bouton Éditer en haut à droite à la place du clic sur la tuile ; la tuile prend la couleur des dernières mesures comparées aux seuils.
+- Tuile Signal Wi-Fi : interrupteur pour se connecter au dernier réseau utilisé (ou au premier réseau enregistré) et pour se déconnecter.
+- Tuile VPN : l'interrupteur suit l'état réel du VPN ; l'éteindre déconnecte le VPN.
+- Tuiles de cartes : la carte du VPN n'y apparaît plus (elle a sa tuile) ; le mot « Adapter » est retiré des noms de cartes.
+- Onglet Services : la liste des services et l'état du VPN s'affichent dès l'arrivée sur l'onglet, avant tout test.
+- Pointage VSAT : la boussole n'apparaît plus d'abord en petit en haut à gauche.
+- Champs et listes : le contour se colore au survol (ou liste ouverte) seulement, et ne reste plus coloré après avoir quitté le champ.
+- Ping continu : graduations 5 et 15 ajoutées ; le texte « Moyenne » est placé plus à droite.
+
+## 2.4.14 « Sparky » — 20/11/2026
+
+- Services : la liste ne se vide plus et le test ne plante plus (« Impossible de convertir System.Object[] en System.Int32 »). La liste enregistrée est relue service par service ; un fichier inutilisable est mis de côté et la liste d'origine reprend. Une erreur pendant le test est signalée sans fenêtre d'exception.
+- Résumé : pictogramme d'état à droite des tuiles Signal Wi-Fi (barres, cadenas si le réseau est sécurisé), Internet (globe ✓ / ✕), Débit Internet (compteur), Latence (onde), IP / Passerelle (poste relié à la passerelle) et DNS (loupe sur un globe). Il prend la couleur du texte de la tuile ; les textes sont raccourcis de sa largeur.
+- Scan du réseau : la comparaison avec le scan précédent relit correctement le fichier enregistré.
+
+## 2.4.13 « Sparky » — 18/11/2026
+
+- Trafic en direct : l'animation est maintenant dessinée par l'interface elle-même. Sur son propre fil, elle bloquait le rapport complet dès sa première étape. Elle peut marquer de courtes pauses pendant les étapes lourdes d'un rapport, mais ne bloque plus rien.
+- Trafic en direct : style fin, une piste tous les 12 pixels en trait d'un pixel, paquets fins avec halo ; densité et vitesse selon une courbe exponentielle sur 0 à 1 Gb/s, qui donne l'essentiel de la plage aux débits de 0 à 50 Mb/s ; au moins 2 paquets visibles par rangée libre, même sans trafic.
+- Trafic en direct : l'animation démarre dès l'ouverture, sans attendre une actualisation, et trouve seule la carte qui porte la connexion.
+- Les listes modifiables (cible du ping, par exemple) ont le même contour que les autres listes : coloré au survol, quand elles ont la main ou sont ouvertes, avec la flèche de la même couleur.
+
+## 2.4.12 « Sparky » — 18/11/2026
+
+- Rapport complet : de nouveau possible. Depuis la 2.4.7, le logo qui tournait sur son propre fil bloquait le rapport dès son démarrage, jusqu'à la fermeture de la fenêtre. Le logo est maintenant fixe ; l'animation peut être réactivée par une variable en tête du script (LogoAnime).
+- Rapport complet : seul le rapport HTML est produit, le fichier Excel ne l'est plus.
+- Rapport complet : fermer la fenêtre arrête proprement un rapport en cours, au lieu de le laisser se terminer sans interface. Chaque étape est notée dans le journal.
+- Trafic en direct : le liseré gris en haut et à gauche est supprimé, les quatre coins sont arrondis. Une variable en tête du script (AnimTrafic) permet de couper l'animation.
+
+## 2.4.11 « Sparky » — 18/11/2026
+
+- Résumé : les tuiles des cartes ne se retrouvent plus en bas de la grille, sous l'animation, à l'ouverture de l'outil. L'ordre des tuiles est vérifié à chaque mise en page et rétabli aussitôt s'il a été dérangé ; une tuile de carte inutile est masquée sur place au lieu d'être retirée de la grille.
+- Résumé : le « s » après la case du rafraîchissement automatique est retiré.
+- Trafic en direct : débits un peu plus grands et plus lisibles, toujours en police fine ; pistes plus visibles en thème sombre ; le liseré clair en haut et à gauche est supprimé.
+
+## 2.4.10 « Sparky » — 18/11/2026
+
+- Cartes : activer ou désactiver une carte ne bloque plus l'outil. Windows peut mettre plusieurs minutes à réactiver certaines cartes USB ; pendant ce temps, une actualisation ou un rapport lancé restait figé. L'opération tourne maintenant à part : la tuile affiche « Activation en cours… », puis « Windows ne répond pas encore pour cette carte… » au-delà de 30 secondes ; l'attente s'arrête au bout de 5 minutes.
+- Une analyse ne démarre plus à l'intérieur d'une autre : Actualiser et le rapport complet attendent la fin de l'analyse ou de l'opération en cours, avec un message.
+- Le Résumé s'actualise de lui-même deux secondes après un changement du réseau (carte connectée ou déconnectée, Wi-Fi reconnectée, câble débranché).
+- Après la désactivation de la carte active, la tuile affiche « Recherche d'une autre connexion… » pendant 30 secondes, le temps que Windows bascule sur une autre carte.
+- Logo : l'éclatement et la reformation s'affichent enfin (l'image était passée sous une forme refusée par la fonction de dessin).
+- Cartes : une même carte ne peut plus apparaître dans deux tuiles.
+- Trafic en direct : nouveau style, celui des tuiles (fond, coins, titre avec le nom de la carte), pistes arrondies, paquets en gélule avec halo ; descente dans la couleur dominante, montée dans une couleur secondaire ; débits en petit, en police fine, au-dessus de leur piste ; rien ne circule sans carte active.
+
+## 2.4.9 « Sparky » — 18/11/2026
+
+- Résumé : animation du trafic dans l'espace libre sous les tuiles, sur la largeur des quatre colonnes et toute la hauteur restante. Des paquets circulent sur des câbles, à l'aller (descendant) et au retour (montant) ; leur nombre et leur vitesse suivent le débit réel de la carte active, affiché à côté. Le nombre de câbles suit la hauteur de la fenêtre ; la zone disparaît s'il reste moins de place qu'une tuile. L'animation tourne sur son propre fil d'exécution et reste fluide pendant les analyses.
+- Cartes : désactiver la carte qui porte la connexion demande d'abord confirmation (Oui / Non).
+- Cartes : sans carte active, la tuile affiche « Aucune carte active · Internet coupé » et les cartes désactivées passent juste à côté, pour pouvoir les réactiver. À état égal, l'Ethernet passe avant la Wi-Fi.
+- Cartes : une tuile de carte devenue inutile n'est plus laissée vide dans la grille.
+- Journal : liste des cartes vues, retenues ou écartées avec la raison, notée quand elle change.
+- Résumé : le « s » du rafraîchissement automatique est réaligné et l'interrupteur resserré.
+
+## 2.4.8 « Sparky » — 18/11/2026
+
+- Cartes réseau : basculer l'interrupteur d'une carte ne déclenche plus de boucle. Pendant l'opération, l'interrupteur était recréé sur « activé » par le rafraîchissement, puis remis sur l'état réel en relançant l'opération : il clignotait et la carte était activée puis désactivée à répétition. L'interrupteur est maintenant grisé pendant l'opération, une seule opération est possible à la fois, l'analyse automatique attend, et l'état réel est relu une fois à la fin, sans relancer quoi que ce soit.
+- Désactiver la carte active l'indique tout de suite (« Aucune carte active ») jusqu'à ce que l'analyse trouve la carte qui prend le relais.
+
+## 2.4.7 « Sparky » — 18/11/2026
+
+- Logo : l'éclatement au début d'une analyse ou d'un rapport et la reformation à la fin s'affichent de nouveau. Une fonction de dessin était demandée sous une forme qui n'existe pas : chaque image échouait et le logo restait un carré vide.
+- Logo : pendant une analyse ou un rapport, les trois points tournent sur leur propre fil d'exécution. La rotation reste fluide même quand l'interface est occupée par le travail.
+- Ping continu : Entrée, ou le choix d'une cible dans la liste, lance le ping. Un ping en cours redémarre sur la nouvelle cible au lieu de s'arrêter.
+
+## 2.4.6 « Sparky » — 18/11/2026
+
+- Ping continu : la cible se choisit dans la liste ou se tape à la main, adresse IP ou nom d'hôte, puis Entrée. La forme est vérifiée et un nom doit se résoudre avant d'être accepté ; sinon la cible précédente revient et la raison s'affiche dans la barre d'état. Une cible acceptée passe en tête de la liste et y reste, huit adresses au plus. Les adresses ajoutées à la main portent une croix qui les retire de la liste ; 8.8.8.8, 1.1.1.1 et la passerelle restent toujours proposées. La liste des Options suit les mêmes changements.
+- Résumé : le libellé « Rafraîchissement auto » est placé devant l'interrupteur.
+
+## 2.4.5 « Sparky » — 18/11/2026
+
+- Résumé : rafraîchissement automatique réglable sur la ligne d'en-tête, à droite de Seuils personnalisés : un interrupteur « Auto » et l'intervalle en secondes, de 15 à 3600 (une heure), 120 par défaut, activé par défaut. L'analyse ne repart que si le Résumé est affiché et qu'aucune analyse ni aucun rapport n'est en cours ; au retour sur l'onglet, elle repart aussitôt si l'intervalle est déjà dépassé. Le réglage est conservé. Il remplace la relance au retour après dix secondes de la 2.4.1. Le ping continu n'est pas touché.
+- Les info-bulles sont dessinées aux couleurs du thème, sur plusieurs lignes, au lieu de la bulle jaune de Windows.
+- À la fin du rapport complet, c'est le rapport HTML qui s'ouvre ; le fichier Excel reste dans le dossier Rapports.
+
+## 2.4.4 « Sparky » — 18/11/2026
+
+- Hôtes SSH : les hôtes enregistrés sont de nouveau relus au lancement. Dès deux hôtes, la lecture du fichier échouait en bloc : l'outil démarrait sans hôtes, redemandait le mot de passe, et le premier enregistrement suivant écrasait le fichier. Les fiches sont désormais lues une à une, une fiche abîmée est seulement ignorée, et un fichier illisible est mis de côté avant toute réécriture.
+- Onglet Wi-Fi : la liste et le graphique des canaux se partagent l'onglet à moitié. La correction de la 2.4.3 réduisait la liste à sa largeur minimale ; le partage est maintenant réappliqué à chaque changement de taille, tant que le séparateur n'a pas été déplacé à la main.
+- Listes déroulantes en thème sombre : les coins ne laissent plus voir la bordure et la case de flèche gris clair que Windows dessine sous la liste.
+- Après un changement de thème, de langue ou de couleur, les minuteurs de l'interface précédente sont arrêtés. Ils pouvaient encore se déclencher sur la nouvelle et produire des erreurs dans le journal.
+- Options : le paragraphe sur Yerou est retiré ; celui de Sparky le remplace.
+- Résumé : la pastille d'état, en haut, et le bouton Fermer, en bas, s'arrêtent au bord droit des tuiles au lieu du bord de la fenêtre.
+- Rapport complet : un rapport HTML est créé à côté du rapport Excel, avec les mêmes feuilles, un sommaire, un filtre des lignes et les couleurs de l'outil ; il s'ouvre dans n'importe quel navigateur, en clair ou en sombre selon le navigateur.
+
+## 2.4.3 « Sparky » — 18/11/2026
+
+- Listes déroulantes : les deux coins droits sont arrondis comme les gauches. La case de la flèche était remplie par un rectangle qui allait jusqu'au bord et recouvrait l'arrondi ; le défaut ne se voyait presque pas sur le fond de l'interface, mais nettement sur une tuile colorée. La correction vaut pour toutes les listes de l'outil.
+- Boutons pleins : la couleur du texte est choisie pour chaque bouton, entre blanc et presque noir, selon le meilleur contraste avec sa couleur. Une couleur de texte unique, prévue pour la couleur dominante, rendait illisibles Arrêter et Lancer dans deux couleurs dominantes sur quatre, en thème sombre comme en thème clair. Ces boutons font désormais partie du contrôle automatique des contrastes.
+- Onglet Mots de passe : les noms de la colonne Marque sont en bleu.
+- Onglet Wi-Fi : le graphique des canaux occupe bien la moitié de l'onglet à l'ouverture. Le partage était calculé au démarrage, quand l'onglet encore masqué n'avait pas sa largeur définitive, puis considéré comme fait. Il est désormais appliqué au premier affichage de l'onglet ; il en va de même pour tous les séparateurs.
+- L'onglet Imprimantes est placé juste après l'onglet Wi-Fi.
+
+## 2.4.2 « Sparky » — 18/11/2026
+
+- La grille du Résumé est juste dès l'ouverture, après un changement de thème ou de langue et après Actualiser. Le calcul des largeurs ne donnait la largeur partagée qu'aux tuiles de cartes déjà posées dans la grille : celles créées juste avant recevaient une colonne entière, et la troisième carte passait à la ligne. Un garde censé éviter les recalculs inutiles bloquait ensuite toute correction ; il est supprimé.
+- Les résultats enregistrés par une version antérieure, qui n'indiquent pas leur langue, sont écartés comme ceux d'une autre langue. Ils affichaient encore l'anglais après un retour au français.
+- Après un changement de langue, la liste des cartes du ping continu est reconstruite (« Automatique (route par défaut) » restait en français), le bouton Options est traduit, et le pays de la tuile VPN est donné dans la langue de l'outil avec son code, « Espagne (ES) », au lieu de la langue de Windows.
+- Tuile du ping continu : les boutons Lancer, Pause et Arrêter sont posés directement dans la tuile et centrés sur le même axe que le titre, les libellés et les listes. Rangés dans un conteneur, ils recevaient de la mise en forme générale une marge haute qui les plaçait six pixels plus bas. La position de chaque élément de la ligne est notée dans le journal.
+- Onglet Services : un bouton Éditer, à droite et centré sur la ligne, ouvre une fenêtre où chaque service a son interrupteur, chaque catégorie aussi. Un service coupé n'est plus testé et disparaît des résultats, mais reste dans la liste. On peut ajouter un service à la main ; seuls ceux-là, et ceux des catégories CrowdStrike et Intune, peuvent être supprimés. Le même éditeur s'ouvre depuis les Options.
+- Onglet Services : l'état du VPN est donné quel que soit le VPN installé, comme sur le Résumé. Le libellé ne parlait que de FortiClient.
+- Les fenêtres secondaires portent toutes l'icône de l'outil et n'apparaissent plus comme une application à part dans la barre des tâches. Cinq d'entre elles en étaient dépourvues, dont les profils Wi-Fi enregistrés ; deux n'avaient pas la barre de titre sombre et la fenêtre de clé Wi-Fi ne suivait pas les couleurs du thème.
+- Commandes : Lancer et Arrêter forment un bloc et passent à la ligne ensemble quand la fenêtre est réduite, Lancer toujours devant.
+
+## 2.4.1 « Sparky » — 18/11/2026
+
+- Les dossiers suivent une nomenclature commune à tous les outils : « Network Tools », avec une espace et sans trait d'union, dans Program Files comme dans ProgramData. Au premier lancement, le contenu de l'ancien dossier de données est repris tel quel — réglages, hôtes enregistrés, seuils, journaux et rapports — sans que l'ancien soit supprimé. Le nom affiché dans la fenêtre, les journaux et les rapports suit la même écriture.
+- Au retour sur le premier onglet, l'analyse repart en arrière-plan pour que les valeurs et les couleurs soient à jour. Elle ne part que si la précédente remonte à plus de dix secondes : un aller-retour rapide entre onglets ne déclenche rien. Le ping continu n'est pas interrompu.
+- Les résultats enregistrés sont écartés après un changement de langue. Ils gardaient les textes dans la langue où ils avaient été produits : l'écran restait en anglais après un retour au français.
+- Le Bluetooth passe toujours derrière les cartes Ethernet et Wi-Fi, quel que soit son état.
+- La hauteur des tuiles ne change plus avec la largeur de la fenêtre. Chaque ligne de résultat tient sur une seule ligne et ce qui dépasse est coupé par des points de suspension. Les lignes s'enroulaient jusqu'à trois lignes : les tuiles grandissaient à la réduction, et celles à une seule ligne de texte se retrouvaient creusées d'un vide au milieu.
+- La mention « (Personal Area Network) » est retirée de la description des cartes : elle n'apprend rien et occupe toute la ligne.
+- Le titre de la tuile du ping est ramené à « Ping continu », sans la cible, qui figure déjà dans son sélecteur.
+- La tuile du ping repasse correctement sur deux lignes quand la fenêtre est réduite. La largeur du bandeau de boutons servait au calcul alors qu'elle n'est pas encore connue à ce moment : elle est désormais déduite des boutons eux-mêmes.
+- Les largeurs de tuiles sont recalculées à chaque retour sur le premier onglet, et non plus seulement lors d'un redimensionnement : il n'est plus nécessaire d'étirer la fenêtre pour que la grille se mette en place.
+- Options : la carte de version présente Sparky, et un bouton « Connaître Sparky » ouvre le site où figurent ses photos, à côté du bouton d'envoi de courriel.
+
+## 2.4.0 « Sparky » — 18/11/2026
+
+Cette version porte le nom de Sparky, le fidèle chien de Yerou, dont les photos sont visibles sur www.arantxa.fr.
+- Seules les cartes réseau physiques sont affichées. Les cartes masquées et les adaptateurs virtuels posés par un VPN, un hyperviseur ou le Wi-Fi Direct sont écartés sur trois critères lus dans le registre : carte masquée, point de terminaison virtuel, instance purement logicielle. Les adaptateurs virtuels continuent de servir, mais à la seule détection du VPN.
+- Le nom et le modèle des cartes sont donnés en entier, et seul ce qui dépasse est coupé par des points de suspension. Le texte raccourci à trois cartes est abandonné : il retirait l'information utile.
+- La carte active prend la couleur verte de son état, comme les autres tuiles de cartes. Elle était la seule tuile sans couleur de la première ligne, alors qu'elle porte l'information la plus importante.
+- Le bouton de défilement ne change plus que la dernière tuile de carte. La deuxième reste fixe sur la carte suivante dans l'ordre de priorité, et son infobulle indique quelle carte est affichée et combien il y en a. Le bouton lui-même est redessiné à la hauteur du commutateur et se détache de son fond.
+- Tuile du ping continu refaite. Titre, sélecteurs et boutons tiennent sur une seule ligne, et repassent sur deux lignes quand la largeur ne suffit pas. Les résultats sont tracés en haut du graphique, sur une ligne et en petits caractères. La courbe occupe tout le reste et porte désormais des graduations en abscisse, en secondes écoulées.
+- Barre d'analyse centrée entre les boutons de gauche et la pastille d'état, au lieu d'être collée au dernier bouton.
+- Les animations du logo et de la barre d'avancement suivent le temps écoulé et non le nombre de battements du minuteur. Pendant la génération d'un rapport, les battements s'espacent puis se rattrapent en rafale : l'animation ralentissait puis accélérait. Elle garde maintenant son allure.
+- Le graphique des signaux Wi-Fi occupe la moitié de l'onglet dès l'ouverture. Une position enregistrée par le passé est oubliée une fois pour toutes.
+- Connexion SSH automatique lorsque plink, livré avec PuTTY, est installé : le mot de passe enregistré lui est transmis par un fichier supprimé aussitôt, et non par la ligne de commande, qui serait lisible par tout programme listant les processus. Sans plink, le client SSH de Windows n'accepte aucun mot de passe en paramètre : l'outil le dit clairement et le copie dans le presse-papiers pour trente secondes.
+- Wireshark : un bouton télécharge la dernière version publiée, à gauche du bouton d'ouverture. L'adresse est permanente, il n'y a aucun numéro de version à tenir à jour.
+- Trente nouveaux services testés : Google et Gmail (web, IMAP, SMTP), Drive, Agenda, Photos, Meet, YouTube, Play et les comptes ; DNS Google sous DNS Cloudflare ; Call of Duty et The Division 2 ; MEGA, stockage et VPN ; Digi Espagne, fibre et mobile ; Dropbox et Box ; Claude ; WhatsApp ; Free TV et Canal+.
+- Contraste des titres de tuiles corrigé. En thème clair il tombait sous le seuil de lisibilité sur les quatre couleurs dominantes : les titres y étaient délavés. Les contrastes des deux thèmes et des quatre couleurs sont désormais vérifiés à chaque version.
+
+## 2.3.6 « Yerou » — 17/11/2026
+
+- Première ligne du Résumé : la zone des cartes réseau occupe toujours les deux dernières colonnes, partagées également entre les tuiles. Une seule carte occupe les deux colonnes, deux cartes une colonne chacune, trois cartes un tiers des deux colonnes chacune. La grille garde donc quatre colonnes sur trois lignes quel que soit le nombre de cartes.
+- Seules les connexions que Windows affiche lui-même dans « Connexions réseau » sont désormais listées. Les cartes masquées (Wi-Fi Direct, miniports WAN, adaptateurs virtuels posés par un VPN), qui apparaissaient sous des noms sans intérêt du type « Connexion au réseau local* 2 », sont écartées.
+- Les cartes sont nommées par leur type : Ethernet, Wi-Fi, Bluetooth, VPN. Le nom de la connexion suit, et le modèle du matériel passe en deuxième ligne. Quand la place manque, seul le type est conservé.
+- Le titre d'une tuile de carte porte son état réel : « Connectée », « Déconnectée » pour une carte activée mais sans lien, « Désactivée » pour une carte éteinte. Auparavant une carte activée sans lien était annoncée « inactive », ce que démentait son propre commutateur.
+- Au plus trois cartes affichées, carte active comprise. Les connectées passent devant, puis les déconnectées, puis les désactivées.
+- Le Bluetooth est affiché tant qu'il reste de la place, et cède la sienne dès qu'il y a trois vraies cartes réseau.
+- Petit bouton de défilement, placé juste avant le commutateur de la dernière tuile de carte, pour accéder aux cartes suivantes. Il n'apparaît que s'il y en a davantage, et son infobulle indique le nombre total.
+- Un clic sur une tuile de carte ouvre les propriétés de cette connexion précise, et non plus la simple liste des connexions réseau. Les tuiles des cartes secondaires ne répondaient plus au clic.
+- Tuile du ping continu : les boutons Lancer, Pause et Arrêter sont alignés sur les sélecteurs de carte et de cible, centrés sur la même ligne de base. La courbe remonte juste sous cette ligne, et les deux lignes de résultat affichent l'état « arrêté » dès l'ouverture au lieu de laisser un blanc.
+- Traductions catalane et anglaise complétées. Sept textes étaient par ailleurs assemblés avec une valeur variable avant d'être traduits : la phrase cherchée dans le dictionnaire portait cette valeur, ne s'y trouvait jamais et restait en français. Ils sont découpés et traduits.
+
+## 2.3.5 « Yerou » — 17/11/2026
+
+- Les tuiles ne sont plus vidées au début d'une analyse. Les valeurs précédentes restent affichées jusqu'à l'arrivée des nouvelles, au lieu de montrer « - » pendant plusieurs secondes.
+- Tuiles de cartes réécrites sur place : plus aucune création ni destruction lors d'un changement d'état. Rien ne clignote et aucune tuile voisine ne se déplace.
+- Rôles recalculés à chaque passage depuis la carte qui porte la route par défaut. Active, secondaire et inactive sont des états, plus des étiquettes figées : l'affichage ne peut plus se contredire.
+- Après une bascule d'interrupteur, seules les tuiles des cartes changent immédiatement. Le reste du Résumé est rafraîchi trois secondes plus tard, sans rien vider. Plusieurs bascules enchaînées ne déclenchent qu'une seule mise à jour.
+- Le nombre de tuiles ne diminue jamais pendant une session. Une carte retirée garde sa tuile, titre conservé et résultats vides.
+- Énumération des cartes réseau par l'interface .NET, en un seul appel de quelques millisecondes. Les cartes désactivées, invisibles par cette voie, sont retrouvées ensuite en arrière-plan.
+- Options : les raccourcis du Bureau et du menu Démarrer deviennent des interrupteurs, dont la position reflète la présence réelle du raccourci. Les éteindre retire le raccourci.
+- Options : les trois colonnes se terminent à la même hauteur, l'espace libre étant réparti entre les sections de chaque colonne.
+
+## 2.3.4 « Yerou » — 17/11/2026
+
+- Grille du Résumé stabilisée : tant qu'aucune tuile de carte n'existe, une cellule vide tient sa place. Les tuiles suivantes ne remontent plus d'un cran et toute la grille ne se décale plus en attendant.
+- Sélecteurs de carte et de cible replacés dans la tuile Ping continu, entre le titre et les boutons. La tuile de sélection disparaît. Sur une fenêtre étroite, les deux listes passent d'elles-mêmes sous le titre.
+- Ping continu : la moyenne devient la valeur principale, plus stable à lire. Le dernier ping reste dans la ligne de détail, avec le minimum, le maximum et les pertes.
+- Après une bascule d'interrupteur, l'analyse du Résumé est relancée : couper une carte change la route, l'adresse et parfois la connectivité, et toutes les tuiles concernées sont donc remises à jour, interrupteur de la carte active compris.
+- L'état d'un interrupteur est relu depuis Windows après l'opération. Si Windows refuse la bascule, l'interrupteur revient de lui-même à la position réelle.
+- Hiérarchie des tuiles : résultats d'un point et demi plus petits que les intitulés, et titres rapprochés d'un tiers de leur fond. Le réglage reste juste sur toutes les couleurs de tuile et dans les deux thèmes.
+- Tests qualité, sous-page Commandes : les deux zones sont présentées en tuiles, au même gabarit que celles du premier onglet, avec le titre à l'intérieur. La disposition en deux colonnes est conservée, donc la comparaison côte à côte et le défilement interne aussi.
+
+## 2.3.3 « Yerou » — 17/11/2026
+
+- Tuile Débit Internet : cause trouvée et corrigée. La hauteur des étiquettes était calculée sur la chaîne « Ag », dont aucun caractère ne dépasse. Les flèches du débit ont un encombrement vertical supérieur et le texte n'était donc pas dessiné. La hauteur est maintenant mesurée sur les caractères réellement utilisés, avec deux pixels de marge. La correction vaut pour toutes les tuiles.
+- Interrupteurs des cartes : correction du paramètre d'appel, qui empêchait toute activation ou désactivation.
+- Interrupteurs des tuiles Carte active et VPN posés dans tous les cas, y compris après une reprise des résultats enregistrés.
+- Énumération des cartes et lecture de leurs adresses entièrement en arrière-plan : les tuiles de cartes apparaissent sans attendre.
+- Tuile Speedtest continu retirée, ainsi que son sélecteur de carte.
+- Tuile Ping continu de deux à quatre colonnes selon la largeur de la fenêtre ; son sélecteur reste sur deux colonnes et se centre.
+- Cible du ping continu choisie dans le premier onglet. La liste des adresses proposées se modifie dans les Options, et la passerelle de la connexion y est ajoutée automatiquement.
+- Listes déroulantes des tuiles bleues au ton bleu, au lieu d'une bordure orange.
+- Boutons des tests en direct : les boutons effacés gardent une bordure discrète, pour rester identifiables.
+
+## 2.3.2 « Yerou » — 17/11/2026
+
+- Tuile Débit : cause du défaut d'affichage trouvée et corrigée. Le panneau arrondi redessinait son fond sans redessiner ses étiquettes, dont le texte disparaissait. Les étiquettes sont désormais repeintes avec leur panneau.
+- Tuile Débit : un clic lance une vraie mesure. Le résultat du speedtest en direct n'est repris que pour les rafraîchissements automatiques.
+- Tuiles de cartes (active, secondaire, inactive, VPN) affichées dès l'ouverture, sans attendre la collecte des informations locales.
+- Interrupteur en haut à droite des tuiles de cartes, pour activer ou désactiver la carte sous Windows.
+- Interrupteur sur la tuile VPN : toute application VPN installée est détectée, et une fenêtre au thème demande laquelle ouvrir s'il y en a plusieurs. L'action de la tuile ne vise plus un produit en particulier.
+- Graphiques : repères de temps retirés, l'échelle reste implicite.
+- Plus de tiret dans les tuiles en direct avant le lancement d'un test.
+- Tuiles de choix de carte en bleu, intitulées « Carte active du Ping continu » et « Carte active du Speedtest continu ».
+- Les tests en direct mis en pause par un changement d'onglet repartent au retour sur le Résumé. Un test arrêté à la main reste arrêté.
+- Options : la carte de version est renommée « Version » et placée dans la colonne la moins remplie.
+- Fenêtre du speedtest en continu : champ au thème avec deux boutons ronds par pas de 30 secondes, et coins arrondis.
+
+## 2.3.1 « Yerou » — 17/11/2026
+
+- Tuile Débit : la tuile se termine désormais toujours dans un état défini. Une sortie imprévue du test laissait l'indicateur de progression figé et la tuile paraissait vide. La valeur écrite est journalisée.
+- Tuiles de cartes (inactive, secondaire, VPN) affichées dès l'ouverture, sans seconde collecte des informations locales.
+- Graphiques des tests en direct : trois graduations au lieu de cinq, valeurs arrondies à des paliers lisibles, texte estompé, unité retirée du graphique. Les nombres ne se chevauchent plus.
+- Un sélecteur de carte réseau par test, chacun sur deux colonnes, au lieu d'un sélecteur unique sur quatre colonnes.
+- Boutons des tests en direct : les trois restent visibles et collés au bord droit. Le bouton correspondant à l'action possible est en couleur pleine, les autres prennent le ton du fond de la tuile.
+- Options : la fenêtre était trois pixels trop étroite, ce qui renvoyait la troisième colonne à la ligne. La largeur est maintenant calculée sur les colonnes réelles, barre de défilement comprise.
+- Pointage VSAT : la boussole repart à 35 % de la largeur de l'onglet, un déplacement manuel enregistré étant oublié une fois.
+- Rapport complet : les lectures Windows longues (connexions réseau, imprimantes) passent en arrière-plan, l'outil ne se fige plus pendant la génération.
+- Largeur minimale de la fenêtre abaissée de 1380 à 1100 pixels, pour les écrans de petite taille.
+
+## 2.3.0 « Yerou » — 17/11/2026
+
+- Résumé : le sélecteur de carte des tests en direct occupe les quatre colonnes et tient sur une seule ligne ; les tuiles Ping et Speedtest en direct sont placées juste en dessous.
+- Les tuiles de cartes (inactive, secondaire, VPN) sont créées dès l'ouverture, sans attendre une analyse complète.
+- La fenêtre s'ouvre à la hauteur nécessaire pour afficher le Résumé entier sans barre de défilement (dans la limite de l'écran). Si vous redimensionnez la fenêtre vous-même, cette taille est enregistrée et reprise aux lancements suivants.
+- Tuile Débit : les étiquettes surnuméraires laissées dans le panneau sont retirées (elles se dessinaient par-dessus le texte mis à jour et la tuile paraissait vide). Trace complète du contenu de la tuile dans le journal, sur tous les chemins.
+- Tuile Débit : quand le fournisseur limite l'adresse IP, le message devient « Fournisseur saturé · réessayer dans quelques minutes » au lieu de « Mesure impossible ».
+- Options : trois colonnes à l'ouverture ; les colonnes se replacent quand la fenêtre change de taille, et les sections gardent leur largeur.
+- Journal : trace de la disposition des tuiles (coordonnées de chaque élément de la zone).
+
+## 2.2.9 « Yerou » — 17/11/2026
+
+- Lanceur compilé sans console : plus d'éclat de fenêtre PowerShell au démarrage, et la fenêtre d'élévation affiche le nom et l'icône de l'outil. Le lanceur VBScript reste le repli si la compilation échoue.
+- Icônes des raccourcis corrigées (format d'icône compatible avec l'Explorateur) ; raccourci du dossier livré avec son icône.
+- Tuiles de cartes (inactive, secondaire, VPN) recréées depuis le cache au démarrage : la grille est complète tout de suite.
+- Tuile Débit : une étiquette détachée de son panneau est détectée, journalisée et rattachée ; trace complète dans le journal.
+- Tuile Débit : quand le speedtest en direct tourne, son dernier résultat est repris au lieu de lancer un second test.
+- Speedtest en direct : option « tests enchaînés » retirée, intervalle de 30 secondes au minimum, et attente progressive quand le fournisseur limite l'adresse IP (erreur 429).
+- Fournisseur du test de débit au choix dans les Options : Cloudflare par défaut, ou un serveur LibreSpeed interne sans limitation.
+- Sélecteur unique de carte réseau pour le ping et le speedtest en direct (ping lié par adresse source, requêtes HTTP liées à la carte).
+- Tuiles en direct redessinées : bandeau de boutons au ton de la tuile, courbe à fond arrondi, graduations chiffrées en ordonnée et en abscisse.
+- Fenêtre de choix de l'intervalle refaite au thème de l'outil.
+
+## 2.2.8 « Yerou » — 17/11/2026
+
+- Logo : erreur d'affichage (DrawImage) corrigée par un appel à la signature exacte ; les carreaux blancs se désintègrent et se reforment sans erreur dans le journal.
+- Raccourcis du bureau, du menu Démarrer et du dossier recréés au lancement sans demande d'élévation (UAC) ; le script demande l'élévation lui-même si besoin.
+- Débit Internet : libellés de la tuile nommés et vérifiés ; trace diagnostique conservée dans le journal.
+- Tuiles en direct : boutons Lancer, Pause/Reprendre et Arrêter en haut à droite ; courbe agrandie.
+- Speedtest continu : choix avant le lancement, « En continu » ou « Un test toutes les X minutes » (X de 1 à 1440, 5 par défaut).
+
+## 2.2.7 « Yerou » — 17/11/2026
+
+- Logo : erreur d'affichage corrigée (les carreaux blancs se désintègrent de nouveau) ; les trois points tournent autour du centre du carré, sur les axes X, Y et Z.
+- Tuiles « Ping continu (8.8.8.8) » et « Speedtest continu » sous les autres, sur une même ligne, deux fois plus larges. Boutons Lancer, Pause/Reprendre et Arrêter ; elles ne démarrent pas avec Actualiser. Ping chaque seconde avec courbe en direct ; speedtest toutes les 5 minutes, après confirmation.
+- Couleurs des tuiles en direct selon les seuils des Options, changées seulement après plusieurs résultats consécutifs (3 pings, 2 tests).
+- En quittant l'onglet Résumé, les tuiles en direct se mettent en pause.
+- Au démarrage, si l'ordinateur, l'IP locale et l'IP publique n'ont pas changé, les derniers résultats enregistrés sont affichés (avec leur date) ; Actualiser refait l'analyse complète.
+- Débit Internet : test plus long (10 Mo ↓ / 5 Mo ↑) ; trace diagnostique de la tuile dans le journal.
+- Rapport complet : le logo reste fluide entre les étapes ; certaines lectures Windows longues restent sur le fil de l'interface (à traiter dans une version suivante).
+- Largeur minimale de la fenêtre portée à 1380 px (estimation à vérifier).
+
+## 2.2.6 « Yerou » — 17/11/2026
+
+- Actualiser : le logo ne change plus.
+- Générer rapport complet : le carré orange reste, le logo blanc se désintègre, puis les trois points blancs tournent pendant toute la génération et le logo se reforme à la fin.
+- Au lancement, plus d'introduction : l'analyse démarre directement.
+- Barre de progression du Résumé : 50 % plus longue (360 px), pourcentage calculé à chaque étape (100 % seulement en fin de Résumé).
+- Élévation : le script s'élève lui-même ; la fenêtre UAC affiche « Windows PowerShell ». Le raccourci n'a plus le drapeau « Exécuter en tant qu'administrateur ».
+
+## 2.2.5 « Yerou » — 16/11/2026
+
+- Logo d'origine restauré au repos ; au lancement et à la fin de l'analyse, il se désintègre, et les trois points sortent des cercles puis tournent pendant l'analyse.
+- Option « Points du logo » retirée (les points sont blancs).
+- Barre de progression du Résumé : « Analyse · 3/8 » et pourcentage, sur la ligne de « Seuils personnalisés » ; elle disparaît à la fin de l'analyse.
+- Trois points retirés après « Générer rapport complet », avec leur espace.
+- Les informations locales (carte active, adresses, système, Wi-Fi, adaptateurs) sont lues hors du fil de l'interface : l'animation ne se fige plus pendant ces lectures.
+- Les mesures réseau (ping, DNS, HTTP) attendaient déjà sans figer l'interface ; le reste de la logique est inchangé.
+
+## 2.2.4 « Yerou » — 16/11/2026
+
+- Logo redessiné : fond orange arrondi, triangle blanc et trois nœuds en points (même taille que les anciens cercles).
+- Au premier lancement, le triangle se désintègre ; pendant l'analyse, les trois points tournent sur leurs sommets, puis le triangle se reforme.
+- Barre de progression du Résumé : fine, 180 px au plus, sans points devant, sur la même ligne, à droite de « Seuils personnalisés ».
+- Scintillement du logo corrigé (tracé en double tampon).
+- Les mesures du Résumé restent sur le fil de l'interface : les saccades pendant une mesure persistent (mesures en arrière-plan prévues dans une version suivante).
+
+## 2.2.3 « Yerou » — 16/11/2026
+
+- Logo animé en permanence : trois points en orbite dans l'en-tête ; couleur blanche par défaut, ou la couleur qui contraste le mieux avec le thème (Options › Points du logo).
+- Écran de lancement supprimé : l'outil s'ouvre directement.
+- Indicateur à trois points déplacé après « Seuils personnalisés », et retiré devant Actualiser.
+- Barre de progression du Résumé (8 mesures) sur la même ligne, à droite des points ; largeur minimale de la fenêtre augmentée pour garder cette ligne.
+- Minuteurs protégés : une erreur d'animation ou de chargement est journalisée au lieu d'arrêter l'outil.
+
+## 2.2.2 « Yerou » — 16/11/2026
+
+- Fenêtre de démarrage sur son propre fil : affichée dès le lancement, fermée dès que la fenêtre principale apparaît.
+- Indicateur à trois points sur trois orbites, sans traits visibles, dans la couleur dominante ; placé entre Actualiser et Connexion.
+- Indicateur à côté de « Générer rapport complet » (couleur du bouton), affiché pendant la génération du rapport ; espace réservé.
+
+## 2.2.1 « Yerou » — 16/11/2026
+
+- Indicateur à trois points devant Actualiser (Résumé), réservé pour ne rien décaler ; fenêtre de démarrage pendant le premier chargement.
+- Nom de l'auteur et copyright « © 2026 Nicolas AKA Yerou » ; références à d'autres projets retirées.
+- Raccourcis et barre des tâches nommés « Network Tools » (les raccourcis « Networks Tools » sont remplacés).
+- Icône et logo agrandis (carré sans marge, symbole plus grand), dans les 4 couleurs ; icône Intune agrandie.
+- Historique des versions et journal d'installation ouverts avec l'application par défaut de l'utilisateur (nouveau Bloc-notes).
+- Options : fenêtre affichée directement au centre (plus de première fenêtre qui apparaît puis disparaît).
+- Wi-Fi : « Autoriser la localisation » donne lui-même l'autorisation au compte qui lance l'outil (appareil, applications, applications de bureau) ; Paramètres ouverts seulement si Windows refuse encore ; stratégie bloquante signalée.
+- Pointage VSAT : bouton « Localiser (Windows / IP) » retiré (remplacé par le petit bouton devant « Choisir sa ville »).
+- Résumé : ordre des tuiles toujours rétabli quand une tuile de carte inactive, secondaire ou VPN apparaît ; tuile Carte entre 20 et 100 Mb/s en ocre (et non plus dans la couleur dominante).
+- Correction : erreur à l'ouverture d'Options (nombre de plages VLAN).
+
+## 2.2 « Yerou » — 16/11/2026
+
+- Couleur dominante au choix dans Options : orange (par défaut), vert, framboise ou bleu, aux couleurs de Network-Tools ; icône et logo dans chaque couleur ; raccourcis du Bureau, du menu Démarrer et du dossier mis à jour automatiquement ; texte blanc sur le vert et le framboise, texte foncé sur l'orange et le bleu ; avec le framboise, couleur d'alerte assombrie.
+- En-tête : sélecteur de langue retiré (il reste dans Options) ; sélecteur Clair / Sombre / Auto centré en hauteur et en largeur.
+- Options : nouvelle disposition (à gauche raccourcis, zone de notification, langue, thème, couleur, carte réseau, tests longs ; à droite le reste) ; titre de la fenêtre sans numéro de version.
+- Liens et documents en bleu : SSID (Wi-Fi), noms des services (Services), « Ouvrir la page Web » (Imprimantes), Manuel et Infographie (Outils), « Page de connexion » (Diagnostic, placée après Traceroute).
+- Outils : carte Contact en dernière position.
+- Wi-Fi : « Autoriser la localisation » explique où activer l'accès des applications de bureau (l'outil n'apparaît pas dans la liste).
+- Pointage VSAT : boussole sur 35 % de la largeur appliquée à l'affichage de l'onglet et maintenue au redimensionnement (tant que le séparateur n'est pas déplacé à la main) ; petit bouton devant « Choisir sa ville » : position actuelle, ville et coordonnées remplies.
+- Corrections : onglets Tests qualité et Services (menu clic droit des tableaux à une seule action) ; ouverture d'Options ; langues CA et EN de nouveau affichées ; journal sans faux avertissements (FortiClient, WinMerge) ; résultat du test de débit rapide noté dans le journal.
+
+## 2.1.3 « Yerou » — 16/11/2026
+
+- Tests longs (speedtest, requêtes Internet, commandes Windows) exécutés en arrière-plan avec un délai maximum réglable (Options, 60 s par défaut) : l'interface ne se fige plus, ni au démarrage ni pendant le rapport ; résultat partiel si la connexion est lente.
+- Ouverture toujours sur l'onglet Résumé de l'ordinateur.
+- Résumé : ordre des tuiles conservé, titre un peu plus gros que les résultats, espace sous le titre, une seule police, texte entier dans la tuile (hauteur augmentée seulement si une ligne de plus est nécessaire).
+- Tests qualité : partie gauche à la bonne largeur (carte Aptitudes entière) ; graphique du débit de la carte au style Material (courbes lissées, zones teintées, grille minimale, légende en puces).
+- Barre d'avancement du rapport refaite : étape, pourcentage, temps restant estimé, barre fine animée.
+- Outils › SSH / Telnet en première carte : hôtes enregistrés (« Ajouter un hôte », « Hôtes enregistrés »), mots de passe chiffrés (DPAPI) copiés 30 s à la connexion ; « Actualiser la liste » lit la table ARP du système, le scan et les noms conviviaux.
+- Outils : comparateur de fichiers (WinMerge s'il est installé, sinon comparateur intégré).
+- Options : choix des types de paramètres à exporter / importer ; services testés modifiables, exportés et importés ; fichier de configuration enregistré dans …\Config (anciens fichiers déplacés depuis Rapports).
+- Scan réseau et tableaux : tri numérique des adresses IP ; noms conviviaux en bleu ; largeur des colonnes Wi-Fi conservée.
+- Copier-coller sur tous les textes (clic droit › Copier ou Copier la carte, Ctrl+C) ; en-têtes Excel en texte brun sur l'orange.
+- Bouton « Créer un ticket » retiré ; contact : admin@arantxa.fr.
+- Corrections : onglets Tests qualité et Services construits en entier ; rapport complet qui continue si une étape échoue ; ouverture sans sablier ; Pointage VSAT (boussole sur 35 % de la largeur tant que le séparateur n'est pas déplacé, champs à la largeur des cartes, plus de ville par défaut : textes d'aide « Choisir sa ville », « Latitude », « Longitude ») ; Wi-Fi : nombre de points d'accès dans des pastilles bleues au chiffre blanc.
+
+## 2.1.2 « Yerou » — 15/11/2026
+
+- Tuile « VPN » : VPN installés détectés (MEGA VPN, NordVPN, Proton VPN, ExpressVPN, Surfshark, WireGuard…), état actif / inactif, pays de localisation et IP WAN.
+- Tuile Internet : IP WAN et ville. Démarrage plus rapide (onglets construits en tâche de fond), tableaux sans saccade.
+- Onglets répartis sur plusieurs lignes quand la fenêtre est étroite ; raccourcis et barre des tâches nommés « Networks Tools ».
+- Pointage VSAT : sites VSAT modifiables et importables, satellites du monde entier, Barcelone par défaut, boussole graduée au degré avec N (bleu) et E / S / O (vert) dans le cercle.
+- Liens utiles réorganisés ; barre d'avancement Material 3 ; carte réseau en bas à gauche des Options ; animation de fermeture supprimée.
+
+## 2.1.1 « Yerou » — 15/11/2026
+
+Nicolas AKA Yerou : l'informaticien qui a imaginé Network-Tools pour dépanner un réseau n'importe où,
+du bureau au camp de terrain, de la fibre au VSAT.
+- Outil de diagnostic réseau pour Windows : résumé, diagnostic, tests qualité, services, Wi-Fi, pointage VSAT, Looking Glass, imprimantes, scan réseau, réparations, mots de passe constructeurs, liens et outils.
+- Toutes les fonctions accessibles (pas de mode expert).
+- Pas de sites ni de VLAN prédéfinis : VLAN et plages réseau définis dans Options (nom, plage CIDR, à scanner), proposés au scan réseau et exportés / importés avec la configuration.
+- Style Material 3 (orange), polices Roboto, thèmes clair / sombre / auto, langues FR, ES, CA, EN.
