@@ -12,7 +12,7 @@
       "expert": false,
       "fichier": "NetworkTools.Module.LookingGlass.dll",
       "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.LookingGlass_v1.0.0.dll",
-      "sha256": "f46b56e6d0e5359f1a7099f5ff41b2730417bf87e528d9ae1e8c870261cb4713",
+      "sha256": "cc836d3cc857368622451fe2d6727e8bb2371a00d2a67079b904a3d19c8717e6",
       "taille": 14336
     },
     {
@@ -26,22 +26,22 @@
       "expert": true,
       "fichier": "NetworkTools.Module.Serveurs.dll",
       "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Serveurs_v1.1.2.dll",
-      "sha256": "ea0342a68d6156dc5e635ba5042a3763ad640773e80d7247d06ada8ac38dad61",
+      "sha256": "457ec4a15b9506bd9e3a14abe48a6cb27f4290dfbd97050ff510eb84b13d853d",
       "taille": 151552
     },
     {
       "id": "Starlink",
-      "nom": "Satellites Starlink",
-      "description": "Satellites Starlink en temps réel sur une carte du monde, et ceux visibles depuis votre position (hauteur, direction, distance).",
-      "version": "1.0.0",
+      "nom": "Constellation Starlink",
+      "description": "Constellation Starlink en temps réel sur un globe ou une carte (pays, villes, statut des satellites), et satellites visibles depuis votre position.",
+      "version": "1.1.0",
       "socleMinimum": "3.1",
       "socleMaximum": "",
       "icone": "SatelliteUplink",
       "expert": false,
       "fichier": "NetworkTools.Module.Starlink.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Starlink_v1.0.0.dll",
-      "sha256": "35795d76a2f159de0d5c35a234018e6f6d97f6d8c0daa28c63185f110496ae71",
-      "taille": 183808
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Starlink_v1.1.0.dll",
+      "sha256": "f2c72bf7f83c925ae0dc1b3f4b9a4807ad0398d1e4d242c04ce01561d679759f",
+      "taille": 659456
     },
     {
       "id": "Terminal",
@@ -54,7 +54,7 @@
       "expert": false,
       "fichier": "NetworkTools.Module.Terminal.dll",
       "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Terminal_v1.1.0.dll",
-      "sha256": "ef1bf064c8cb57351db515b021b639d8776899a041360bbf604bf278812aa24e",
+      "sha256": "079f23607361bb1738323a5296c6d7239537d127c4a9467cefa06ea8216b4650",
       "taille": 56832
     },
     {
@@ -68,7 +68,7 @@
       "expert": false,
       "fichier": "NetworkTools.Module.Vsat.dll",
       "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Vsat_v1.0.0.dll",
-      "sha256": "48d5583f867f28af580e2a0eb7b15c5f3c9ba29527424a95481f8ef586dc03c1",
+      "sha256": "055637e6dd428b9910ac73471e0c1d6add601137a4235949242a5c0b92b35969",
       "taille": 54784
     }
   ]
