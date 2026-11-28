@@ -8,7 +8,7 @@ Contacto: admin-network-tools@alejandro-nicolas.fr
 
 - Actualización desde la herramienta: búsqueda de la última versión en GitHub al iniciar y a petición (Opciones › Versión), descarga verificada (huella SHA-256), instalación silenciosa y reinicio. Actualización automática opcional (desactivada por defecto), con confirmación. Versión portátil: enlace a la página de descarga.
 - Catálogo de módulos (Opciones › Módulos): instalar, actualizar o desinstalar un módulo sin reinstalar la herramienta; módulos incompatibles señalados. Los módulos ya no se incluyen en el instalador ni en el ZIP.
-- Nuevo módulo Constelación Starlink: globo 3D o mapa en tiempo real (rotación y zoom con el ratón, fronteras, nombres de países, capitales y grandes ciudades al hacer zoom), estado de los satélites (operativos por defecto, filtros), búsqueda del lugar, satélites visibles desde su posición (elevación, dirección, distancia, duración de visibilidad).
+- Nuevo módulo Constelaciones de satélites (pestaña Satélites): Starlink, Amazon Leo, OneWeb, Guowang, Qianfan, Iridium e Inmarsat, cada una con su color; globo 3D o mapa en tiempo real (rotación y zoom con el ratón, fronteras, nombres de países, capitales y grandes ciudades al hacer zoom), estado de los satélites (operativos por defecto, filtros), búsqueda del lugar, satélites visibles desde su posición (elevación, dirección, distancia, duración de visibilidad).
 - Historial de versiones en GitHub, en los cuatro idiomas (botón Historial de versiones).
 
 ## 3.0.1 « Sparky » — 28/11/2026
