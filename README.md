@@ -87,7 +87,7 @@ Les versions stables sont publiées dans les **[Releases de Network-Tools-Releas
 
 L'exe n'est pas signé : au premier lancement, Windows peut afficher « Windows a protégé votre ordinateur » ; cliquer sur « Informations complémentaires » puis « Exécuter quand même ».
 
-**Version 2.4** : dossier `Network Tools v2.4`, dernière version 2.4.32 (PowerShell et Windows Forms). Elle ne reçoit plus que des corrections. Lancer `Network-Tools.lnk` depuis le dossier.
+**Version 2.4** : dernière version 2.4.32 (PowerShell et Windows Forms), conservée dans la branche `v2.4.32` du dépôt privé et publiée en Release `2.4.32` (ZIP, accès réservé). Elle ne reçoit plus que des corrections. Extraire le ZIP, copier le dossier `Network Tools` dans `C:\Program Files`, puis lancer `Network-Tools.lnk` (le raccourci vise ce dossier).
 
 Les réglages, journaux et rapports sont dans `C:\ProgramData\Network Tools`, communs à toutes les versions.
 
