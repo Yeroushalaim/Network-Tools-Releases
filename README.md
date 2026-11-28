@@ -1,124 +1,124 @@
-<p align="center"><b>Français</b> · <a href="docs/README.es.md">Español</a> · <a href="docs/README.ca.md">Català</a> · <a href="docs/README.en.md">English</a></p>
+<p align="center"><b>English</b> · <a href="docs/README.fr.md">Français</a> · <a href="docs/README.es.md">Español</a> · <a href="docs/README.ca.md">Català</a></p>
 
 <p align="center">
-  <img src="logo.png" width="96" alt="Logo Network Tools">
+  <img src="logo.png" width="96" alt="Network Tools logo">
 </p>
 
 <h1 align="center">Network Tools</h1>
 
-<p align="center"><b>Diagnostic réseau pour Windows, au style Material Design 3</b><br>
-Version 3.0.1 « Sparky » stable · 2.4.32 : ancienne version, corrections uniquement</p>
+<p align="center"><b>Network diagnostics for Windows, in Material Design 3 style</b><br>
+Version 3.0.1 "Sparky" stable · 2.4.32: previous version, fixes only</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
   <img src="https://img.shields.io/badge/.NET-8-F16E22?style=flat-square" alt=".NET 8">
   <img src="https://img.shields.io/badge/WPF-Material%20Design%203-F16E22?style=flat-square" alt="WPF Material Design 3">
-  <img src="https://img.shields.io/badge/langues-FR%20%7C%20ES%20%7C%20CA%20%7C%20EN-F16E22?style=flat-square" alt="Langues">
-  <img src="https://img.shields.io/badge/droits-administrateur-5A4C42?style=flat-square" alt="Droits administrateur">
+  <img src="https://img.shields.io/badge/languages-FR%20%7C%20ES%20%7C%20CA%20%7C%20EN-F16E22?style=flat-square" alt="Languages">
+  <img src="https://img.shields.io/badge/rights-administrator-5A4C42?style=flat-square" alt="Administrator rights">
 </p>
 
 ---
 
-## 🟠 En un coup d'œil
+## 🟠 At a glance
 
-Network Tools vérifie la connexion d'un poste Windows et aide à la réparer. Le **Tableau de bord** affiche l'état de chaque élément sous forme de tuiles colorées : vert si tout va bien, jaune à surveiller, rouge en cas de problème, gris si l'élément est inactif.
+Network Tools checks the connection of a Windows computer and helps fix it. The **Dashboard** shows the state of each element as coloured tiles: green when all is well, yellow to keep an eye on, red when there is a problem, grey when the element is inactive.
 
-| Tuile | Ce qu'elle montre |
+| Tile | What it shows |
 |---|---|
-| Ordinateur · Internet · Carte active | Nom du poste, accès à Internet (portail captif détecté), carte qui porte la connexion et sa vitesse |
-| IP publique · Débit · IP / Passerelle · Signal Wi-Fi | Fournisseur, test de débit, adresse et VLAN du poste, qualité du signal |
-| Profil et seuils · Latence · DNS · VPN | Type de connexion (fibre, ADSL, 4G/5G, Starlink, VSAT…), latence, gigue et pertes comparées aux seuils, résolution des noms, état du VPN |
-| Trafic en direct · Ping continu | Courbes en temps réel, détachables dans une fenêtre épinglable |
+| Computer · Internet · Active adapter | Computer name, Internet access (captive portal detected), adapter carrying the connection and its speed |
+| Public IP · Throughput · IP / Gateway · Wi-Fi signal | Provider, speed test, address and VLAN of the computer, signal quality |
+| Profile and thresholds · Latency · DNS · VPN | Connection type (fibre, ADSL, 4G/5G, Starlink, VSAT…), latency, jitter and loss compared with the thresholds, name resolution, VPN state |
+| Live traffic · Continuous ping | Real-time charts, detachable into a pinnable window |
 
-Les tuiles Wi-Fi, cartes et VPN portent un interrupteur : connecter ou déconnecter le Wi-Fi, activer ou désactiver une carte, démarrer ou fermer le client VPN.
+The Wi-Fi, adapter and VPN tiles have a switch: connect or disconnect Wi-Fi, enable or disable an adapter, start or close the VPN client.
 
-## 🎨 Apparence
+## 🎨 Appearance
 
 <p>
   <img src="https://img.shields.io/badge/Orange-F16E22?style=for-the-badge" alt="Orange">
-  <img src="https://img.shields.io/badge/Vert-44841A?style=for-the-badge" alt="Vert">
-  <img src="https://img.shields.io/badge/Framboise-E70052?style=for-the-badge" alt="Framboise">
-  <img src="https://img.shields.io/badge/Bleu-0B9CDA?style=for-the-badge" alt="Bleu">
+  <img src="https://img.shields.io/badge/Green-44841A?style=for-the-badge" alt="Green">
+  <img src="https://img.shields.io/badge/Raspberry-E70052?style=for-the-badge" alt="Raspberry">
+  <img src="https://img.shields.io/badge/Blue-0B9CDA?style=for-the-badge" alt="Blue">
 </p>
 
-- Quatre couleurs dominantes, avec un logo et une icône assortis à chacune.
-- Thème clair, sombre, ou automatique (celui de Windows).
-- Français, espagnol, catalan et anglais.
-- Icône près de l'horloge : débits et ping continu en info-bulle, démarrage caché avec Windows possible.
+- Four main colours, each with a matching logo and icon.
+- Light, dark or automatic theme (Windows' own).
+- French, Spanish, Catalan and English.
+- Icon next to the clock: throughput and continuous ping in the tooltip, optional hidden start with Windows.
 
-## 🧰 Fonctions
+## 🧰 Features
 
-| Onglet | Ce qu'il fait |
+| Tab | What it does |
 |---|---|
-| **Tableau de bord** | Analyse complète au démarrage et sur demande, analyse légère automatique (de 15 s à 1 h) et à chaque changement de réseau |
-| **Diagnostic** | Test de connexion guidé, MTU (avec la MTU efficace et la commande pour la régler), heure, proxy, sécurité, traceroute |
-| **Tests qualité** | Débit (Fast.com, Cloudflare ou LibreSpeed), test sous charge avec un barème selon le type de connexion, historique des tests |
-| **Services** | Disponibilité des services en ligne courants (messagerie, stockage, visio…), à surveiller ou hors service |
-| **Wi-Fi** | Points d'accès visibles, signal, occupation des canaux et canaux conseillés, activation de la carte Wi-Fi |
-| **Imprimantes** | Imprimantes installées (virtuelles en option), file d'impression, redémarrage du spouleur |
-| **Liens utiles** | Pages de test en ligne, suivi des satellites et des pannes, forfaits par pays |
-| **Outils** | Connexion SSH / Telnet, fabricant d'une adresse MAC, équipements du site, générateur de mots de passe |
-| **Scan réseau** | Appareils du réseau local : nom, MAC, fabricant, type (dont les objets connectés), ports, suivi des nouveaux appareils ; recherche des fabricants inconnus en ligne, en option |
-| **Réparation** | Vider le cache DNS, renouveler l'adresse IP, réinitialiser Winsock et TCP/IP, redémarrer la carte réseau |
-| **Mots de passe** | Identifiants d'accès par défaut des équipements (adresse, utilisateur, mot de passe), filtrables par marque ou modèle |
+| **Dashboard** | Full analysis at startup and on demand, automatic light analysis (from 15 s to 1 h) and on every network change |
+| **Diagnostics** | Guided connection test, MTU (with the effective MTU and the command to set it), time, proxy, security, traceroute |
+| **Quality tests** | Throughput (Fast.com, Cloudflare or LibreSpeed), load test with a scale based on the connection type, test history |
+| **Services** | Availability of common online services (mail, storage, video calls…), to watch or down |
+| **Wi-Fi** | Visible access points, signal, channel usage and recommended channels, Wi-Fi adapter activation |
+| **Printers** | Installed printers (virtual ones optional), print queue, spooler restart |
+| **Useful links** | Online test pages, satellite and outage tracking, plans by country |
+| **Tools** | SSH / Telnet connection, vendor of a MAC address, site equipment, password generator |
+| **Network scan** | Local network devices: name, MAC, vendor, type (including connected devices), ports, tracking of new devices; optional online lookup of unknown vendors |
+| **Repair** | Flush the DNS cache, renew the IP address, reset Winsock and TCP/IP, restart the network adapter |
+| **Passwords** | Default access credentials of equipment (address, user, password), filterable by brand or model |
 
-- **Profils de connexion** : seuils de latence, gigue et pertes par type de lien, dont un profil personnalisé.
-- **Tous les tableaux** : copier une cellule (Ctrl+C), une ligne, tout le tableau, ou seulement une commande.
-- **Configuration** : export et import (fichier .json), partagée avec la version 2.4.
-- **Historique des versions** : page aux couleurs du thème.
+- **Connection profiles**: latency, jitter and loss thresholds per link type, including a custom profile.
+- **All tables**: copy a cell (Ctrl+C), a row, the whole table, or just a command.
+- **Configuration**: export and import (.json file), shared with version 2.4.
+- **Version history**: page in the theme colours.
 
 ### 🧩 Modules
 
-Des fichiers `.dll` déposés dans le dossier `Modules`. Un module absent n'apparaît ni dans les onglets ni dans les Options.
+`.dll` files placed in the `Modules` folder. A missing module appears neither in the tabs nor in the Options.
 
-| Module | Contenu |
+| Module | Content |
 |---|---|
-| **Pointage VSAT** | Satellite, position de l'antenne (ville, coordonnées, sites enregistrés), déclinaison magnétique WMM2025, azimut vrai et magnétique, élévation, inclinaison du LNB, boussole |
-| **Looking Glass** | Routes Internet vues de l'extérieur : préfixe et origine (RIPEstat), chemins AS par collecteur, looking glass publics |
-| **Terminal** (mode expert) | Terminal PowerShell intégré, en administrateur ou avec le compte de l'utilisateur connecté, aide-mémoire des commandes |
-| **Serveurs** (mode expert) | Serveurs temporaires TFTP, FTP, SFTP/SCP et récepteur de traps SNMP (durée limitée, pare-feu limité au réseau local) ; clients SNMP, SCP, TFTP et SFTP |
+| **VSAT pointing** | Satellite, antenna position (city, coordinates, saved sites), WMM2025 magnetic declination, true and magnetic azimuth, elevation, LNB skew, compass |
+| **Looking Glass** | Internet routes seen from outside: prefix and origin (RIPEstat), AS paths per collector, public looking glasses |
+| **Terminal** (expert mode) | Built-in PowerShell terminal, as administrator or with the signed-in user's account, command cheat sheet |
+| **Servers** (expert mode) | Temporary TFTP, FTP, SFTP/SCP servers and SNMP trap receiver (limited duration, firewall limited to the local network); SNMP, SCP, TFTP and SFTP clients |
 
-## 📦 Récupérer l'outil
+## 📦 Getting the tool
 
-Les versions stables sont publiées dans les **[Releases de Network-Tools-Releases](https://github.com/Yeroushalaim/Network-Tools-Releases/releases/latest)** :
+Stable versions are published in the **[Network-Tools-Releases Releases](https://github.com/Yeroushalaim/Network-Tools-Releases/releases/latest)**:
 
-- **`Network Tools_vX.Y.Z_Setup.exe`** : installe l'outil dans `C:\Program Files\Network Tools`, avec un raccourci dans le menu Démarrer et sur le Bureau. Relancer le Setup d'une version plus récente met à jour en gardant les réglages. Désinstallation depuis Paramètres › Applications.
-- **`Network Tools_vX.Y.Z.zip`** : version portable. Décompresser, puis lancer `Network-Tools.exe` (autonome, sans installation de .NET), avec ses langues et le dossier `Modules`.
+- **`Network Tools_vX.Y.Z_Setup.exe`**: installs the tool in `C:\Program Files\Network Tools`, with a shortcut in the Start menu and on the Desktop. Running the Setup of a newer version updates it and keeps the settings. Uninstall from Settings › Apps.
+- **`Network Tools_vX.Y.Z.zip`**: portable version. Unzip, then run `Network-Tools.exe` (self-contained, no .NET installation needed), with its languages and the `Modules` folder.
 
-L'exe n'est pas signé : au premier lancement, Windows peut afficher « Windows a protégé votre ordinateur » ; cliquer sur « Informations complémentaires » puis « Exécuter quand même ».
+The exe is not signed: on first launch, Windows may show "Windows protected your PC"; click "More info" then "Run anyway".
 
-**Version 2.4** : dernière version 2.4.32 (PowerShell et Windows Forms), conservée dans la branche `v2.4.32` du dépôt privé et publiée en Release `2.4.32` (ZIP, accès réservé). Elle ne reçoit plus que des corrections. Extraire le ZIP, copier le dossier `Network Tools` dans `C:\Program Files`, puis lancer `Network-Tools.lnk` (le raccourci vise ce dossier).
+**Version 2.4**: latest version 2.4.32 (PowerShell and Windows Forms), kept in the `v2.4.32` branch of the private repository and published as the `2.4.32` Release (ZIP, restricted access). It only receives fixes. Unzip, copy the `Network Tools` folder to `C:\Program Files`, then run `Network-Tools.lnk` (the shortcut points to that folder).
 
-Les réglages, journaux et rapports sont dans `C:\ProgramData\Network Tools`, communs à toutes les versions.
+Settings, logs and reports are in `C:\ProgramData\Network Tools`, shared by all versions.
 
-## 🛠 Pour les développeurs
+## 🛠 For developers
 
-| Dossier | Contenu |
+| Folder | Content |
 |---|---|
-| `src/NetworkTools.Core` | Cœur commun : chemins, réglages, journal, langues, palette, contrat des modules. Sans interface : il servira aussi à la version web. |
-| `src/NetworkTools.Reseau` | Mesures réseau en C# : cartes, IP, DNS, Wi-Fi, VPN, Internet, latence, débit, test sous charge, scan, VLAN, profils, et l'analyse du Tableau de bord. |
-| `src/NetworkTools.Interface` | Interface commune (WPF, Material Design) : thème, boutons, cartes, champs, tableaux, pictogrammes, courbes. Partagée par l'application et les modules. |
-| `src/NetworkTools.App` | Application WPF : fenêtres, onglets, Options, zone de notification, chargeur de modules. |
-| `src/NetworkTools.Module.Vsat` | Module Pointage VSAT. |
-| `src/NetworkTools.Module.LookingGlass` | Module Looking Glass. |
-| `src/NetworkTools.Module.Terminal` | Module Terminal (mode expert). |
-| `src/NetworkTools.Module.Serveurs` | Module Serveurs (mode expert). |
-| `installeur` | Script Inno Setup de l'installateur (Setup.exe). |
-| `tests/NetworkTools.Tests` | Tests automatiques : plages réseau, seuils des profils, détection du type de connexion, calculs de pointage. |
-| `.github/workflows` | Compilation automatique : traductions vérifiées, tests, exe unique et autonome avec ses modules, installateur ; Release publiée pour chaque version stable envoyée sur `main`. |
+| `src/NetworkTools.Core` | Shared core: paths, settings, log, languages, palette, module contract. No user interface: it will also serve the web version. |
+| `src/NetworkTools.Reseau` | Network measurements in C#: adapters, IP, DNS, Wi-Fi, VPN, Internet, latency, throughput, load test, scan, VLAN, profiles, and the Dashboard analysis. |
+| `src/NetworkTools.Interface` | Shared user interface (WPF, Material Design): theme, buttons, cards, fields, tables, icons, charts. Shared by the application and the modules. |
+| `src/NetworkTools.App` | WPF application: windows, tabs, Options, notification area, module loader. |
+| `src/NetworkTools.Module.Vsat` | VSAT pointing module. |
+| `src/NetworkTools.Module.LookingGlass` | Looking Glass module. |
+| `src/NetworkTools.Module.Terminal` | Terminal module (expert mode). |
+| `src/NetworkTools.Module.Serveurs` | Servers module (expert mode). |
+| `installeur` | Inno Setup script for the installer (Setup.exe). |
+| `tests/NetworkTools.Tests` | Automated tests: network ranges, profile thresholds, connection type detection, pointing calculations. |
+| `.github/workflows` | Automated build: translations checked, tests, single self-contained exe with its modules, installer; Release published for every stable version pushed to `main`. |
 
-Branches : `main` (version stable), `3.0.x` (corrections), `3.1.0-betaN` (nouveautés).
+Branches: `main` (stable version), `3.0.x` (fixes), `3.1.0-betaN` (new features).
 
-Compiler sur son poste, avec le SDK .NET 8 :
+Build on your own computer, with the .NET 8 SDK:
 
 ```
 dotnet publish src/NetworkTools.App/NetworkTools.App.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -o publie
 ```
-## 📌 Tableau de bord
+## 📌 Dashboard
 
 <img width="1613" height="809" alt="image" src="https://github.com/user-attachments/assets/77b9acb8-afbe-465d-8d76-e6a5e9ccaf97" />
 
-## 📌 Exemples autres onglets
+## 📌 Examples of other tabs
 
 <img width="1621" height="805" alt="image" src="https://github.com/user-attachments/assets/90ea7a42-703e-4c74-82e9-e6d1c608020a" />
 
@@ -140,13 +140,12 @@ dotnet publish src/NetworkTools.App/NetworkTools.App.csproj -c Release -r win-x6
 
 <img width="1624" height="812" alt="image" src="https://github.com/user-attachments/assets/daf00d4c-762a-4398-b0fd-5aace17f9b6f" />
 
-<img width="860" height="683" alt="image" src="https://github.com/user-attachments/assets/bc31e77f-b622-424d-a7ac-6f1c0c3a30dc" />
-
+<img width="862" height="687" alt="image" src="https://github.com/user-attachments/assets/c962fb88-624d-4c18-a392-3ef7a0b53e96" />
 
 ## 🐶 Sparky
 
-Le nom de la version vient de Sparky, fidèle compagnon de Yerou. Seul membre de l'équipe à n'avoir jamais provoqué de coupure réseau : disponibilité 100 %, latence nulle dès qu'il entend le frigo s'ouvrir. [Connaître Sparky](https://www.alejandro-nicolas.fr)
+The version name comes from Sparky, Yerou's faithful companion. The only team member who has never caused a network outage: 100% availability, zero latency as soon as he hears the fridge open. [Meet Sparky](https://www.alejandro-nicolas.fr)
 
-## ☕ Soutenir
+## ☕ Support
 
 <a href="https://buymeacoffee.com/Yerou"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=1A1A1A&labelColor=FFDD00&color=FFDD00" alt="Buy me a coffee"></a>
