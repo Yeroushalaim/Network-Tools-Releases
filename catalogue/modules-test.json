@@ -12,7 +12,7 @@
       "expert": false,
       "fichier": "NetworkTools.Module.LookingGlass.dll",
       "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.LookingGlass_v1.0.0.dll",
-      "sha256": "cd812d72a612ef7c725ded6cf37f9fb60a6d7e16f7ab874b133adfbee4e4d70f",
+      "sha256": "ee97cc50192cf04f4b7a0aa049a5d2c4573cf25773b935ce3238eca0679f25ee",
       "taille": 14336
     },
     {
@@ -26,7 +26,7 @@
       "expert": true,
       "fichier": "NetworkTools.Module.Serveurs.dll",
       "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Serveurs_v1.1.2.dll",
-      "sha256": "636c857ec28e3f43ae75235d422c835acaeb598ede3356e8693053766e2af119",
+      "sha256": "d7a6621e33a45c0c5aec347b666381eb8014c008121d93f80905ae8c4d73ff9d",
       "taille": 151552
     },
     {
@@ -40,7 +40,7 @@
       "expert": false,
       "fichier": "NetworkTools.Module.Starlink.dll",
       "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Starlink_v1.1.0.dll",
-      "sha256": "8e1fb213e41857714b0813be5c36ea11b4dc361a4fd6922b4d2ee56fb962be1c",
+      "sha256": "78cf6408a2b2708830061ca0198a004881a7bb7752bcef667f15330b08ea1423",
       "taille": 659456
     },
     {
@@ -54,7 +54,7 @@
       "expert": false,
       "fichier": "NetworkTools.Module.Terminal.dll",
       "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Terminal_v1.1.0.dll",
-      "sha256": "f466264a4ae4de3196c475eeb1216a08d2138000ec41d96c5253a20cdcd951e6",
+      "sha256": "b2239a92a0118fcd761798c899606c7468b0f15373022712cb1006cdb880ef19",
       "taille": 56832
     },
     {
@@ -68,7 +68,7 @@
       "expert": false,
       "fichier": "NetworkTools.Module.Vsat.dll",
       "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Vsat_v1.0.0.dll",
-      "sha256": "5fe99553607d48b0c73a6c9084c32f199443940b164f66043221272ecac5deb8",
+      "sha256": "0788161837aff88523b9b1b627140fb1e63548de296fa16fa09cc51fd9882e8c",
       "taille": 54784
     }
   ]
