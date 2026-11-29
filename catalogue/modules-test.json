@@ -11,8 +11,8 @@
       "icone": "Earth",
       "expert": false,
       "fichier": "NetworkTools.Module.LookingGlass.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.LookingGlass_v1.0.1_d60756c4.dll",
-      "sha256": "d60756c46d7e3535c856f78b4d51873041fb171522f22aea4f017e3f6e3e7d4f",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.LookingGlass_v1.0.1_e5b203b0.dll",
+      "sha256": "e5b203b04768dae5c2020e2369c15177e5399c576b874c81c81c43af4a0e14d3",
       "taille": 26112
     },
     {
@@ -25,22 +25,22 @@
       "icone": "ServerNetwork",
       "expert": true,
       "fichier": "NetworkTools.Module.Serveurs.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Serveurs_v1.1.2_a23dfc33.dll",
-      "sha256": "a23dfc335eda3242e1b33651de0d3f74cdd782feae4a06f06d43f3a5ce8b2dd7",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Serveurs_v1.1.2_f1442ae0.dll",
+      "sha256": "f1442ae0479e4d8649acf7c62a3e8a663ff29d6eeab179fe2c07660b5fe975f6",
       "taille": 151552
     },
     {
       "id": "Starlink",
       "nom": "Constellations de satellites",
       "description": "Starlink, Amazon Leo, OneWeb, Guowang, Qianfan, Iridium et Inmarsat en temps réel sur un globe ou une carte (pays, villes, statut des satellites), et satellites visibles depuis votre position.",
-      "version": "1.2.5",
+      "version": "1.2.6",
       "socleMinimum": "3.1",
       "socleMaximum": "",
       "icone": "SatelliteUplink",
       "expert": false,
       "fichier": "NetworkTools.Module.Starlink.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Starlink_v1.2.5_0ffa06dc.dll",
-      "sha256": "0ffa06dc2c3037194985fa2e54db2179b237dfd6e40670d0bce9cbbc44e7a1a6",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Starlink_v1.2.6_16d04202.dll",
+      "sha256": "16d042028178ddd33b5d82343ef6e7dfa0694fa46be04e9ac34ff0d318e842e3",
       "taille": 692736
     },
     {
@@ -53,22 +53,22 @@
       "icone": "Console",
       "expert": false,
       "fichier": "NetworkTools.Module.Terminal.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Terminal_v1.1.0_71db651d.dll",
-      "sha256": "71db651d86765107c097233416f26cb4207494d80d20893c66c1b45b7b83a9a8",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Terminal_v1.1.0_ee56cd54.dll",
+      "sha256": "ee56cd5472337850b8f645363f4f2e7d556497c323a70b095f5117660bdcf2e4",
       "taille": 56832
     },
     {
       "id": "Vsat",
       "nom": "Pointage VSAT",
       "description": "Azimut, élévation et inclinaison du LNB pour pointer une antenne satellite, avec boussole et sites enregistrés.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "socleMinimum": "3.0",
       "socleMaximum": "",
       "icone": "SatelliteVariant",
       "expert": false,
       "fichier": "NetworkTools.Module.Vsat.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Vsat_v1.0.1_0fcdeb61.dll",
-      "sha256": "0fcdeb61fefe9992b03482091fe50a355b4622d327cf3f7db4d289418e7cfbef",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Vsat_v1.0.2_2e893b5b.dll",
+      "sha256": "2e893b5b510b5977c8538c2bea3d49569db1375b055ad59429fbe2452537637b",
       "taille": 66048
     }
   ]
