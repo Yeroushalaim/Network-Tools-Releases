@@ -11,8 +11,8 @@
       "icone": "Earth",
       "expert": false,
       "fichier": "NetworkTools.Module.LookingGlass.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.LookingGlass_v1.0.1_fd0f264b.dll",
-      "sha256": "fd0f264baf2a9259b7c99072873fb29e82003f5e6d957799399da314cc3d6384",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.LookingGlass_v1.0.1_f1938adf.dll",
+      "sha256": "f1938adfbc89dc4eeffc9b3511be3a9cf7c55f9663222e3e6ea96a136fa6c44a",
       "taille": 26112
     },
     {
@@ -25,8 +25,8 @@
       "icone": "ServerNetwork",
       "expert": true,
       "fichier": "NetworkTools.Module.Serveurs.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Serveurs_v1.1.2_c83e49c4.dll",
-      "sha256": "c83e49c4e6b88a24fbd428681aaa571e7ed90251bfdebc34f535fdad184fe8ca",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Serveurs_v1.1.2_203932ee.dll",
+      "sha256": "203932eeb9ecc333bc4083308b07f3f59323f2569e8d7134de5750491c7acc31",
       "taille": 151552
     },
     {
@@ -39,8 +39,8 @@
       "icone": "SatelliteUplink",
       "expert": false,
       "fichier": "NetworkTools.Module.Starlink.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Starlink_v1.2.6_a1ca2706.dll",
-      "sha256": "a1ca270669ac165a1d873ed363e3a4fb42f1c5a3f4260f62a2ad3256f54a72ed",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Starlink_v1.2.6_f00ab389.dll",
+      "sha256": "f00ab389149002cd1476ac50c4e6175fcf5194e50517d1a6f0f465e674ec39a4",
       "taille": 692736
     },
     {
@@ -53,23 +53,23 @@
       "icone": "Console",
       "expert": false,
       "fichier": "NetworkTools.Module.Terminal.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Terminal_v1.1.0_09ed3fda.dll",
-      "sha256": "09ed3fdaf09f87d42a3e13828378a10905c652ffea3ad14e7a9812b094cba6c4",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Terminal_v1.1.0_f0c3cd70.dll",
+      "sha256": "f0c3cd70374eb1c377d5650a09e40ec82944ff5ef9d08c8ba13dd7c9a4f8af54",
       "taille": 56832
     },
     {
       "id": "Vsat",
       "nom": "Pointage VSAT",
       "description": "Azimut, élévation et inclinaison du LNB pour pointer une antenne satellite, avec boussole et sites enregistrés.",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "socleMinimum": "3.0",
       "socleMaximum": "",
       "icone": "SatelliteVariant",
       "expert": false,
       "fichier": "NetworkTools.Module.Vsat.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Vsat_v1.0.2_9fca74c3.dll",
-      "sha256": "9fca74c3afecf8d7252a0004b720634f09e4466493da8831d007797857325ba2",
-      "taille": 66048
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Vsat_v1.0.3_0f2f3f09.dll",
+      "sha256": "0f2f3f098598a8b444a435cf9b29953065a03accda43acbc44a8bd8e7f1ea800",
+      "taille": 65536
     }
   ]
 }
