@@ -6,6 +6,7 @@ Contacte: admin-network-tools@alejandro-nicolas.fr
 
 ## 3.1.2 « Sparky » — 29/11/2026
 
+- Mòdul Apuntament VSAT 1.0.3 (catàleg, 29/11): camp de cerca, llista de llocs i latitud alineats; menció OpenStreetMap sota el camp sense desplaçar-lo; finestra mínima 1260 × 745; brúixola en una columna proporcional, centrada, mai més avall que l'última targeta.
 - Apuntament VSAT 1.0.2: l'eina ja no es bloqueja en redimensionar la finestra; brúixola sempre a la dreta, reduïda amb la finestra i centrada en alçada sobre les targetes.
 - Menció «© OpenStreetMap contributors» alineada sota el camp de cerca (Apuntament VSAT, Constel·lacions de satèl·lits 1.2.6).
 - Opcions › Mòduls: botó «Actualitzar» a dalt de la llista.
