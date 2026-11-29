@@ -7,7 +7,7 @@
 <h1 align="center">Network Tools</h1>
 
 <p align="center"><b>Diagnostic réseau pour Windows, au style Material Design 3</b><br>
-Version 3.1.0 « Sparky » stable · 2.4.32 : ancienne version, corrections uniquement</p>
+Version 3.1.1 « Sparky » stable · 2.4.32 : ancienne version, corrections uniquement</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -142,6 +142,17 @@ dotnet publish src/NetworkTools.App/NetworkTools.App.csproj -c Release -r win-x6
 
 <img width="860" height="683" alt="image" src="https://github.com/user-attachments/assets/bc31e77f-b622-424d-a7ac-6f1c0c3a30dc" />
 
+
+## ⚖ Sources et licences
+
+Network Tools utilise ces services et données externes, dans le respect de leurs conditions :
+- **IPinfo** (IP publique, fournisseur, ville) — IP address data powered by IPinfo.
+- **CelesTrak** (orbites et statuts des satellites) — politique d'utilisation respectée : une même page au plus une fois par heure, téléchargements arrêtés sur toute erreur.
+- **OpenStreetMap / Nominatim** (recherche de lieu) — données © OpenStreetMap contributors, ODbL ; une requête par seconde au plus.
+- **RIPEstat** (Looking Glass), **macvendors.com** (option), **Cloudflare Speed Test**, flux RSS de la barre défilante.
+- Intégrés : **SGP.NET** (MIT), **Material Design In XAML Toolkit** (MIT), **.NET** (MIT), **Unicode CLDR** (licence Unicode V3), **Natural Earth** et **NOAA WMM2025** (domaine public), registre OUI de l'IEEE.
+
+Liste complète et avis de licence : [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). Dans l'outil : Options › Version › Sources et licences.
 
 ## 🐶 Sparky
 
