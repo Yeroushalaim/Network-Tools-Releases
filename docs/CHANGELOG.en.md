@@ -4,6 +4,15 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.3.0 "Sparky" — 30/11/2026
+
+- Additional themes provided by a module: Options › Appearance, “Additional themes” row (“Install themes” button when no theme module is installed), “Colour animation” and “Theme logo” depending on the theme. Module removed: automatic return to the Orange colour.
+- Themes module 1.0.2 (Options › Modules): Black and white (monochrome logo, black-and-white icon), Aluminium (Inter typeface), Green Code (phosphor green, dark mode enforced, character rain in Live throughput, phosphor logo of your choice) and Rainbow (animated colours offset for buttons and tiles according to their state, gradient logo).
+- Theme that enforces dark mode: the Light / Dark / Auto choice in the header is replaced by the theme name, animated; it is greyed out in Options.
+- Installer: “Create a Start menu shortcut” checkbox, as for the Desktop.
+- Sources and licences: Network Tools licence (Licence v1) and Inter typeface (SIL OFL 1.1).
+- Dashboard: the “Profile and thresholds to watch” card no longer shows “(chosen)” after a manually chosen profile.
+
 ## 3.2.0 "Sparky" — 29/11/2026
 
 - Toggles: smaller knob, surrounded by the track colour (same toggle size).
