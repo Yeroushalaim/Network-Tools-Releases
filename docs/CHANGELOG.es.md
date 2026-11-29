@@ -4,6 +4,14 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.2.0 « Sparky » — 29/11/2026
+
+- Interruptores: círculo más pequeño, rodeado por el color del carril (mismo tamaño de interruptor).
+- Diagnóstico: «Página de conexión» en su propia línea, alineada bajo «Prueba de MTU».
+- Opciones › Versión: «Conocer a Sparky» e «Historial de versiones» centrados.
+- Accesos directos: un solo acceso directo «Network Tools», sin número de versión, común al instalador y a Opciones › Inicio y acceso. Desmarcarlo lo elimina, marcarlo lo vuelve a crear; una actualización ya no vuelve a crear un acceso directo eliminado; el antiguo «Network Tools 3.0» se renombra; la desinstalación elimina los accesos directos.
+- Licencia: archivos LICENSE (francés, inglés, español, catalán).
+
 ## 3.1.2 « Sparky » — 29/11/2026
 
 - Módulo Apuntamiento VSAT 1.0.5 (catálogo, 29/11): «Calcular» alineado con «Buscar» y «Guardar este lugar», Google Maps al nivel de los campos; campo de la declinación a la derecha de su etiqueta; tarjetas más espaciadas.
