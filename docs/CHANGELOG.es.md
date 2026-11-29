@@ -4,9 +4,14 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
-## 3.1.0 beta 1 « Sparky » — 28/11/2026
+## 3.1.0 « Sparky » — 29/11/2026
 
-- Actualización desde la herramienta: búsqueda de la última versión en GitHub al iniciar y a petición (Opciones › Versión), descarga verificada (huella SHA-256), instalación silenciosa y reinicio. Actualización automática opcional (desactivada por defecto), con confirmación. Versión portátil: enlace a la página de descarga.
+- Panel: 2.ª tarjeta según el equipo (tarjeta móvil WWAN con operador y señal, si no Bluetooth; con una tarjeta Ethernet, Ethernet y Wi-Fi; mosaico gris si no hay ninguna). Bluetooth: estado e interruptor del Bluetooth de Windows. Interruptor Principal / Respaldo justo después del título. Mosaico IP pública en verde cuando se obtiene la dirección.
+- Ping continuo: un destino de la red local (puerta de enlace por defecto, o una dirección privada con un nombre mostrado, por ejemplo «Switch») y un destino de Internet (8.8.8.8 por defecto, nombre mostrado opcional).
+- Ventanas: Tráfico en directo y Ping continuo separados con una 2.ª línea centrada; ventanas de módulos y mosaicos separados en la barra de tareas, sin barra de título de Windows si la opción está activa; ancho mínimo calculado para que nada quede cortado; información sobre herramientas redondeada según el tema; número de compilación en Opciones › Versión.
+- Módulo Constelaciones de satélites 1.2.4: posición aproximada por la dirección IP mientras no se busque una ciudad, límite de CelesTrak (una descarga cada 2 horas por dirección IP) explicado con nuevo intento automático, zoom + / − en mosaico vertical.
+- Idiomas de las Opciones en el orden inglés, francés, español, catalán; README en inglés por defecto en GitHub.
+- Actualización desde la herramienta: búsqueda de la última versión en GitHub al iniciar y a petición (Opciones › Actualizaciones), descarga verificada (huella SHA-256), instalación silenciosa y reinicio. Actualización automática opcional (desactivada por defecto), con confirmación. Versión portátil: enlace a la página de descarga.
 - Catálogo de módulos (Opciones › Módulos): instalar, actualizar o desinstalar un módulo sin reinstalar la herramienta; módulos incompatibles señalados. Los módulos ya no se incluyen en el instalador ni en el ZIP.
 - Nuevo módulo Constelaciones de satélites (pestaña Satélites): Starlink, Amazon Leo, OneWeb, Guowang, Qianfan, Iridium e Inmarsat, cada una con su color; globo 3D o mapa en tiempo real (rotación y zoom con el ratón, fronteras, nombres de países, capitales y grandes ciudades al hacer zoom), estado de los satélites (operativos por defecto, filtros), búsqueda del lugar, satélites visibles desde su posición (elevación, dirección, distancia, duración de visibilidad).
 - Historial de versiones en GitHub, en los cuatro idiomas (botón Historial de versiones).
