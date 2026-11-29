@@ -4,6 +4,12 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.1.2 "Sparky" — 29/11/2026
+
+- VSAT pointing 1.0.2: the tool no longer freezes when resizing the window; compass always on the right, shrinking with the window and vertically centred on the cards.
+- “© OpenStreetMap contributors” aligned under the search field (VSAT pointing, Satellite constellations 1.2.6).
+- Options › Modules: “Refresh” button at the top of the list.
+
 ## 3.1.1 "Sparky" — 29/11/2026
 
 - Sources and licences: list of external services and data with their terms in Options › Version, in the settings of the Satellites, VSAT pointing and Looking Glass modules, in the READMEs and in `THIRD-PARTY-NOTICES.md` (full licence notices). “© OpenStreetMap contributors” shown under place searches.
