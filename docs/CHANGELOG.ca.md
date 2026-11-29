@@ -6,6 +6,7 @@ Contacte: admin-network-tools@alejandro-nicolas.fr
 
 ## 3.1.2 « Sparky » — 29/11/2026
 
+- Mòdul Apuntament VSAT 1.0.5 (catàleg, 29/11): «Calcular» alineat amb «Cercar» i «Desar aquest lloc», Google Maps al nivell dels camps; camp de la declinació a la dreta de la seva etiqueta; targetes més espaiades.
 - Mòdul Apuntament VSAT 1.0.4 (catàleg, 29/11): etiquetes enganxades al seu camp, llista de llocs amb l'amplada del camp de cerca; alçada mínima sense barra de desplaçament; la targeta Resultat creix amb la finestra i la brúixola acaba al nivell de l'última targeta.
 - Mòdul Apuntament VSAT 1.0.3 (catàleg, 29/11): camp de cerca, llista de llocs i latitud alineats; menció OpenStreetMap sota el camp sense desplaçar-lo; finestra mínima 1260 × 745; brúixola en una columna proporcional, centrada, mai més avall que l'última targeta.
 - Apuntament VSAT 1.0.2: l'eina ja no es bloqueja en redimensionar la finestra; brúixola sempre a la dreta, reduïda amb la finestra i centrada en alçada sobre les targetes.
