@@ -4,9 +4,14 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
-## 3.1.0 beta 1 « Sparky » — 28/11/2026
+## 3.1.0 « Sparky » — 29/11/2026
 
-- Actualització des de l'eina: cerca de la darrera versió a GitHub en iniciar i a petició (Opcions › Versió), baixada verificada (empremta SHA-256), instal·lació silenciosa i reinici. Actualització automàtica opcional (desactivada per defecte), amb confirmació. Versió portable: enllaç a la pàgina de baixada.
+- Tauler: 2a targeta segons l'equip (targeta mòbil WWAN amb operador i senyal, si no Bluetooth; amb una targeta Ethernet, Ethernet i Wi-Fi; mosaic gris si no n'hi ha cap). Bluetooth: estat i interruptor del Bluetooth de Windows. Interruptor Principal / Reserva just després del títol. Mosaic IP pública en verd quan s'obté l'adreça.
+- Ping continu: una destinació de la xarxa local (passarel·la per defecte, o una adreça privada amb un nom mostrat, per exemple «Switch») i una destinació d'Internet (8.8.8.8 per defecte, nom mostrat opcional).
+- Finestres: Trànsit en directe i Ping continu separats amb una 2a línia centrada; finestres de mòduls i mosaics separats a la barra de tasques, sense barra de títol de Windows si l'opció és activa; amplada mínima calculada perquè res no quedi tallat; indicadors de funció arrodonits segons el tema; número de compilació a Opcions › Versió.
+- Mòdul Constel·lacions de satèl·lits 1.2.4: posició aproximada per l'adreça IP mentre no se cerqui una ciutat, límit de CelesTrak (una baixada cada 2 hores per adreça IP) explicat amb nou intent automàtic, zoom + / − en mosaic vertical.
+- Idiomes de les Opcions en l'ordre anglès, francès, espanyol, català; README en anglès per defecte a GitHub.
+- Actualització des de l'eina: cerca de la darrera versió a GitHub en iniciar i a petició (Opcions › Actualitzacions), baixada verificada (empremta SHA-256), instal·lació silenciosa i reinici. Actualització automàtica opcional (desactivada per defecte), amb confirmació. Versió portable: enllaç a la pàgina de baixada.
 - Catàleg de mòduls (Opcions › Mòduls): instal·lar, actualitzar o desinstal·lar un mòdul sense reinstal·lar l'eina; mòduls incompatibles indicats. Els mòduls ja no s'inclouen a l'instal·lador ni al ZIP.
 - Nou mòdul Constel·lacions de satèl·lits (pestanya Satèl·lits): Starlink, Amazon Leo, OneWeb, Guowang, Qianfan, Iridium i Inmarsat, cadascuna amb el seu color; globus 3D o mapa en temps real (rotació i zoom amb el ratolí, fronteres, noms dels països, capitals i grans ciutats en fer zoom), estat dels satèl·lits (operatius per defecte, filtres), cerca del lloc, satèl·lits visibles des de la vostra posició (elevació, direcció, distància, durada de visibilitat).
 - Historial de versions a GitHub, en els quatre idiomes (botó Historial de versions).
