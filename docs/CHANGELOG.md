@@ -4,6 +4,12 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.1.2 « Sparky » — 29/11/2026
+
+- Pointage VSAT 1.0.2 : l'outil ne se fige plus en redimensionnant la fenêtre ; boussole toujours à droite, réduite avec la fenêtre et centrée en hauteur sur les cartes.
+- Mention « © OpenStreetMap contributors » alignée sous le champ de recherche (Pointage VSAT, Constellations de satellites 1.2.6).
+- Options › Modules : bouton « Actualiser » en haut de la liste.
+
 ## 3.1.1 « Sparky » — 29/11/2026
 
 - Sources et licences : liste des services et données externes avec leurs conditions dans Options › Version, dans les réglages des modules Satellites, Pointage VSAT et Looking Glass, dans les README et dans `THIRD-PARTY-NOTICES.md` (avis de licence complets). Mention « © OpenStreetMap contributors » sous les recherches de lieu.
