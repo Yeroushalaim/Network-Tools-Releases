@@ -142,6 +142,10 @@ dotnet publish src/NetworkTools.App/NetworkTools.App.csproj -c Release -r win-x6
 
 <img width="862" height="687" alt="image" src="https://github.com/user-attachments/assets/c962fb88-624d-4c18-a392-3ef7a0b53e96" />
 
+## ⚖ Licencia
+
+Network Tools se publica bajo la **Licencia v1**: todos los derechos reservados, gratuita para uso personal o no comercial, sin modificación ni reventa sin consentimiento por escrito, y reserva frente a la minería de datos y el entrenamiento de IA. Ver [LICENSE](../LICENSE). También en [English](../LICENSE) · [Français](LICENSE.fr.md) · [Català](LICENSE.ca.md) — texto español: [LICENSE.es.md](LICENSE.es.md).
+
 ## ⚖ Fuentes y licencias
 
 Network Tools utiliza estos servicios y datos externos, respetando sus condiciones:
