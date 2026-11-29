@@ -4,6 +4,14 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.2.0 "Sparky" — 29/11/2026
+
+- Toggles: smaller knob, surrounded by the track colour (same toggle size).
+- Diagnostics: “Sign-in page” on its own line, aligned under “MTU test”.
+- Options › Version: “Meet Sparky” and “Version history” centred.
+- Shortcuts: a single “Network Tools” shortcut, without version number, shared by the installer and Options › Startup and access. Unticking removes it, ticking recreates it; an update no longer recreates a removed shortcut; the old “Network Tools 3.0” is renamed; uninstalling removes the shortcuts.
+- Licence: LICENSE files (French, English, Spanish, Catalan).
+
 ## 3.1.2 "Sparky" — 29/11/2026
 
 - VSAT pointing module 1.0.5 (catalogue, 29/11): “Calculate” aligned with “Search” and “Save this place”, Google Maps level with the fields; declination field to the right of its label; more spacious cards.
