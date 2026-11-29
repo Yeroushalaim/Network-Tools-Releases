@@ -6,6 +6,7 @@ Contact: admin-network-tools@alejandro-nicolas.fr
 
 ## 3.1.2 "Sparky" — 29/11/2026
 
+- VSAT pointing module 1.0.5 (catalogue, 29/11): “Calculate” aligned with “Search” and “Save this place”, Google Maps level with the fields; declination field to the right of its label; more spacious cards.
 - VSAT pointing module 1.0.4 (catalogue, 29/11): labels next to their field, site list as wide as the search field; minimum height without scroll bar; the Result card grows with the window and the compass ends level with the last card.
 - VSAT pointing module 1.0.3 (catalogue, 29/11): search field, site list and latitude aligned; OpenStreetMap credit under the field without shifting it; minimum window 1260 × 745; compass in a proportional column, centred, never lower than the last card.
 - VSAT pointing 1.0.2: the tool no longer freezes when resizing the window; compass always on the right, shrinking with the window and vertically centred on the cards.
