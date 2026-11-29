@@ -1,0 +1,75 @@
+{
+  "catalogue": "modules",
+  "modules": [
+    {
+      "id": "LookingGlass",
+      "nom": "Looking Glass",
+      "description": "Les routes Internet vues de l'extérieur : préfixe et origine (RIPEstat), chemins AS par collecteur, looking glass publics.",
+      "version": "1.0.0",
+      "socleMinimum": "3.0",
+      "socleMaximum": "",
+      "icone": "Earth",
+      "expert": false,
+      "fichier": "NetworkTools.Module.LookingGlass.dll",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.LookingGlass_v1.0.0_1afae75f.dll",
+      "sha256": "1afae75f9be4cdf6c7abaf0aab7afb284f19c7a8b3cb05dd4776514d43f7ba45",
+      "taille": 14336
+    },
+    {
+      "id": "Serveurs",
+      "nom": "Serveurs",
+      "description": "Serveurs TFTP, FTP, SFTP/SCP et SNMP temporaires (durée maximale, arrêt à la fermeture, pare-feu limité au réseau local) et connexion à des serveurs distants.",
+      "version": "1.1.2",
+      "socleMinimum": "3.0",
+      "socleMaximum": "",
+      "icone": "ServerNetwork",
+      "expert": true,
+      "fichier": "NetworkTools.Module.Serveurs.dll",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Serveurs_v1.1.2_b9269fdb.dll",
+      "sha256": "b9269fdbf0b69bb59fc7428b6ab56a80255b0c6cee0c2fcd5925b62b7e525833",
+      "taille": 151552
+    },
+    {
+      "id": "Starlink",
+      "nom": "Constellations de satellites",
+      "description": "Starlink, Amazon Leo, OneWeb, Guowang, Qianfan, Iridium et Inmarsat en temps réel sur un globe ou une carte (pays, villes, statut des satellites), et satellites visibles depuis votre position.",
+      "version": "1.2.4",
+      "socleMinimum": "3.1",
+      "socleMaximum": "",
+      "icone": "SatelliteUplink",
+      "expert": false,
+      "fichier": "NetworkTools.Module.Starlink.dll",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Starlink_v1.2.4_05598252.dll",
+      "sha256": "055982525030e09fb92ba2af7d9c9c3eb990ba47f517bcc42013df1d9b7b7701",
+      "taille": 679424
+    },
+    {
+      "id": "Terminal",
+      "nom": "Terminal",
+      "description": "Terminal PowerShell intégré, aux couleurs de l'outil : session Administrateur (mode expert) ou commandes avec le compte de l'utilisateur connecté.",
+      "version": "1.1.0",
+      "socleMinimum": "3.0",
+      "socleMaximum": "",
+      "icone": "Console",
+      "expert": false,
+      "fichier": "NetworkTools.Module.Terminal.dll",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Terminal_v1.1.0_55e34d8f.dll",
+      "sha256": "55e34d8fb275ce178084e3a2da47b3f6a06139cb17e3c35c800201cc089895fb",
+      "taille": 56832
+    },
+    {
+      "id": "Vsat",
+      "nom": "Pointage VSAT",
+      "description": "Azimut, élévation et inclinaison du LNB pour pointer une antenne satellite, avec boussole et sites enregistrés.",
+      "version": "1.0.0",
+      "socleMinimum": "3.0",
+      "socleMaximum": "",
+      "icone": "SatelliteVariant",
+      "expert": false,
+      "fichier": "NetworkTools.Module.Vsat.dll",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Vsat_v1.0.0_99120cdb.dll",
+      "sha256": "99120cdb1c3b92a43346ff965930d1a9353d7f2bc950befee5b62d4aec7ad90e",
+      "taille": 54784
+    }
+  ]
+}
