@@ -4,6 +4,12 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.1.2 « Sparky » — 29/11/2026
+
+- Apuntament VSAT 1.0.2: l'eina ja no es bloqueja en redimensionar la finestra; brúixola sempre a la dreta, reduïda amb la finestra i centrada en alçada sobre les targetes.
+- Menció «© OpenStreetMap contributors» alineada sota el camp de cerca (Apuntament VSAT, Constel·lacions de satèl·lits 1.2.6).
+- Opcions › Mòduls: botó «Actualitzar» a dalt de la llista.
+
 ## 3.1.1 « Sparky » — 29/11/2026
 
 - Fonts i llicències: llista dels serveis i dades externs amb les seves condicions a Opcions › Versió, als ajustos dels mòduls Satèl·lits, Apuntament VSAT i Looking Glass, als README i a `THIRD-PARTY-NOTICES.md` (avisos de llicència complets). Menció «© OpenStreetMap contributors» sota les cerques de lloc.
