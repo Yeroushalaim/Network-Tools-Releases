@@ -11,8 +11,8 @@
       "icone": "Earth",
       "expert": false,
       "fichier": "NetworkTools.Module.LookingGlass.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.LookingGlass_v1.0.1_4c1a3165.dll",
-      "sha256": "4c1a31655e336251b15769b87e12e193f6651fd423de4cec7dd9333d9227e9f7",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.LookingGlass_v1.0.1_50c88581.dll",
+      "sha256": "50c8858104721a8f7fee092e3a4c2fbc4a6eccf6996d97ae7cea4a6ab7c9f62e",
       "taille": 26112
     },
     {
@@ -25,8 +25,8 @@
       "icone": "ServerNetwork",
       "expert": true,
       "fichier": "NetworkTools.Module.Serveurs.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Serveurs_v1.1.2_2b621d14.dll",
-      "sha256": "2b621d146411600b5ba3ad425b1ffecaab11f8529682214c483115a42a6d0a53",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Serveurs_v1.1.2_799456d4.dll",
+      "sha256": "799456d423e67e2565a8dfaa5e9f9893d6372486adde466d1d736dc62d532249",
       "taille": 151552
     },
     {
@@ -39,8 +39,8 @@
       "icone": "SatelliteUplink",
       "expert": false,
       "fichier": "NetworkTools.Module.Starlink.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Starlink_v1.2.6_04ccdc05.dll",
-      "sha256": "04ccdc05e0adb711cb49777b384b63510b2665daa5367db798f46f93ebd3c5f4",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Starlink_v1.2.6_21696206.dll",
+      "sha256": "216962065eb471b87609a96496db2101e78f0cb595ebe96bb6be5c1b520ff4da",
       "taille": 692736
     },
     {
@@ -53,9 +53,23 @@
       "icone": "Console",
       "expert": false,
       "fichier": "NetworkTools.Module.Terminal.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Terminal_v1.1.0_4659e9e6.dll",
-      "sha256": "4659e9e68c2ec2652eaf20fe96c47691b71405aaee30aaa32e037be14be2c6d0",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Terminal_v1.1.0_5776732b.dll",
+      "sha256": "5776732b01b8ef1f997ed16f7ab0350e5479e2a6c3ef74fa75eac292eff4c633",
       "taille": 56832
+    },
+    {
+      "id": "Themes",
+      "nom": "Thèmes",
+      "description": "Thèmes de couleurs supplémentaires : Noir et blanc, Aluminium, Code Vert et Arc-en-ciel (Options › Apparence).",
+      "version": "1.0.0",
+      "socleMinimum": "3.3",
+      "socleMaximum": "",
+      "icone": "PaletteSwatchOutline",
+      "expert": false,
+      "fichier": "NetworkTools.Module.Themes.dll",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Themes_v1.0.0_66c881b0.dll",
+      "sha256": "66c881b059e2abf43e2e3c8b21dc22f1817d9ea3f309506a179005e34e3dc5fb",
+      "taille": 674304
     },
     {
       "id": "Vsat",
@@ -67,8 +81,8 @@
       "icone": "SatelliteVariant",
       "expert": false,
       "fichier": "NetworkTools.Module.Vsat.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Vsat_v1.0.5_5db8e266.dll",
-      "sha256": "5db8e266f8d6d1c3b4c8a4a35116d6264b5747456cf2729f04c5306ddc7cf3ad",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Vsat_v1.0.5_3067264f.dll",
+      "sha256": "3067264f340cba93c8712b801b93ed54a47b100da6266483cb83bb3cde1cb9ee",
       "taille": 67072
     }
   ]
