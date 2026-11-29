@@ -7,7 +7,7 @@
 <h1 align="center">Network Tools</h1>
 
 <p align="center"><b>Network diagnostics for Windows, in Material Design 3 style</b><br>
-Version 3.1.0 "Sparky" stable · 2.4.32: previous version, fixes only</p>
+Version 3.1.1 "Sparky" stable · 2.4.32: previous version, fixes only</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -141,6 +141,17 @@ dotnet publish src/NetworkTools.App/NetworkTools.App.csproj -c Release -r win-x6
 <img width="1624" height="812" alt="image" src="https://github.com/user-attachments/assets/daf00d4c-762a-4398-b0fd-5aace17f9b6f" />
 
 <img width="862" height="687" alt="image" src="https://github.com/user-attachments/assets/c962fb88-624d-4c18-a392-3ef7a0b53e96" />
+
+## ⚖ Sources and licences
+
+Network Tools uses these external services and data, in line with their terms:
+- **IPinfo** (public IP, provider, city) — IP address data powered by IPinfo.
+- **CelesTrak** (satellite orbits and status) — usage policy respected: the same page at most once per hour, downloads stopped on any error.
+- **OpenStreetMap / Nominatim** (place search) — data © OpenStreetMap contributors, ODbL; at most one request per second.
+- **RIPEstat** (Looking Glass), **macvendors.com** (optional), **Cloudflare Speed Test**, RSS feeds of the scrolling bar.
+- Built in: **SGP.NET** (MIT), **Material Design In XAML Toolkit** (MIT), **.NET** (MIT), **Unicode CLDR** (Unicode License V3), **Natural Earth** and **NOAA WMM2025** (public domain), IEEE OUI listing.
+
+Full list and licence notices: [docs/THIRD-PARTY-NOTICES.md](docs/THIRD-PARTY-NOTICES.md). In the tool: Options › Version › Sources and licences.
 
 ## 🐶 Sparky
 
