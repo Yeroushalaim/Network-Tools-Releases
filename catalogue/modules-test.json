@@ -5,15 +5,15 @@
       "id": "LookingGlass",
       "nom": "Looking Glass",
       "description": "Les routes Internet vues de l'extérieur : préfixe et origine (RIPEstat), chemins AS par collecteur, looking glass publics.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "socleMinimum": "3.0",
       "socleMaximum": "",
       "icone": "Earth",
       "expert": false,
       "fichier": "NetworkTools.Module.LookingGlass.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.LookingGlass_v1.0.0_20eb5dd4.dll",
-      "sha256": "20eb5dd46549144428da59177e0625962ec45b59bec2f5e4e281ba5a750c7eff",
-      "taille": 14336
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.LookingGlass_v1.0.1_89d8ebc3.dll",
+      "sha256": "89d8ebc3c47ae0aaf25f98f4c2a9fa10e90efa313455d0e8248ed72f9ec4b5b9",
+      "taille": 26112
     },
     {
       "id": "Serveurs",
@@ -25,23 +25,23 @@
       "icone": "ServerNetwork",
       "expert": true,
       "fichier": "NetworkTools.Module.Serveurs.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Serveurs_v1.1.2_a97d718c.dll",
-      "sha256": "a97d718c0c7d391a028cfc510140a1b0113a97b7e0ca7191003a9e5094907982",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Serveurs_v1.1.2_64b1a34d.dll",
+      "sha256": "64b1a34d445f8eef189daa2219d1f9b965bd685baf077518fbf466adff3d7574",
       "taille": 151552
     },
     {
       "id": "Starlink",
       "nom": "Constellations de satellites",
       "description": "Starlink, Amazon Leo, OneWeb, Guowang, Qianfan, Iridium et Inmarsat en temps réel sur un globe ou une carte (pays, villes, statut des satellites), et satellites visibles depuis votre position.",
-      "version": "1.2.4",
+      "version": "1.2.5",
       "socleMinimum": "3.1",
       "socleMaximum": "",
       "icone": "SatelliteUplink",
       "expert": false,
       "fichier": "NetworkTools.Module.Starlink.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Starlink_v1.2.4_981f6191.dll",
-      "sha256": "981f619187e71ca43a9242d302515c31a11f5bdcf17312a26708991b4c74a206",
-      "taille": 679424
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Starlink_v1.2.5_d41150d6.dll",
+      "sha256": "d41150d6d376afabef362b51f365111ef122fdf8b9e8c1cf1c1ee84ea3db2e36",
+      "taille": 692736
     },
     {
       "id": "Terminal",
@@ -53,23 +53,23 @@
       "icone": "Console",
       "expert": false,
       "fichier": "NetworkTools.Module.Terminal.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Terminal_v1.1.0_ba1d952e.dll",
-      "sha256": "ba1d952e0e31c7467a8db6cf8d01a3888dcffaf9a7f0fd33485740d18c3ab267",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Terminal_v1.1.0_c54ce77a.dll",
+      "sha256": "c54ce77ae1a438cf23968301583a2d12b814736c34e0111c330d866fbd453954",
       "taille": 56832
     },
     {
       "id": "Vsat",
       "nom": "Pointage VSAT",
       "description": "Azimut, élévation et inclinaison du LNB pour pointer une antenne satellite, avec boussole et sites enregistrés.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "socleMinimum": "3.0",
       "socleMaximum": "",
       "icone": "SatelliteVariant",
       "expert": false,
       "fichier": "NetworkTools.Module.Vsat.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Vsat_v1.0.0_3ec8e50f.dll",
-      "sha256": "3ec8e50fe886ba7bc4775edb7150ddf78167038a47172e5b1f88dbb5696c0e80",
-      "taille": 54784
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Vsat_v1.0.1_9cb57dfa.dll",
+      "sha256": "9cb57dfa063f859b18bc843fd2af6f5005dd7cc5f756ad5557f2a6d5176e8cfe",
+      "taille": 66048
     }
   ]
 }
