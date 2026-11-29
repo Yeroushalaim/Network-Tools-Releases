@@ -4,6 +4,15 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.3.0 « Sparky » — 30/11/2026
+
+- Temes addicionals proporcionats per un mòdul: Opcions › Aparença, línia «Temes addicionals» (botó «Instal·lar temes» si no hi ha cap mòdul de temes instal·lat), «Animació dels colors» i «Logotip del tema» segons el tema. Mòdul eliminat: retorn automàtic al color Taronja.
+- Mòdul Temes 1.0.2 (Opcions › Mòduls): Blanc i negre (logotip monocrom, icona blanc i negre), Alumini (tipus de lletra Inter), Codi Verd (verd fòsfor, fosc imposat, pluja de caràcters al Cabal en directe, logotip fòsfor a triar) i Arc de Sant Martí (colors animats i desfasats per als botons i les rajoles segons el seu estat, logotip en degradat).
+- Tema que imposa el fosc: l'elecció Clar / Fosc / Auto de la capçalera es substitueix pel nom del tema, animat; apareix atenuada a les Opcions.
+- Instal·lador: casella «Crea una drecera al menú Inici», com per a l'Escriptori.
+- Fonts i llicències: llicència de Network Tools (Llicència v1) i tipus de lletra Inter (SIL OFL 1.1).
+- Tauler: la targeta «Perfil i llindars a vigilar» ja no mostra «(triat)» després d'un perfil triat a mà.
+
 ## 3.2.0 « Sparky » — 29/11/2026
 
 - Interruptors: cercle més petit, envoltat pel color del carril (mateixa mida d'interruptor).
