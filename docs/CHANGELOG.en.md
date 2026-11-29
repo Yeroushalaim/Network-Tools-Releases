@@ -4,9 +4,14 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
-## 3.1.0 beta 1 "Sparky" — 28/11/2026
+## 3.1.0 "Sparky" — 29/11/2026
 
-- Update from the tool: checks GitHub for the latest version at startup and on demand (Options › Version), verified download (SHA-256 hash), silent installation then restart. Optional automatic update (off by default), with confirmation. Portable version: link to the download page.
+- Dashboard: 2nd adapter depending on the computer (WWAN mobile adapter with operator and signal, otherwise Bluetooth; with an Ethernet adapter, Ethernet and Wi-Fi; grey tile if there is none). Bluetooth: Windows Bluetooth state and switch. Primary / Backup switch right after the title. Public IP tile in green once the address is obtained.
+- Continuous ping: a local network target (gateway by default, or a private address with a display name, for example “Switch”) and an Internet target (8.8.8.8 by default, optional display name).
+- Windows: detached Live traffic and Continuous ping with a centred 2nd line; module windows and detached tiles in the taskbar, without the Windows title bar when the option is on; minimum width calculated so nothing is cut off; rounded themed tooltips; build number in Options › Version.
+- Satellite constellations module 1.2.4: approximate position from the IP address until a city is searched, CelesTrak limit (one download every 2 hours per IP address) explained with automatic retry, + / − zoom in a vertical tile.
+- Options languages in the order English, French, Spanish, Catalan; README in English by default on GitHub.
+- Update from the tool: checks GitHub for the latest version at startup and on demand (Options › Updates), verified download (SHA-256 hash), silent installation then restart. Optional automatic update (off by default), with confirmation. Portable version: link to the download page.
 - Module catalogue (Options › Modules): install, update or uninstall a single module without reinstalling the tool; incompatible modules flagged. Modules are no longer shipped in the installer or the ZIP.
 - New Satellite constellations module (Satellites tab): Starlink, Amazon Leo, OneWeb, Guowang, Qianfan, Iridium and Inmarsat, each with its own colour; 3D globe or map in real time (mouse rotation and zoom, borders, country names, capitals and major cities when zooming), satellite status (operational by default, filters), place search, satellites visible from your position (elevation, direction, distance, visibility time).
 - Version history on GitHub, in all four languages (Version history button).
