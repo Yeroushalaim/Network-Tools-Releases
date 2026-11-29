@@ -4,6 +4,15 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.3.0 « Sparky » — 30/11/2026
+
+- Temas adicionales proporcionados por un módulo: Opciones › Apariencia, línea «Temas adicionales» (botón «Instalar temas» si no hay ningún módulo de temas instalado), «Animación de los colores» y «Logotipo del tema» según el tema. Módulo eliminado: vuelta automática al color Naranja.
+- Módulo Temas 1.0.2 (Opciones › Módulos): Blanco y negro (logotipo monocromo, icono blanco y negro), Aluminio (fuente Inter), Código Verde (verde fósforo, oscuro impuesto, lluvia de caracteres en el Caudal en directo, logotipo fósforo a elegir) y Arcoíris (colores animados y desfasados para los botones y los mosaicos según su estado, logotipo degradado).
+- Tema que impone el modo oscuro: la elección Claro / Oscuro / Auto del encabezado se sustituye por el nombre del tema, animado; aparece atenuada en las Opciones.
+- Instalador: casilla «Crear un acceso directo en el menú Inicio», como para el Escritorio.
+- Fuentes y licencias: licencia de Network Tools (Licencia v1) y fuente Inter (SIL OFL 1.1).
+- Panel: la tarjeta «Perfil y umbrales a vigilar» ya no muestra «(elegido)» tras un perfil elegido a mano.
+
 ## 3.2.0 « Sparky » — 29/11/2026
 
 - Interruptores: círculo más pequeño, rodeado por el color del carril (mismo tamaño de interruptor).
