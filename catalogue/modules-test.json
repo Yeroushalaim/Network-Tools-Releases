@@ -11,8 +11,8 @@
       "icone": "Earth",
       "expert": false,
       "fichier": "NetworkTools.Module.LookingGlass.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.LookingGlass_v1.0.1_9b3d530a.dll",
-      "sha256": "9b3d530abd25879a3cf24f7a561b87c06e88f31812928f07cfcca6056a283daf",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.LookingGlass_v1.0.1_7adb0896.dll",
+      "sha256": "7adb0896671e9bd046e83d50594e55fdf4a7d63d8e11af0a90dae01d57d8d693",
       "taille": 26112
     },
     {
@@ -25,8 +25,8 @@
       "icone": "ServerNetwork",
       "expert": true,
       "fichier": "NetworkTools.Module.Serveurs.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Serveurs_v1.1.2_2f367fb7.dll",
-      "sha256": "2f367fb7b2a6acb632c8284b0e4450fccd3dbfde732e0238bd1fa82c24293e86",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Serveurs_v1.1.2_4c705ac2.dll",
+      "sha256": "4c705ac2c27c0f5982d4de0145f33fff463b1d0de8bcc9b2bac0f659fcf5b094",
       "taille": 151552
     },
     {
@@ -39,8 +39,8 @@
       "icone": "SatelliteUplink",
       "expert": false,
       "fichier": "NetworkTools.Module.Starlink.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Starlink_v1.2.6_86181e86.dll",
-      "sha256": "86181e864d19acfaebd7fc00c2f5d9a52769323f00c109551e3ae75c925da47a",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Starlink_v1.2.6_2a54bf36.dll",
+      "sha256": "2a54bf369e4e447b27883eebadd2a3a9f53179f5a0a2c1f5b8d47c222850d8b8",
       "taille": 692736
     },
     {
@@ -53,23 +53,23 @@
       "icone": "Console",
       "expert": false,
       "fichier": "NetworkTools.Module.Terminal.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Terminal_v1.1.0_c879395c.dll",
-      "sha256": "c879395c1aafe1866580f497bbba06a4381b9646146cae83f86ad10a87e747aa",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Terminal_v1.1.0_213dc30c.dll",
+      "sha256": "213dc30cdb49e9939d7f66175dcb98f8cb49416fadc8edd08d650d16de39cb59",
       "taille": 56832
     },
     {
       "id": "Themes",
       "nom": "Thèmes",
       "description": "Thèmes de couleurs supplémentaires : Noir et blanc, Aluminium, Code Vert et Arc-en-ciel (Options › Apparence).",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "socleMinimum": "3.3",
       "socleMaximum": "",
       "icone": "PaletteSwatchOutline",
       "expert": false,
       "fichier": "NetworkTools.Module.Themes.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Themes_v1.0.1_c4d8e00c.dll",
-      "sha256": "c4d8e00c86b1ec9e471107bafc4850ba79b7d8bde29d64523bb32c2ea966faed",
-      "taille": 713216
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Themes_v1.0.2_7981acc4.dll",
+      "sha256": "7981acc45f5df6e1ee566b79021dde5236c2d5763ccb8a19f2f6632a782c2a6f",
+      "taille": 909312
     },
     {
       "id": "Vsat",
@@ -81,8 +81,8 @@
       "icone": "SatelliteVariant",
       "expert": false,
       "fichier": "NetworkTools.Module.Vsat.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Vsat_v1.0.5_303ad02b.dll",
-      "sha256": "303ad02bcba0c99bef62fe55c6521f5783c30564262ffe3bb44399e6c7cd1bcf",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Vsat_v1.0.5_014b6750.dll",
+      "sha256": "014b67502ac92f931f155d8a1cfe4aa7c3cda920f690215554599a27e1095b54",
       "taille": 67072
     }
   ]
