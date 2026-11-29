@@ -6,6 +6,7 @@ Contacto: admin-network-tools@alejandro-nicolas.fr
 
 ## 3.1.2 « Sparky » — 29/11/2026
 
+- Módulo Apuntamiento VSAT 1.0.3 (catálogo, 29/11): campo de búsqueda, lista de sitios y latitud alineados; mención OpenStreetMap bajo el campo sin desplazarlo; ventana mínima 1260 × 745; brújula en una columna proporcional, centrada, nunca más abajo que la última tarjeta.
 - Apuntamiento VSAT 1.0.2: la herramienta ya no se bloquea al redimensionar la ventana; brújula siempre a la derecha, reducida con la ventana y centrada en altura sobre las tarjetas.
 - Mención «© OpenStreetMap contributors» alineada bajo el campo de búsqueda (Apuntamiento VSAT, Constelaciones de satélites 1.2.6).
 - Opciones › Módulos: botón «Actualizar» arriba de la lista.
