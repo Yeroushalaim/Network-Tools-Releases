@@ -7,7 +7,7 @@
 <h1 align="center">Network Tools</h1>
 
 <p align="center"><b>Diagnòstic de xarxa per a Windows, amb estil Material Design 3</b><br>
-Versió 3.1.1 «Sparky» estable · 2.4.32: versió anterior, només correccions</p>
+Versió 3.1.2 «Sparky» estable · 2.4.32: versió anterior, només correccions</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
