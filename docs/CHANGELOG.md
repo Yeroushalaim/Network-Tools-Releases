@@ -6,6 +6,7 @@ Contact : admin-network-tools@alejandro-nicolas.fr
 
 ## 3.1.2 « Sparky » — 29/11/2026
 
+- Module Pointage VSAT 1.0.3 (catalogue, 29/11) : champ de recherche, liste des sites et latitude alignés ; mention OpenStreetMap sous le champ sans le décaler ; fenêtre minimum 1260 × 745 ; boussole dans une colonne proportionnelle, centrée, jamais plus bas que la dernière carte.
 - Pointage VSAT 1.0.2 : l'outil ne se fige plus en redimensionnant la fenêtre ; boussole toujours à droite, réduite avec la fenêtre et centrée en hauteur sur les cartes.
 - Mention « © OpenStreetMap contributors » alignée sous le champ de recherche (Pointage VSAT, Constellations de satellites 1.2.6).
 - Options › Modules : bouton « Actualiser » en haut de la liste.
