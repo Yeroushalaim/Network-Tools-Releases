@@ -4,6 +4,12 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.1.1 « Sparky » — 29/11/2026
+
+- Fuentes y licencias: lista de los servicios y datos externos con sus condiciones en Opciones › Versión, en los ajustes de los módulos Satélites, Apuntamiento VSAT y Looking Glass, en los README y en `THIRD-PARTY-NOTICES.md` (avisos de licencia completos). Mención «© OpenStreetMap contributors» bajo las búsquedas de lugar.
+- Módulo Constelaciones de satélites 1.2.5: política de CelesTrak respetada («Actualizar las órbitas» como máximo una vez por hora, descargas detenidas ante cualquier respuesta distinta de 200 hasta reiniciar).
+- Búsqueda de lugar (Apuntamiento VSAT 1.0.1, Satélites): una solicitud por segundo como máximo a Nominatim, aplicación identificada con una dirección de contacto. Looking Glass 1.0.1: solicitudes a RIPEstat identificadas.
+
 ## 3.1.0 « Sparky » — 29/11/2026
 
 - Panel: 2.ª tarjeta según el equipo (tarjeta móvil WWAN con operador y señal, si no Bluetooth; con una tarjeta Ethernet, Ethernet y Wi-Fi; mosaico gris si no hay ninguna). Bluetooth: estado e interruptor del Bluetooth de Windows. Interruptor Principal / Respaldo justo después del título. Mosaico IP pública en verde cuando se obtiene la dirección.
