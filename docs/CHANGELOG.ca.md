@@ -4,6 +4,12 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.1.1 « Sparky » — 29/11/2026
+
+- Fonts i llicències: llista dels serveis i dades externs amb les seves condicions a Opcions › Versió, als ajustos dels mòduls Satèl·lits, Apuntament VSAT i Looking Glass, als README i a `THIRD-PARTY-NOTICES.md` (avisos de llicència complets). Menció «© OpenStreetMap contributors» sota les cerques de lloc.
+- Mòdul Constel·lacions de satèl·lits 1.2.5: política de CelesTrak respectada («Actualitzar les òrbites» com a màxim una vegada per hora, baixades aturades davant qualsevol resposta diferent de 200 fins a reiniciar).
+- Cerca de lloc (Apuntament VSAT 1.0.1, Satèl·lits): una sol·licitud per segon com a màxim a Nominatim, aplicació identificada amb una adreça de contacte. Looking Glass 1.0.1: sol·licituds a RIPEstat identificades.
+
 ## 3.1.0 « Sparky » — 29/11/2026
 
 - Tauler: 2a targeta segons l'equip (targeta mòbil WWAN amb operador i senyal, si no Bluetooth; amb una targeta Ethernet, Ethernet i Wi-Fi; mosaic gris si no n'hi ha cap). Bluetooth: estat i interruptor del Bluetooth de Windows. Interruptor Principal / Reserva just després del títol. Mosaic IP pública en verd quan s'obté l'adreça.
