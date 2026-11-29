@@ -4,6 +4,14 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.2.0 « Sparky » — 29/11/2026
+
+- Interruptors: cercle més petit, envoltat pel color del carril (mateixa mida d'interruptor).
+- Diagnòstic: «Pàgina de connexió» en la seva pròpia línia, alineada sota «Prova de MTU».
+- Opcions › Versió: «Conèixer Sparky» i «Historial de versions» centrats.
+- Dreceres: una sola drecera «Network Tools», sense número de versió, comuna a l'instal·lador i a Opcions › Inici i accés. Desmarcar-la l'elimina, marcar-la la torna a crear; una actualització ja no torna a crear una drecera eliminada; l'antiga «Network Tools 3.0» es canvia de nom; la desinstal·lació elimina les dreceres.
+- Llicència: fitxers LICENSE (francès, anglès, espanyol, català).
+
 ## 3.1.2 « Sparky » — 29/11/2026
 
 - Mòdul Apuntament VSAT 1.0.5 (catàleg, 29/11): «Calcular» alineat amb «Cercar» i «Desar aquest lloc», Google Maps al nivell dels camps; camp de la declinació a la dreta de la seva etiqueta; targetes més espaiades.
@@ -200,11 +208,11 @@ Contacte: admin-network-tools@alejandro-nicolas.fr
 ## 2.4.31 « Sparky » — 20/11/2026
 
 - Opcions: «Buy me a coffee» passa a la barra inferior, a l'esquerra, a l'altura del botó Tanca.
-- Opcions › Versió: «Conèixer en Sparky» i «Historial de versions» l'un al costat de l'altre, alineats a l'esquerra.
+- Opcions › Versió: «Conèixer Sparky» i «Historial de versions» l'un al costat de l'altre, alineats a l'esquerra.
 
 ## 2.4.30 « Sparky » — 20/11/2026
 
-- Opcions › Versió: «Conèixer en Sparky» en la seva pròpia línia; a la línia inferior, «Buy me a coffee» a l'esquerra i «Historial de versions» a la dreta.
+- Opcions › Versió: «Conèixer Sparky» en la seva pròpia línia; a la línia inferior, «Buy me a coffee» a l'esquerra i «Historial de versions» a la dreta.
 
 ## 2.4.29 « Sparky » — 20/11/2026
 
