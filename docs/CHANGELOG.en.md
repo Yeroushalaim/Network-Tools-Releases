@@ -4,6 +4,12 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.1.1 "Sparky" — 29/11/2026
+
+- Sources and licences: list of external services and data with their terms in Options › Version, in the settings of the Satellites, VSAT pointing and Looking Glass modules, in the READMEs and in `THIRD-PARTY-NOTICES.md` (full licence notices). “© OpenStreetMap contributors” shown under place searches.
+- Satellite constellations module 1.2.5: CelesTrak policy respected (“Refresh orbits” at most once per hour, downloads stopped on any non-200 response until restart).
+- Place search (VSAT pointing 1.0.1, Satellites): at most one request per second to Nominatim, application identified with a contact address. Looking Glass 1.0.1: RIPEstat requests identified.
+
 ## 3.1.0 "Sparky" — 29/11/2026
 
 - Dashboard: 2nd adapter depending on the computer (WWAN mobile adapter with operator and signal, otherwise Bluetooth; with an Ethernet adapter, Ethernet and Wi-Fi; grey tile if there is none). Bluetooth: Windows Bluetooth state and switch. Primary / Backup switch right after the title. Public IP tile in green once the address is obtained.
