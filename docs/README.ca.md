@@ -7,7 +7,7 @@
 <h1 align="center">Network Tools</h1>
 
 <p align="center"><b>Diagnòstic de xarxa per a Windows, amb estil Material Design 3</b><br>
-Versió 3.1.0 «Sparky» estable · 2.4.32: versió anterior, només correccions</p>
+Versió 3.1.1 «Sparky» estable · 2.4.32: versió anterior, només correccions</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -141,6 +141,17 @@ dotnet publish src/NetworkTools.App/NetworkTools.App.csproj -c Release -r win-x6
 <img width="1624" height="812" alt="image" src="https://github.com/user-attachments/assets/daf00d4c-762a-4398-b0fd-5aace17f9b6f" />
 
 <img width="862" height="687" alt="image" src="https://github.com/user-attachments/assets/c962fb88-624d-4c18-a392-3ef7a0b53e96" />
+
+## ⚖ Fonts i llicències
+
+Network Tools utilitza aquests serveis i dades externs, respectant-ne les condicions:
+- **IPinfo** (IP pública, proveïdor, ciutat) — IP address data powered by IPinfo.
+- **CelesTrak** (òrbites i estats dels satèl·lits) — política d'ús respectada: una mateixa pàgina com a màxim una vegada per hora, baixades aturades davant qualsevol error.
+- **OpenStreetMap / Nominatim** (cerca de lloc) — dades © col·laboradors d'OpenStreetMap, ODbL; una sol·licitud per segon com a màxim.
+- **RIPEstat** (Looking Glass), **macvendors.com** (opció), **Cloudflare Speed Test**, fonts RSS de la barra de desplaçament.
+- Integrats: **SGP.NET** (MIT), **Material Design In XAML Toolkit** (MIT), **.NET** (MIT), **Unicode CLDR** (llicència Unicode V3), **Natural Earth** i **NOAA WMM2025** (domini públic), registre OUI de l'IEEE.
+
+Llista completa i avisos de llicència: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). A l'eina: Opcions › Versió › Fonts i llicències.
 
 ## 🐶 Sparky
 
