@@ -4,6 +4,15 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.4.0 "Sparky" — 30/11/2026
+
+- Themes module 1.1.2 (requires 3.4): full Aluminium (grey buttons, action in blue, Close and Clear in red, links as text; underlined tabs; inset selectors; white tiles with state dot and edge; soft shadows; header without line), multicolour Rainbow icon, Green Code with phosphor-green action buttons and electric-blue, phosphor-green, electric yellow and red tiles.
+- Detached tiles: the top bar only appears on mouse hover; the content uses the full height.
+- The user's mapped network drives are available in the tool (Import, Export…), even though it runs as administrator.
+- Live throughput: smoother character rain in full screen; the tool stays responsive.
+- Question and input windows: the bottom is no longer cut off when the Windows title bar is hidden.
+- Internet speed tile: unit shown for both directions ("↓ … Mb/s · ↑ … Mb/s").
+
 ## 3.3.0 "Sparky" — 30/11/2026
 
 - Additional themes provided by a module: Options › Appearance, “Additional themes” row (“Install themes” button when no theme module is installed), “Colour animation” and “Theme logo” depending on the theme. Module removed: automatic return to the Orange colour.
