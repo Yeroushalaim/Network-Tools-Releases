@@ -4,6 +4,15 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.4.0 « Sparky » — 30/11/2026
+
+- Module Thèmes 1.1.2 (nécessite la 3.4) : Aluminium complet (boutons gris, action en bleu, Fermer et Effacer en rouge, liens en texte ; onglets soulignés ; sélecteurs en encart ; tuiles blanches avec pastille et liseré d'état ; ombres douces ; en-tête sans trait), icône Arc-en-ciel multicolore, Code Vert avec boutons d'action en vert phosphore et tuiles en bleu électrique, vert phosphore, jaune et rouge électriques.
+- Tuiles détachées : la barre du haut n'apparaît qu'au survol de la souris ; le contenu prend toute la hauteur.
+- Lecteurs réseau de l'utilisateur disponibles dans l'outil (Importer, Exporter…), malgré l'exécution en administrateur.
+- Débit en direct : pluie de caractères plus fluide en plein écran ; l'outil reste réactif.
+- Fenêtres de question et de saisie : le bas n'est plus coupé quand la barre de titre de Windows est masquée.
+- Tuile Débit Internet : unité affichée pour les deux sens (« ↓ … Mb/s · ↑ … Mb/s »).
+
 ## 3.3.0 « Sparky » — 30/11/2026
 
 - Thèmes supplémentaires fournis par un module : Options › Apparence, ligne « Thèmes supplémentaires » (bouton « Installer des thèmes » si aucun module de thèmes n'est installé), « Animation des couleurs » et « Logo du thème » selon le thème. Module retiré : retour automatique à la couleur Orange.
