@@ -4,6 +4,15 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.4.0 « Sparky » — 30/11/2026
+
+- Módulo Temas 1.1.2 (requiere la 3.4): Aluminio completo (botones grises, acción en azul, Cerrar y Borrar en rojo, enlaces como texto; pestañas subrayadas; selectores insertados; mosaicos blancos con indicador y borde de estado; sombras suaves; encabezado sin línea), icono Arcoíris multicolor, Código Verde con botones de acción en verde fósforo y mosaicos en azul eléctrico, verde fósforo, amarillo y rojo eléctricos.
+- Mosaicos separados: la barra superior solo aparece al pasar el ratón; el contenido ocupa toda la altura.
+- Unidades de red del usuario disponibles en la herramienta (Importar, Exportar…), aunque se ejecute como administrador.
+- Caudal en directo: lluvia de caracteres más fluida a pantalla completa; la herramienta sigue respondiendo.
+- Ventanas de pregunta y de entrada: la parte inferior ya no queda cortada cuando la barra de título de Windows está oculta.
+- Mosaico Velocidad de Internet: unidad mostrada en ambos sentidos («↓ … Mb/s · ↑ … Mb/s»).
+
 ## 3.3.0 « Sparky » — 30/11/2026
 
 - Temas adicionales proporcionados por un módulo: Opciones › Apariencia, línea «Temas adicionales» (botón «Instalar temas» si no hay ningún módulo de temas instalado), «Animación de los colores» y «Logotipo del tema» según el tema. Módulo eliminado: vuelta automática al color Naranja.
