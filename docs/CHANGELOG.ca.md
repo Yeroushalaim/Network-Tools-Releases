@@ -4,6 +4,15 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.4.0 « Sparky » — 30/11/2026
+
+- Mòdul Temes 1.1.2 (requereix la 3.4): Alumini complet (botons grisos, acció en blau, Tanca i Esborra en vermell, enllaços com a text; pestanyes subratllades; selectors encastats; rajoles blanques amb indicador i vora d'estat; ombres suaus; capçalera sense línia), icona Arc de Sant Martí multicolor, Codi Verd amb botons d'acció en verd fòsfor i rajoles en blau elèctric, verd fòsfor, groc i vermell elèctrics.
+- Rajoles separades: la barra superior només apareix en passar el ratolí; el contingut ocupa tota l'alçada.
+- Unitats de xarxa de l'usuari disponibles a l'eina (Importa, Exporta…), tot i executar-se com a administrador.
+- Cabal en directe: pluja de caràcters més fluida a pantalla completa; l'eina continua responent.
+- Finestres de pregunta i d'entrada: la part inferior ja no queda tallada quan la barra de títol de Windows està amagada.
+- Rajola Velocitat d'Internet: unitat mostrada en tots dos sentits («↓ … Mb/s · ↑ … Mb/s»).
+
 ## 3.3.0 « Sparky » — 30/11/2026
 
 - Temes addicionals proporcionats per un mòdul: Opcions › Aparença, línia «Temes addicionals» (botó «Instal·lar temes» si no hi ha cap mòdul de temes instal·lat), «Animació dels colors» i «Logotip del tema» segons el tema. Mòdul eliminat: retorn automàtic al color Taronja.
