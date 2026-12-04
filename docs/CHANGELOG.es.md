@@ -4,6 +4,13 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.4.1 « Sparky » — 30/11/2026
+
+- Accesos directos del Escritorio y del menú Inicio: tras una instalación, recuperan el icono del tema elegido en cuanto arranca la herramienta (antes: icono naranja hasta el siguiente cambio de tema).
+- Botones de acción: durante una acción, color de acción del tema atenuado (antes: amarillo oliva o marrón según el tema); botón no disponible atenuado, en todos los temas.
+- Fuentes y licencias: DB-IP Lite, RDAP, WHOIS y resolutores DNS públicos añadidos, y una sección de Agradecimientos para todos los proyectos y servicios utilizados.
+- Descripciones de los módulos DNS/WHOIS, SSL/TLS, Conexiones y Traceroute ♾️ traducidas en Opciones › Módulos.
+
 ## 3.4.0 « Sparky » — 30/11/2026
 
 - Módulo Temas 1.1.2 (requiere la 3.4): Aluminio completo (botones grises, acción en azul, Cerrar y Borrar en rojo, enlaces como texto; pestañas subrayadas; selectores insertados; mosaicos blancos con indicador y borde de estado; sombras suaves; encabezado sin línea), icono Arcoíris multicolor, Código Verde con botones de acción en verde fósforo y mosaicos en azul eléctrico, verde fósforo, amarillo y rojo eléctricos.
