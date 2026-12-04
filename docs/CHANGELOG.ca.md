@@ -4,6 +4,18 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.0 « Sparky » — 04/12/2026
+
+- Escàner de xarxa: identifica els aparells que no donen el seu nom, amb noves opcions: mDNS / Bonjour (iPhone, Mac, Chromecast, impressores), UPnP / SSDP (nom, fabricant i model de TV, altaveus, càmeres i routers); l'opció Ports comuns llegeix també el títol de la pàgina web i el nom del certificat, i reconeix iPhone, Google Cast i càmeres.
+- Temes Matrix i Codi Verd: un conill blanc corre amb fluïdesa durant l'escaneig de xarxa, a baix de la pàgina, fins al final de l'escaneig (en lloc de l'avís, retirat).
+- Escàner: escolta dels anuncis mDNS (objectes Xiaomi, Dyson, HomeKit…), nom de Google Home dels Chromecast i Google Nest, identificadors de certificat ignorats, « .local » eliminat.
+- Rajola Senyal Wi-Fi: « Senyal ocult per Windows » quan la ubicació de Windows està desactivada (Windows 11 24H2 i posteriors), en lloc de « No connectat ».
+- Noms dels perfils de connexió traduïts (« Estàndard (tipus desconegut) »…).
+- Compilacions: fitxers de prova conservats 7 dies a GitHub.
+- Registre: sense fals avís « tema no trobat » en iniciar amb un tema de mòdul (Matrix, Codi Verd…); resultat de l'escolta mDNS de l'escaneig.
+- Satèl·lits: la roda del ratolí amplia el globus sense girar-lo (l'eix ja no s'inclina).
+- Mòdul Constel·lacions de satèl·lits reanomenat « Satèl·lits » (fitxer NetworkTools.Module.Satellites.dll): suprimiu l'antic NetworkTools.Module.Starlink.dll de la carpeta Modules si hi és.
+
 ## 3.4.1 « Sparky » — 30/11/2026
 
 - Dreceres de l'Escriptori i del menú Inici: després d'una instal·lació, recuperen la icona del tema triat en iniciar l'eina (abans: icona taronja fins al següent canvi de tema).
