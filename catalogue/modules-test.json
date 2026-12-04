@@ -11,8 +11,8 @@
       "icone": "Web",
       "expert": false,
       "fichier": "NetworkTools.Module.Connexions.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Connexions_v1.3.1_c32e7017.dll",
-      "sha256": "c32e701706d54ba2ff419a96abe6086dd806bf092a134def8872351534c2f8e1",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Connexions_v1.3.1_c26100de.dll",
+      "sha256": "c26100deb0a02671afef56bdac0d3d77b9c4d53987c5c6cd6a31b608f7c69058",
       "taille": 245248
     },
     {
@@ -25,8 +25,8 @@
       "icone": "Dns",
       "expert": false,
       "fichier": "NetworkTools.Module.Dns.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Dns_v1.0.1_98d6d45f.dll",
-      "sha256": "98d6d45f5a2919c415bc1f9fe01ff2aea9e98e35c8eaf09c54050e0aa5dcaae4",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Dns_v1.0.1_7321dcc1.dll",
+      "sha256": "7321dcc109bb26ca2e46e43c6f8786ac27ca4a35a487c1843aa20dbe4fa6a3d6",
       "taille": 60416
     },
     {
@@ -39,9 +39,23 @@
       "icone": "Earth",
       "expert": false,
       "fichier": "NetworkTools.Module.LookingGlass.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.LookingGlass_v1.0.1_4c98ddfb.dll",
-      "sha256": "4c98ddfb86c2d88dc11b4442b89a7d2fe3fcfd3e47d9e8bc2d998b053afeaca9",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.LookingGlass_v1.0.1_81e532eb.dll",
+      "sha256": "81e532ebd55a18718f0044895db00f2ce9b1f1434a218996aff3def603a78dc2",
       "taille": 26112
+    },
+    {
+      "id": "Satellites",
+      "nom": "Satellites",
+      "description": "Starlink, Amazon Leo, OneWeb, Guowang, Qianfan, Iridium et satellites géostationnaires (Inmarsat, Intelsat, SES, Eutelsat, Arabsat, Yahsat, Hispasat) en temps réel sur un globe ou une carte, et satellites visibles depuis votre position.",
+      "version": "1.4.0",
+      "socleMinimum": "3.1",
+      "socleMaximum": "",
+      "icone": "SatelliteUplink",
+      "expert": false,
+      "fichier": "NetworkTools.Module.Satellites.dll",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Satellites_v1.4.0_4daf2971.dll",
+      "sha256": "4daf29719f636324f2e00eca6e352cade2e08fc463e2b2eba54b4acbfe7fac45",
+      "taille": 697344
     },
     {
       "id": "Serveurs",
@@ -53,8 +67,8 @@
       "icone": "ServerNetwork",
       "expert": true,
       "fichier": "NetworkTools.Module.Serveurs.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Serveurs_v1.1.2_d697ad2e.dll",
-      "sha256": "d697ad2ec03a711bc2bd66af61bdc548d12ec122423f640e7f0eff0985381cd0",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Serveurs_v1.1.2_4b6171b0.dll",
+      "sha256": "4b6171b088f163404d41993b367031a189e37ee8bc52baf8db154fc7273474b3",
       "taille": 151552
     },
     {
@@ -67,23 +81,9 @@
       "icone": "Certificate",
       "expert": false,
       "fichier": "NetworkTools.Module.Ssl.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Ssl_v1.1.0_8a4a23bc.dll",
-      "sha256": "8a4a23bc47c5c2752e03b125f66c10737515d134610d5c13d64b92e88cbe57e0",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Ssl_v1.1.0_9c701b9d.dll",
+      "sha256": "9c701b9d359e531370c371d3b0916fce2259210b08b95c00a035a9cc53b03d10",
       "taille": 46080
-    },
-    {
-      "id": "Starlink",
-      "nom": "Satellites",
-      "description": "Starlink, Amazon Leo, OneWeb, Guowang, Qianfan, Iridium et satellites géostationnaires (Inmarsat, Intelsat, SES, Eutelsat, Arabsat, Yahsat, Hispasat) en temps réel sur un globe ou une carte, et satellites visibles depuis votre position.",
-      "version": "1.3.2",
-      "socleMinimum": "3.1",
-      "socleMaximum": "",
-      "icone": "SatelliteUplink",
-      "expert": false,
-      "fichier": "NetworkTools.Module.Starlink.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Starlink_v1.3.2_098a128d.dll",
-      "sha256": "098a128de9a86befd08593cc05ec7940daf8e75cf42e363e442fb8aa14198784",
-      "taille": 697344
     },
     {
       "id": "Terminal",
@@ -95,8 +95,8 @@
       "icone": "Console",
       "expert": false,
       "fichier": "NetworkTools.Module.Terminal.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Terminal_v1.1.0_48a692ec.dll",
-      "sha256": "48a692ecb7dd0edd1a6ce8fe50f3585181f60ef22b5d7db3e114b100d3e70370",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Terminal_v1.1.0_70d9968b.dll",
+      "sha256": "70d9968be9e0a656fc5958f34c347fae763684e886e20155b5b6f2de43ab7dea",
       "taille": 56832
     },
     {
@@ -109,8 +109,8 @@
       "icone": "PaletteSwatchOutline",
       "expert": false,
       "fichier": "NetworkTools.Module.Themes.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Themes_v1.1.2_ee2bccc1.dll",
-      "sha256": "ee2bccc17614460d4d76e17f0913347bdc742085f88a4c92c7f59147858f58fe",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Themes_v1.1.2_37e487e1.dll",
+      "sha256": "37e487e1c77adabd4d1dff2565907da209113fe676a94d2bb35989953e29b5c6",
       "taille": 974336
     },
     {
@@ -123,8 +123,8 @@
       "icone": "Routes",
       "expert": false,
       "fichier": "NetworkTools.Module.Traceroute.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Traceroute_v1.1.0_16013d70.dll",
-      "sha256": "16013d708adc473f88e1f2f3104303aa56a537b157b3dd03429ecf5c487dad2c",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Traceroute_v1.1.0_6043fece.dll",
+      "sha256": "6043fece899b561a6c41558ce0d16b0007c0d32943d1703ead35dd16884c9d75",
       "taille": 50688
     },
     {
@@ -137,8 +137,8 @@
       "icone": "SatelliteVariant",
       "expert": false,
       "fichier": "NetworkTools.Module.Vsat.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Vsat_v1.0.5_ab90f9be.dll",
-      "sha256": "ab90f9be6ec00ac52ea0648626a3f983cb44b0572f6fbe88f0905d486ae2a1b8",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Vsat_v1.0.5_a8af03eb.dll",
+      "sha256": "a8af03ebec2d5be073adbad1b8948db1aa787c558e11e9de442e4b9185780a25",
       "taille": 67072
     }
   ]
