@@ -4,6 +4,13 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.4.1 « Sparky » — 30/11/2026
+
+- Dreceres de l'Escriptori i del menú Inici: després d'una instal·lació, recuperen la icona del tema triat en iniciar l'eina (abans: icona taronja fins al següent canvi de tema).
+- Botons d'acció: durant una acció, color d'acció del tema atenuat (abans: groc oliva o marró segons el tema); botó no disponible atenuat, en tots els temes.
+- Fonts i llicències: DB-IP Lite, RDAP, WHOIS i resolutors DNS públics afegits, i una secció d'Agraïments per a tots els projectes i serveis utilitzats.
+- Descripcions dels mòduls DNS/WHOIS, SSL/TLS, Connexions i Traceroute ♾️ traduïdes a Opcions › Mòduls.
+
 ## 3.4.0 « Sparky » — 30/11/2026
 
 - Mòdul Temes 1.1.2 (requereix la 3.4): Alumini complet (botons grisos, acció en blau, Tanca i Esborra en vermell, enllaços com a text; pestanyes subratllades; selectors encastats; rajoles blanques amb indicador i vora d'estat; ombres suaus; capçalera sense línia), icona Arc de Sant Martí multicolor, Codi Verd amb botons d'acció en verd fòsfor i rajoles en blau elèctric, verd fòsfor, groc i vermell elèctrics.
