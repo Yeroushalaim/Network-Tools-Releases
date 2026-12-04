@@ -4,6 +4,13 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.4.1 "Sparky" — 30/11/2026
+
+- Desktop and Start menu shortcuts: after an installation, they take the chosen theme's icon as soon as the tool starts (before: orange icon until the next theme change).
+- Action buttons: while an action runs, the theme's action colour, dimmed (before: olive yellow or brown depending on the theme); unavailable buttons dimmed, in every theme.
+- Sources and licences: DB-IP Lite, RDAP, WHOIS and public DNS resolvers added, plus an Acknowledgements section for all the projects and services used.
+- Descriptions of the DNS/WHOIS, SSL/TLS, Connections and Traceroute ♾️ modules translated in Options › Modules.
+
 ## 3.4.0 "Sparky" — 30/11/2026
 
 - Themes module 1.1.2 (requires 3.4): full Aluminium (grey buttons, action in blue, Close and Clear in red, links as text; underlined tabs; inset selectors; white tiles with state dot and edge; soft shadows; header without line), multicolour Rainbow icon, Green Code with phosphor-green action buttons and electric-blue, phosphor-green, electric yellow and red tiles.
