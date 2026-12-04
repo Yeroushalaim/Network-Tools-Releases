@@ -4,6 +4,18 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.0 « Sparky » — 04/12/2026
+
+- Scanner réseau : identification des appareils qui ne donnent pas leur nom, avec de nouvelles options : mDNS / Bonjour (iPhone, Mac, Chromecast, imprimantes), UPnP / SSDP (nom, fabricant et modèle des TV, enceintes, caméras et box) ; l'option Ports courants lit aussi le titre de la page web et le nom du certificat, et reconnaît iPhone, Google Cast et caméras.
+- Thèmes Matrix et Code Vert : un lapin blanc court pendant le scan réseau, en bas de la page, de façon fluide jusqu'à la fin du scan (à la place du bandeau d'avertissement, retiré).
+- Scanner : écoute des annonces mDNS (objets Xiaomi, Dyson, HomeKit…), nom Google Home des Chromecast et Google Nest, identifiants de certificat ignorés, « .local » retiré.
+- Tuile Signal Wi-Fi : « Signal masqué par Windows » quand la localisation de Windows est désactivée (Windows 11 24H2 et suivants), au lieu de « Non connecté ».
+- Noms des profils de connexion traduits (« Standard (type inconnu) »…).
+- Compilations : fichiers de test gardés 7 jours sur GitHub.
+- Journal : plus de faux avertissement « thème introuvable » au démarrage avec un thème de module (Matrix, Code Vert…) ; résultat de l'écoute mDNS du scan.
+- Satellites : la molette zoome le globe sans le faire tourner (l'axe ne bascule plus).
+- Module Constellations de satellites renommé « Satellites » (fichier NetworkTools.Module.Satellites.dll) : supprimez l'ancien NetworkTools.Module.Starlink.dll du dossier Modules s'il y est.
+
 ## 3.4.1 « Sparky » — 30/11/2026
 
 - Raccourcis du Bureau et du menu Démarrer : après une installation, ils reprennent l'icône du thème choisi dès le démarrage de l'outil (avant : icône orange jusqu'au prochain changement de thème).
