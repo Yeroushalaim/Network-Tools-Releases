@@ -183,7 +183,7 @@ authorization of the copyright holder.
 SPDX-License-Identifier: Unicode-3.0
 ```
 
-### Natural Earth (countries, borders, capitals and cities in the Satellites module)
+### Natural Earth (countries, borders, capitals and cities in the Satellites module; world map in the Connections module)
 https://www.naturalearthdata.com — public domain. Made with Natural Earth.
 
 ### NOAA World Magnetic Model WMM2025 (VSAT pointing module)
@@ -191,6 +191,13 @@ https://www.ncei.noaa.gov/products/world-magnetic-model — public domain (U.S. 
 
 ### IEEE Registration Authority (built-in manufacturer list)
 https://standards.ieee.org/products-programs/regauth/ — derived from the IEEE public listing of MAC address assignments.
+
+## Data downloaded by Network Tools
+
+### DB-IP Lite (Connections module)
+IP to Country Lite, IP to ASN Lite and, on request, IP to City Lite databases, downloaded by each user from DB-IP (they are not shipped with Network Tools) and read locally: no IP address is sent to an online service.
+https://db-ip.com — Creative Commons Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/).
+Attribution shown in the Connections tab and in its options: <a href='https://db-ip.com'>IP Geolocation by DB-IP</a>
 
 ## Online services queried by Network Tools
 
@@ -203,3 +210,29 @@ https://standards.ieee.org/products-programs/regauth/ — derived from the IEEE 
 | macvendors.com | Manufacturer from a MAC address (option, off by default) | Free API without key: 1 request per second, 1,000 per day — https://macvendors.com/api |
 | Cloudflare Speed Test | Speed test and load test | Cloudflare online services terms — https://www.cloudflare.com/website-terms/ |
 | RSS feeds (Zero Day Initiative, FortiGuard, Microsoft, Zataz…) | Scrolling bar | Titles and links only, owned by each publisher |
+| DB-IP (download.db-ip.com) | Monthly Lite databases (Connections module) | CC BY 4.0, see above — https://db-ip.com/db/lite.php |
+| rdap.org and the registries' RDAP servers | WHOIS of a domain, IP address or AS (DNS/WHOIS module) | Public RDAP service (RFC 9082/9083); data owned by each registry — https://about.rdap.org |
+| IANA WHOIS and the registries' WHOIS servers (port 43) | WHOIS when RDAP does not answer (DNS/WHOIS module) | Each registry's WHOIS terms of use: one lookup at a time, no bulk use — https://www.iana.org/whois |
+| Public DNS resolvers (Cloudflare 1.1.1.1, Google 8.8.8.8, Quad9 9.9.9.9) | DNS queries and server comparison (DNS/WHOIS module) | Each operator's terms — https://1.1.1.1 , https://developers.google.com/speed/public-dns/terms , https://quad9.net/service/privacy |
+
+## Acknowledgements
+
+Network Tools stands on the work of many people. Thank you to all the developers, contributors and organisations behind:
+
+- **.NET and WPF** (Microsoft and the .NET community), on which the whole application is built.
+- **Material Design In XAML Toolkit** — James Willock, Mulholland Software and all its contributors — for the interface.
+- **SGP.NET** — Colby Newman and contributors — for satellite predictions.
+- **Inter** — Rasmus Andersson and the Inter Project Authors — for the Aluminium theme typeface.
+- **Unicode CLDR** — the Unicode Consortium and its contributors — for country and language names.
+- **Natural Earth** — its volunteer cartographers and the North American Cartographic Information Society — for the maps.
+- **NOAA / NCEI and the British Geological Survey** — for the World Magnetic Model.
+- **IEEE Registration Authority** — for the MAC address assignments.
+- **DB-IP** — for the free Lite geolocation databases.
+- **IPinfo, CelesTrak (Dr T.S. Kelso), OpenStreetMap contributors and Nominatim, RIPE NCC (RIPEstat), macvendors.com and Cloudflare** — for the online services.
+- **IANA, the regional Internet registries and the domain registries** — for RDAP and WHOIS.
+- **Cloudflare, Google Public DNS and Quad9** — for the public DNS resolvers.
+- **The publishers of the RSS feeds** (Zero Day Initiative, FortiGuard, Microsoft, Zataz and others) — for keeping everyone informed.
+- **Inno Setup** — Jordan Russell and Martijn Laan — for the installer.
+- **mtr and WinMTR** — Matt Kimball, Roger Wolff and the WinMTR authors — whose continuous traceroute inspired the Traceroute module (no code reused).
+- **badssl.com** — Lucas Garron, April King and contributors — whose test sites help check the SSL/TLS module.
+- **GitHub** — for hosting and GitHub Actions, which build every version.
