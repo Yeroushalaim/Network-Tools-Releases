@@ -4,6 +4,12 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.3 «Sparky» — 05/12/2026
+
+- Tauler: Trànsit en directe i Ping continu poden tenir doble alçada, amb el nou botó dels seus mosaics o Opcions › Tauler (Automàtic per defecte: doble alçada quan la finestra és prou alta, per exemple a pantalla completa). Si falta espai, no canvia res.
+- Barra de desplaçament: desplaçament fluid, fins i tot a pantalla completa i en pantalles de més de 60 Hz.
+- Cabal en directe: nous models Indicadors (mesurador refet, graduat, amb el pic del minut), Anells, Xifres grans, Mapa de calor, Flames i Explosions, sempre ↓ a l'esquerra i ↑ a la dreta, amb els colors del tema (foc natural com a opció per a les Flames). Es retiren Corba i Ona (els antics mesuradors passen a Indicadors, la resta a Paquets).
+
 ## 3.5.2 «Sparky» — 05/12/2026
 
 - Mòduls: un mòdul de temes personal (com Matrix) torna a carregar-se; la 3.5.1 l'ignorava sense avisar.
