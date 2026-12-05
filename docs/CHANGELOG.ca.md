@@ -4,6 +4,12 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.4 «Sparky» — 05/12/2026
+
+- Cabal en directe: l'eina recorda el cabal màxim de la connexió, per separat en ↓ i ↑ (proves de velocitat i directe, limitat per la velocitat de la targeta). Indicadors i Anells s'omplen a la velocitat màxima i es reajusten de seguida si se supera; botó «Tornar a aprendre» a Opcions › Tauler.
+- Flames: el foc ocupa tot el mig mosaic a velocitat màxima i puja fins a dalt.
+- Explosions: d'una per segon navegant a una vintena per segon a velocitat màxima, segons el màxim de la connexió.
+
 ## 3.5.3 «Sparky» — 05/12/2026
 
 - Tauler: Trànsit en directe i Ping continu poden tenir doble alçada, amb el nou botó dels seus mosaics o Opcions › Tauler (Automàtic per defecte: doble alçada quan la finestra és prou alta, per exemple a pantalla completa). Si falta espai, no canvia res.
