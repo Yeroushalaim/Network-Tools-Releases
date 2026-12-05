@@ -4,6 +4,12 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.3 « Sparky » — 05/12/2026
+
+- Tableau de bord : Trafic en direct et Ping continu peuvent prendre une hauteur double, avec le nouveau bouton de leurs tuiles ou Options › Tableau de bord (Automatique par défaut : double hauteur quand la fenêtre est assez haute, en plein écran par exemple). Quand la place manque, rien ne change.
+- Barre défilante : défilement fluide, même en plein écran et sur les écrans à plus de 60 Hz.
+- Débit en direct : nouveaux modèles Compteurs (jauge refaite, graduée, avec le pic de la minute), Anneaux, Grands chiffres, Carte thermique, Flammes et Explosions, toujours ↓ à gauche et ↑ à droite, aux couleurs du thème (feu naturel en option pour les Flammes). Courbe et Onde sont retirées (Jauges devient Compteurs, les autres passent sur Paquets).
+
 ## 3.5.2 « Sparky » — 05/12/2026
 
 - Modules : un module de thèmes personnel (comme Matrix) est de nouveau chargé ; la 3.5.1 l'ignorait sans message.
