@@ -4,6 +4,13 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.1 «Sparky» — 05/12/2026
+
+- Text més nítid a tot arreu: les ombres de les targetes, les rajoles del Tauler, els menús i els indicadors de funció es dibuixen a part, sota el contingut (feien borrós el text, sobretot amb Alumini i lletres petites).
+- Selectors (Clar / Fosc / Auto, idioma, color, subpestanyes): l'opció activa sobre una pastilla del color d'accent, text contrastat, sense ombra ni negreta, amb un fons suau en passar el ratolí, en tots els temes.
+- Menys negreta als textos petits (puntuació, estats de les impressores, infografia).
+- Mòduls: les biblioteques que acompanyen un mòdul (per exemple WebView2 del mòdul Tor) ja no s'indiquen com a «Mòdul il·legible» en iniciar; un mòdul amb un tipus secundari que no es carrega es carrega igualment.
+
 ## 3.5.0 « Sparky » — 04/12/2026
 
 - Escàner de xarxa: identifica els aparells que no donen el seu nom, amb noves opcions: mDNS / Bonjour (iPhone, Mac, Chromecast, impressores), UPnP / SSDP (nom, fabricant i model de TV, altaveus, càmeres i routers); l'opció Ports comuns llegeix també el títol de la pàgina web i el nom del certificat, i reconeix iPhone, Google Cast i càmeres.
