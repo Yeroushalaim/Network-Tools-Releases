@@ -4,6 +4,13 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.1 "Sparky" — 05/12/2026
+
+- Sharper text everywhere: the shadows of cards, Dashboard tiles, menus and tooltips are drawn separately, under the content (they made text blurry, especially with Aluminium and small fonts).
+- Selectors (Light / Dark / Auto, language, colour, sub-tabs): the active choice sits on an accent-coloured pill, with contrasted text, no shadow or bold, and a light background on hover, in every theme.
+- Less bold on small text (score, printer states, infographic).
+- Modules: libraries shipped with a module (for example the Tor module's WebView2) are no longer reported as "Unreadable module" at start-up; a module whose secondary type fails to load is still loaded.
+
 ## 3.5.0 "Sparky" — 04/12/2026
 
 - Network scanner: identifies devices that do not give their name, with new options: mDNS / Bonjour (iPhone, Mac, Chromecast, printers), UPnP / SSDP (name, maker and model of TVs, speakers, cameras and routers); the Common ports option also reads the web page title and certificate name, and recognises iPhones, Google Cast and cameras.
