@@ -4,6 +4,13 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.1 « Sparky » — 05/12/2026
+
+- Texte plus net partout : les ombres des cartes, des tuiles du Tableau de bord, des menus et des info-bulles sont dessinées à part, sous le contenu (elles rendaient le texte flou, surtout avec Aluminium et les petites polices).
+- Sélecteurs (Clair / Sombre / Auto, langue, couleur, sous-onglets) : choix actif sur une pastille à la couleur d'accent, texte contrasté, sans ombre ni gras, avec un fond léger au survol, dans tous les thèmes.
+- Moins de gras sur les petits textes (score, états des imprimantes, infographie).
+- Modules : les bibliothèques livrées avec un module (par exemple WebView2 du module Tor) ne sont plus signalées « Module illisible » au démarrage ; un module dont un type annexe ne se charge pas est quand même chargé.
+
 ## 3.5.0 « Sparky » — 04/12/2026
 
 - Scanner réseau : identification des appareils qui ne donnent pas leur nom, avec de nouvelles options : mDNS / Bonjour (iPhone, Mac, Chromecast, imprimantes), UPnP / SSDP (nom, fabricant et modèle des TV, enceintes, caméras et box) ; l'option Ports courants lit aussi le titre de la page web et le nom du certificat, et reconnaît iPhone, Google Cast et caméras.
