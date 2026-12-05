@@ -4,6 +4,12 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.4 « Sparky » — 05/12/2026
+
+- Débit en direct : l'outil retient le débit maximal de ta connexion, séparément en ↓ et en ↑ (tests de débit et direct, borné par la vitesse de la carte). Compteurs et Anneaux sont pleins à la vitesse maximale et se réajustent aussitôt si elle est dépassée ; bouton « Réapprendre » dans Options › Tableau de bord.
+- Flammes : le foyer s'étend sur toute la demi-tuile à pleine vitesse, et monte jusqu'en haut.
+- Explosions : de une par seconde en surf léger à une vingtaine par seconde à pleine vitesse, d'après le débit maximal de la connexion.
+
 ## 3.5.3 « Sparky » — 05/12/2026
 
 - Tableau de bord : Trafic en direct et Ping continu peuvent prendre une hauteur double, avec le nouveau bouton de leurs tuiles ou Options › Tableau de bord (Automatique par défaut : double hauteur quand la fenêtre est assez haute, en plein écran par exemple). Quand la place manque, rien ne change.
