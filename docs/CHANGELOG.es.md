@@ -4,6 +4,12 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.3 «Sparky» — 05/12/2026
+
+- Panel: Tráfico en directo y Ping continuo pueden tener doble altura, con el nuevo botón de sus mosaicos u Opciones › Panel (Automático por defecto: doble altura cuando la ventana es lo bastante alta, por ejemplo en pantalla completa). Si falta espacio, nada cambia.
+- Barra de desplazamiento: desplazamiento fluido, incluso en pantalla completa y en pantallas de más de 60 Hz.
+- Caudal en directo: nuevos modelos Indicadores (medidor rehecho, graduado, con el pico del minuto), Anillos, Cifras grandes, Mapa de calor, Llamas y Explosiones, siempre ↓ a la izquierda y ↑ a la derecha, con los colores del tema (fuego natural como opción para las Llamas). Se retiran Curva y Onda (los antiguos medidores pasan a Indicadores, el resto a Paquetes).
+
 ## 3.5.2 «Sparky» — 05/12/2026
 
 - Módulos: un módulo de temas personal (como Matrix) vuelve a cargarse; la 3.5.1 lo ignoraba sin avisar.
