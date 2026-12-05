@@ -4,6 +4,13 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.2 «Sparky» — 05/12/2026
+
+- Mòduls: un mòdul de temes personal (com Matrix) torna a carregar-se; la 3.5.1 l'ignorava sense avisar.
+- Opcions › Aparença: nova línia «Temes personals» per als temes dels vostres mòduls personals, sota «Temes addicionals».
+- Canvi de tema: les finestres ja obertes (mapa del circuit, finestres de mòduls…) també reben la nova icona; una finestra amb icona pròpia (navegador del mòdul Tor) la conserva.
+- Cerca d'actualitzacions bloquejada pel tallafoc (kill switch del mòdul Tor): el registre ho indica clarament.
+
 ## 3.5.1 «Sparky» — 05/12/2026
 
 - Text més nítid a tot arreu: les ombres de les targetes, les rajoles del Tauler, els menús i els indicadors de funció es dibuixen a part, sota el contingut (feien borrós el text, sobretot amb Alumini i lletres petites).
