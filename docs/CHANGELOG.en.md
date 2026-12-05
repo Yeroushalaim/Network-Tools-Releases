@@ -4,6 +4,12 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.4 “Sparky” — 05/12/2026
+
+- Live throughput: the tool remembers your connection's maximum throughput, separately for ↓ and ↑ (speed tests and live traffic, capped by the adapter speed). Gauges and Rings are full at maximum speed and readjust immediately if it is exceeded; “Relearn” button in Options › Dashboard.
+- Flames: the fire spreads over the whole half-tile at full speed and rises to the top.
+- Explosions: from about one per second when browsing to about twenty per second at full speed, based on the connection maximum.
+
 ## 3.5.3 “Sparky” — 05/12/2026
 
 - Dashboard: Live traffic and Continuous ping can take a double height, with the new button on their tiles or Options › Dashboard (Automatic by default: double height when the window is tall enough, e.g. full screen). When space is short, nothing changes.
