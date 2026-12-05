@@ -4,6 +4,13 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.2 "Sparky" — 05/12/2026
+
+- Modules: a personal theme module (such as Matrix) is loaded again; 3.5.1 silently ignored it.
+- Options › Appearance: new "Personal themes" row for the themes of your personal modules, under "Additional themes".
+- Theme change: windows already open (circuit map, module windows…) also get the new icon; a window with its own icon (Tor module browser) keeps it.
+- Update check blocked by the firewall (Tor module kill switch): the log now says so clearly.
+
 ## 3.5.1 "Sparky" — 05/12/2026
 
 - Sharper text everywhere: the shadows of cards, Dashboard tiles, menus and tooltips are drawn separately, under the content (they made text blurry, especially with Aluminium and small fonts).
