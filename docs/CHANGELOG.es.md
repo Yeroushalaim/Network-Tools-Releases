@@ -4,6 +4,12 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.4 «Sparky» — 05/12/2026
+
+- Caudal en directo: la herramienta recuerda el caudal máximo de tu conexión, por separado en ↓ y ↑ (pruebas de velocidad y directo, limitado por la velocidad de la tarjeta). Indicadores y Anillos se llenan a la velocidad máxima y se reajustan al momento si se supera; botón «Volver a aprender» en Opciones › Panel.
+- Llamas: el fuego ocupa todo el medio mosaico a velocidad máxima y sube hasta arriba.
+- Explosiones: de una por segundo navegando a unas veinte por segundo a velocidad máxima, según el máximo de la conexión.
+
 ## 3.5.3 «Sparky» — 05/12/2026
 
 - Panel: Tráfico en directo y Ping continuo pueden tener doble altura, con el nuevo botón de sus mosaicos u Opciones › Panel (Automático por defecto: doble altura cuando la ventana es lo bastante alta, por ejemplo en pantalla completa). Si falta espacio, nada cambia.
