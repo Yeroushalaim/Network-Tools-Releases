@@ -215,6 +215,7 @@ Attribution shown in the Connections tab and in its options: <a href='https://db
 | IANA WHOIS and the registries' WHOIS servers (port 43) | WHOIS when RDAP does not answer (DNS/WHOIS module) | Each registry's WHOIS terms of use: one lookup at a time, no bulk use — https://www.iana.org/whois |
 | Public DNS resolvers (Cloudflare 1.1.1.1, Google 8.8.8.8, Quad9 9.9.9.9) | DNS queries and server comparison (DNS/WHOIS module) | Each operator's terms — https://1.1.1.1 , https://developers.google.com/speed/public-dns/terms , https://quad9.net/service/privacy |
 | Game platforms' public measurement points: Valve (Steam Datagram Relay list, GetSDRConfig), NVIDIA (GeForce NOW status page), Epic Games (Fortnite ping endpoints), Blizzard (support test addresses), Riot Games (League of Legends addresses), Amazon Web Services (regional EC2 endpoints) | Ping, jitter and loss to game servers (Gaming module); only ping or a TCP connection, no data sent | Each platform's terms — https://partner.steamgames.com/doc/features/multiplayer/steamdatagramrelay , https://status.geforcenow.com , https://www.epicgames.com/help , https://support.blizzard.com/article/000007870 |
+| NVD (National Vulnerability Database, NIST), CISA KEV catalog, EPSS (FIRST.org), Shodan InternetDB, Certificate Transparency / crt.sh, Have I Been Pwned | Known flaws, actively-exploited flaws, exploitation probability, ports/flaws seen from the Internet, subdomains and breach links (Vulnerabilities module) | This product uses the NVD API but is not endorsed or certified by the NVD. Other sources under their respective terms; cached and queried at a limited rate — https://nvd.nist.gov , https://www.cisa.gov/known-exploited-vulnerabilities-catalog , https://www.first.org/epss , https://internetdb.shodan.io , https://crt.sh , https://haveibeenpwned.com |
 
 ## Acknowledgements
 
@@ -237,4 +238,5 @@ Network Tools stands on the work of many people. Thank you to all the developers
 - **mtr and WinMTR** — Matt Kimball, Roger Wolff and the WinMTR authors — whose continuous traceroute inspired the Traceroute module (no code reused).
 - **badssl.com** — Lucas Garron, April King and contributors — whose test sites help check the SSL/TLS module.
 - **Valve, NVIDIA, Epic Games, Blizzard, Riot Games and Amazon Web Services** — whose public measurement points are used by the Gaming module.
+- **The NIST National Vulnerability Database, CISA (KEV), FIRST.org (EPSS), Shodan (InternetDB), the Certificate Transparency project and crt.sh, and Have I Been Pwned (Troy Hunt)** — whose data powers the Vulnerabilities module. This product uses the NVD API but is not endorsed or certified by the NVD.
 - **GitHub** — for hosting and GitHub Actions, which build every version.
