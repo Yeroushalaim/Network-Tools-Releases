@@ -4,6 +4,12 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.3 “Sparky” — 05/12/2026
+
+- Dashboard: Live traffic and Continuous ping can take a double height, with the new button on their tiles or Options › Dashboard (Automatic by default: double height when the window is tall enough, e.g. full screen). When space is short, nothing changes.
+- Scrolling bar: smooth scrolling, even full screen and on monitors above 60 Hz.
+- Live throughput: new models Gauges (redesigned, graduated, with the one-minute peak), Rings, Big numbers, Heat map, Flames and Explosions, always ↓ on the left and ↑ on the right, in the theme colours (natural fire as an option for Flames). Curve and Wave are removed (old Gauges become Gauges, the others switch to Packets).
+
 ## 3.5.2 "Sparky" — 05/12/2026
 
 - Modules: a personal theme module (such as Matrix) is loaded again; 3.5.1 silently ignored it.
