@@ -4,6 +4,13 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.2 «Sparky» — 05/12/2026
+
+- Módulos: un módulo de temas personal (como Matrix) vuelve a cargarse; la 3.5.1 lo ignoraba sin avisar.
+- Opciones › Apariencia: nueva línea «Temas personales» para los temas de sus módulos personales, bajo «Temas adicionales».
+- Cambio de tema: las ventanas ya abiertas (mapa del circuito, ventanas de módulos…) también reciben el nuevo icono; una ventana con icono propio (navegador del módulo Tor) lo conserva.
+- Búsqueda de actualizaciones bloqueada por el cortafuegos (kill switch del módulo Tor): el registro lo indica claramente.
+
 ## 3.5.1 «Sparky» — 05/12/2026
 
 - Texto más nítido en todas partes: las sombras de las tarjetas, los mosaicos del Panel, los menús y las informaciones sobre herramientas se dibujan aparte, bajo el contenido (hacían borroso el texto, sobre todo con Aluminio y fuentes pequeñas).
