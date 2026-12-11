@@ -4,6 +4,14 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.6.3 «Sparky» — 12/12/2026
+
+- Pestaña Tráfico, Detalle: Conexiones y Destinos vuelven a mostrarse (se quedaban vacías en 3.6.2); «Abrir el mapa» a la altura de las secciones, la línea ya no se mueve.
+- Gráficos del Tráfico: títulos Recepción y Envío centrados encima, cifras centradas debajo, curvas suavizadas en 3 s; la aplicación elegida aparece en el título, ✕ (o un nuevo doble clic en su línea) vuelve a todas las aplicaciones; estado y firma alineados a la derecha.
+- Módulos: con la pestaña Módulos, se pueden fijar hasta dos módulos como pestañas normales, justo después de Módulos (chincheta o clic derecho).
+- Fluidez: gráficos aligerados (parte fija dibujada una vez, no más puntos que píxeles), banda desplazable sincronizada con la pantalla, tareas que bloquean la pantalla anotadas en el registro.
+- Módulo Satélites 1.4.3: el globo se muestra con un tema animado (Arcoíris…).
+
 ## 3.6.2 «Sparky» — 11/12/2026
 
 - Pestaña Tráfico, conexiones: sentido de cada conexión (saliente → o entrante ←, en amarillo si viene de Internet), dirección local y columnas ↓ Recibido de / ↑ Enviado a; Destinos y Adaptadores de red también en ↓ / ↑. Corrección: las direcciones remotas ya no se toman por locales (adaptadores «Desconocido»).
