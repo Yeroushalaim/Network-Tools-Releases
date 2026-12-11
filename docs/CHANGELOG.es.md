@@ -4,6 +4,19 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.6.0 «Sparky» — 11/12/2026
+
+- Nueva pestaña Tráfico: elección de la aplicación (o todas), gráfico de 1 min, 5 min, 1 h o la sesión (los 5 mayores consumidores apilados, o recepción y envío de la aplicación), pico, media, total y parte de la línea usada (según la última prueba de velocidad), y la lista del tráfico por aplicación con la firma de cada programa.
+- Pestaña Tráfico, detalle por apartado: consumo (hoy, 7 y 30 días, conservado entre sesiones), conexiones (nombre de host, país, latencia y retransmisiones medidas por Windows), nombres DNS solicitados, mapa de destinos, adaptadores de red usados (aviso si parte del tráfico sale fuera de la VPN), puertos en escucha, distribución TCP/UDP e IPv4/IPv6, alertas, tráfico en su ausencia.
+- Pestaña Tráfico, acciones sobre la aplicación: bloquear o desbloquear en el cortafuegos, limitar el envío, cerrar el proceso, abrir la ubicación del archivo, ver en Conexiones; exportación CSV del periodo.
+- Modo juego: se limita el envío de todas las aplicaciones salvo las permitidas (Discord…), elegidas en una pequeña ventana; Windows solo limita el envío. También en el módulo Gaming (1.0.10, apartado «En partida»).
+- Alertas de tráfico (notificación de Windows): primera conexión de una aplicación, umbral superado, envío anómalo, tráfico inusual, aplicación sin firma, conexión a una dirección señalada. Reputación de las direcciones: Spamhaus DROP por defecto, IPsum como opción (Opciones › Red), listas leídas en el PC.
+- Medición continua del tráfico (consumo, alertas, ausencia), informe diario opcional, mayor consumidor en la información del icono. Ajustes en Opciones › Red.
+- Wi-Fi: lectura mediante la API de Windows, en todos los idiomas: búsqueda real de redes en cada actualización, BSSID visible, RSSI real de los vecinos, ancho de canal, unidad en las dos velocidades. Canales recomendados según el país (región de Windows o país elegido en Opciones › Red).
+- Tráfico por aplicación: solo el nombre de la aplicación, velocidades y totales en las mismas unidades, márgenes del título y del texto inferior (las ventanas sin barra de título de Windows conservan su margen).
+- Opciones › Apariencia: las pestañas Tráfico, Enlaces útiles, Reparación y Contraseñas se pueden ocultar.
+- Agradecimientos: The Spamhaus Project e IPsum (Miroslav Štampar).
+
 ## 3.5.7 «Sparky» — 11/12/2026
 
 - Mosaico VPN: interruptor apagado = se corta el túnel (se detienen los servicios del cliente; si no, Proton los mantiene) y se cierra el cliente; encendido = servicios reiniciados y cliente abierto. El mosaico pasa a «Inactivo».
