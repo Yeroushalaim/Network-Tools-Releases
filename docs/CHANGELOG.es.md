@@ -4,6 +4,17 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.6.2 «Sparky» — 11/12/2026
+
+- Pestaña Tráfico, conexiones: sentido de cada conexión (saliente → o entrante ←, en amarillo si viene de Internet), dirección local y columnas ↓ Recibido de / ↑ Enviado a; Destinos y Adaptadores de red también en ↓ / ↑. Corrección: las direcciones remotas ya no se toman por locales (adaptadores «Desconocido»).
+- Mapa de destinos: zoom con la rueda, desplazamiento arrastrando, doble clic para la vista completa, nombres de países, puntos por ciudad si está la base de ciudades de Conexiones, azul claro o rojo (dirección señalada) con leyenda, información emergente (lugar, direcciones, ↓ / ↑, aplicaciones). Botón «Abrir el mapa» a la derecha de la línea de secciones.
+- Gráficos: botón «Agrupar / Separar» (recepción y envío en un solo gráfico o lado a lado); curvas suavizadas.
+- Mosaicos: toda la línea del título pliega el mosaico, al pulsar; tablas actualizadas en su sitio (sin reconstrucción cada segundo), filas en una sola línea, columnas más estrechas.
+- Alertas del tráfico: desactivadas por defecto; interruptor y enlace «Ajustes de las alertas…» en la sección Alertas.
+- Herramientas: Comparador de archivos y Carpetas y documentos intercambiados, igual que Wireshark y Calculadora de subredes.
+- Opciones: nueva categoría Tráfico (Medición, Alertas, Informe diario, Modo juego, Reputación de las direcciones); con las alertas desactivadas, sus ajustes aparecen en gris; una línea por fuente de reputación añadida.
+- Panel, Tráfico en directo: velocidad calculada sobre los últimos 3 segundos, sin picos con los adaptadores que solo actualizan sus contadores cada 2 s (adaptadores USB).
+
 ## 3.6.1 «Sparky» — 11/12/2026
 
 - Alertas de tráfico: se acabó la avalancha de notificaciones (una alerta se reconoce por la aplicación y su tipo, como máximo una notificación cada 30 s), sin alertas repetidas sin tráfico, umbral predeterminado de 500 MB por minuto. Cada tipo de alerta puede ser notificación, solo en la lista de Alertas o desactivado; clic derecho en una alerta para no volver a alertar para una aplicación (lista en Opciones › Red).
