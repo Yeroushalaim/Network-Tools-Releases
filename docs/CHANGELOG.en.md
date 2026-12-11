@@ -4,6 +4,15 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.6 “Sparky” — 11/12/2026
+
+- Data in English, as if the tool were in English by default: Settings.json keys and the last files (last scan, updates, pending modules) renamed automatically at first start, without losing anything. Reports, exports and scheduled tasks are named in the chosen language.
+- Log (.log) in English, for the tool and its modules.
+- Traffic per application: Pin button (window on top); with the Windows title bar hidden, no extra strip any more, the window buttons are in the top row.
+- VPN tile: MEGAsync is no longer taken for a VPN (MEGA VPN is still recognised). Closing the client also closes its helper programs (ProtonVPN.Client for Proton), so the tunnel really goes down.
+- Buttons: “Stop” is outlined while nothing runs and fills during the action.
+- Multi-file modules installed from the catalog: Tor (with its built-in WebView2 browser) is back in the catalog.
+
 ## 3.5.5 “Sparky” — 11/12/2026
 
 - New: traffic by application. The button on the Live traffic tile opens a window with each program's download and upload rate, its volumes since opening, and whether it is active or inactive (open connection without traffic). Real-time Windows measurement, like Task Manager.
