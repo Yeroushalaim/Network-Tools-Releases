@@ -4,6 +4,12 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.7 «Sparky» — 11/12/2026
+
+- Mosaico VPN: cerrar el cliente corta también el túnel. Si la conexión sigue abierta (Proton la mantiene con su servicio de Windows), se detienen los servicios del cliente; vuelven a arrancar al reabrir el cliente. El mosaico pasa a «Inactivo».
+- Banda desplazable: vuelve a desplazarse (arranque más seguro, imágenes retrasadas recuperadas, pausa al pasar el ratón según su posición real). Zero Day Initiative: vulnerabilidades publicadas en lugar de las próximas; sin alerta reciente, se muestran los 5 últimos títulos con su fecha.
+- Tráfico por aplicación: margen izquierdo.
+
 ## 3.5.6 «Sparky» — 11/12/2026
 
 - Datos en inglés, como si la herramienta estuviera en inglés por defecto: claves de Settings.json y últimos archivos (último escaneo, actualizaciones, módulos pendientes) renombrados automáticamente al primer inicio, sin perder nada. Los informes, exportaciones y tareas programadas se nombran en el idioma elegido.
