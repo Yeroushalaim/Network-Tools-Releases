@@ -4,6 +4,20 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.5 «Sparky» — 11/12/2026
+
+- Nuevo: tráfico por aplicación. El botón del mosaico Tráfico en directo abre una ventana con la velocidad de cada programa en recepción y envío, sus volúmenes desde la apertura, y si está activo o inactivo (conexión abierta sin tráfico). Medición de Windows en tiempo real, como el Administrador de tareas.
+- Módulos: se pueden adjuntar tres módulos como pestañas (dos antes). Nuevo modo «pestaña Módulos» en Opciones › Módulos: los módulos adjuntos (ocho como máximo) se agrupan en una pestaña que se despliega en vertical al pasar el ratón.
+- Opciones › Módulos: lista en acordeón, un solo módulo desplegado a la vez (descripción y acciones); un clic en otro cierra el anterior.
+- Mosaico VPN: elección del cliente mostrado en Opciones › Panel cuando hay varios instalados (Mega, Proton…); el mosaico se actualiza al momento.
+- Tráfico en directo: ya no se queda vacío cuando la tarjeta elegida ya no está conectada (paso del Wi-Fi a Ethernet, por ejemplo); la herramienta vuelve a la tarjeta activa.
+- Iniciar con Windows: el interruptor sigue el estado real de la tarea programada; una tarea eliminada a mano ya no impide desactivarlo (error «archivo no encontrado»).
+- Barras de desplazamiento: un mismo estilo fino y redondeado, con los colores del tema, en toda la herramienta.
+- Barra de tareas: título corto «Network Tools», ya no se corta. La dirección de correo ya no aparece abajo en la herramienta (sigue en Herramientas › Contacto).
+- Catálogo de módulos: un segundo intento si GitHub no responde enseguida.
+- Datos (ProgramData): carpetas y archivos renombrados en inglés (Reports, Icons, Fonts, Settings.json, LoadTests.json, SshHosts.json…), trasladados automáticamente en el primer inicio, sin perder nada.
+- Licencia v2: descarga solo desde la fuente oficial (sin redistribución), atribución obligatoria «Network Tools — Yerou», uso adecuado (tus propios equipos y redes), gratuita para cualquier uso no comercial.
+
 ## 3.5.4 «Sparky» — 05/12/2026
 
 - Caudal en directo: la herramienta recuerda el caudal máximo de tu conexión, por separado en ↓ y ↑ (pruebas de velocidad y directo, limitado por la velocidad de la tarjeta). Indicadores y Anillos se llenan a la velocidad máxima y se reajustan al momento si se supera; botón «Volver a aprender» en Opciones › Panel.
