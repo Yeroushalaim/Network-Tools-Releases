@@ -4,6 +4,20 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.5 « Sparky » — 11/12/2026
+
+- Nouveau : trafic par application. Le bouton de la tuile Trafic en direct ouvre une fenêtre avec le débit de chaque programme en réception et en envoi, ses volumes depuis l'ouverture, et s'il est actif ou inactif (connexion ouverte sans trafic). Mesure Windows en temps réel, comme le Gestionnaire des tâches.
+- Modules : trois modules peuvent être attachés comme onglets (deux avant). Nouveau mode « onglet Modules » dans Options › Modules : les modules attachés (huit au plus) sont regroupés dans un onglet qui se déroule à la verticale au survol de la souris.
+- Options › Modules : liste en accordéon, un seul module déplié à la fois (description et actions), un clic sur un autre referme le précédent.
+- Tuile VPN : choix du client affiché dans Options › Tableau de bord quand plusieurs sont installés (Mega, Proton…) ; la tuile s'actualise aussitôt.
+- Trafic en direct : il ne reste plus vide quand la carte choisie n'est plus connectée (passage du Wi-Fi à l'Ethernet, par exemple) ; l'outil revient à la carte active.
+- Démarrer avec Windows : la case suit l'état réel de la tâche planifiée ; une tâche supprimée à la main ne bloque plus la désactivation (erreur « fichier introuvable »).
+- Barres de défilement : un même style fin et arrondi, aux couleurs du thème, dans tout l'outil.
+- Barre des tâches : titre court « Network Tools », plus coupé. L'adresse e-mail ne s'affiche plus en bas de l'outil (elle reste dans Outils › Contact).
+- Catalogue des modules : une seconde tentative si GitHub ne répond pas tout de suite.
+- Données (ProgramData) : dossiers et fichiers renommés en anglais (Reports, Icons, Fonts, Settings.json, LoadTests.json, SshHosts.json…), déplacés automatiquement au premier lancement, sans rien perdre.
+- Licence v2 : téléchargement uniquement depuis la source officielle (redistribution interdite), attribution obligatoire « Network Tools — Yerou », usage approprié (vos propres équipements et réseaux), gratuit pour tout usage non commercial.
+
 ## 3.5.4 « Sparky » — 05/12/2026
 
 - Débit en direct : l'outil retient le débit maximal de ta connexion, séparément en ↓ et en ↑ (tests de débit et direct, borné par la vitesse de la carte). Compteurs et Anneaux sont pleins à la vitesse maximale et se réajustent aussitôt si elle est dépassée ; bouton « Réapprendre » dans Options › Tableau de bord.
