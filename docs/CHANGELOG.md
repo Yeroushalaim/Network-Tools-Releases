@@ -4,6 +4,17 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.6.2 « Sparky » — 11/12/2026
+
+- Onglet Trafic, connexions : sens de chaque connexion (sortante → ou entrante ←, en jaune si elle vient d'Internet), adresse locale, et colonnes ↓ Reçu de / ↑ Envoyé vers ; Destinations et Cartes réseau aussi en ↓ / ↑. Correction : les adresses distantes ne sont plus prises pour des adresses locales (cartes « Inconnue »).
+- Carte des destinations : zoom à la molette, déplacement en glissant, double-clic pour la vue entière, noms des pays, points à la ville quand la base des villes de Connexions est là, bleu clair ou rouge (adresse signalée) avec légende, info-bulle (lieu, adresses, ↓ / ↑, applications). Bouton « Ouvrir la carte » à droite de la ligne des rubriques.
+- Graphiques : bouton « Regrouper / Séparer » (réception et envoi dans un seul graphique ou côte à côte) ; courbes lissées.
+- Tuiles : toute la ligne de titre replie la tuile, dès l'appui ; tableaux mis à jour sur place (fini les reconstructions chaque seconde), lignes sur une seule ligne, colonnes plus serrées.
+- Alertes du trafic : désactivées par défaut ; interrupteur et lien « Réglages des alertes… » dans la rubrique Alertes.
+- Outils : Comparateur de fichiers et Dossiers et documents échangés, de même que Wireshark et Calculatrice de sous-réseaux.
+- Options : nouvelle catégorie Trafic (Mesure, Alertes, Rapport quotidien, Mode jeu, Réputation des adresses) ; alertes coupées, leurs réglages sont grisés ; une ligne par source de réputation ajoutée.
+- Tableau de bord, Trafic en direct : débit calculé sur les 3 dernières secondes, fini les pics avec les cartes qui ne mettent leurs compteurs à jour que toutes les 2 s (cartes USB).
+
 ## 3.6.1 « Sparky » — 11/12/2026
 
 - Alertes du trafic : fini l'avalanche de bulles (une alerte est reconnue par l'application et son type, au plus une bulle toutes les 30 s), plus d'alerte répétée sans trafic, seuil par défaut à 500 Mo par minute. Chaque type d'alerte peut être en bulle, seulement dans la rubrique Alertes, ou désactivé ; clic droit sur une alerte pour ne plus alerter pour une application (liste dans Options › Réseau).
