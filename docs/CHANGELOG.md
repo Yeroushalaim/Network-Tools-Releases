@@ -4,16 +4,15 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
-## 3.5.8 « Sparky » — 11/12/2026
-
-- Options › Mises à jour : nombre de téléchargements de chaque version (installateur et ZIP) et des modules, lu sur GitHub à la demande.
-- Préparation du Microsoft Store : l'outil fonctionne aussi installé en paquet MSIX (modules dans ProgramData, mise à jour de l'outil par le Store, raccourcis gérés par Windows, démarrage avec Windows par l'alias de l'application).
-
 ## 3.5.7 « Sparky » — 11/12/2026
 
-- Tuile VPN : fermer le client coupe aussi le tunnel. Si la connexion reste ouverte (Proton la garde par son service Windows), les services du client sont arrêtés ; ils redémarrent à la réouverture du client. La tuile passe à « Inactif ».
+- Tuile VPN : interrupteur éteint = le tunnel est coupé (services du client arrêtés, Proton les garde ouverts sinon) et le client est fermé ; allumé = services relancés et client ouvert. La tuile passe à « Inactif ».
 - Barre défilante : elle défile de nouveau (démarrage plus sûr, images en retard rattrapées, arrêt au survol selon la vraie position de la souris). Zero Day Initiative : failles publiées au lieu des failles à venir ; sans alerte récente, les 5 derniers titres s'affichent avec leur date.
 - Trafic par application : marge à gauche.
+- Tableau de bord : plus de tuile « Tunnel VPN » dans la première rangée ; l'état du VPN est dans la tuile VPN.
+- Mise à jour : un module en échec est sauté (message dans la barre du bas), les autres et l'outil se mettent à jour. Catalogue : l'archive de Tor est publiée (erreur 404 corrigée).
+- Tableau de bord : les interrupteurs des tuiles ont une couleur différente de la tuile ; en Arc-en-ciel, leur couleur change en décalé (à l'opposé du cycle de la tuile).
+- Options › Mises à jour : nombre de téléchargements de chaque version (installateur et ZIP) et des modules, lu sur GitHub à la demande.
 
 ## 3.5.6 « Sparky » — 11/12/2026
 
