@@ -4,6 +4,15 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.6 «Sparky» — 11/12/2026
+
+- Datos en inglés, como si la herramienta estuviera en inglés por defecto: claves de Settings.json y últimos archivos (último escaneo, actualizaciones, módulos pendientes) renombrados automáticamente al primer inicio, sin perder nada. Los informes, exportaciones y tareas programadas se nombran en el idioma elegido.
+- Registro (.log) en inglés, para la herramienta y sus módulos.
+- Tráfico por aplicación: botón Fijar (ventana siempre visible); con la barra de título de Windows oculta, ya no hay franja extra, los botones de la ventana están en la fila superior.
+- Mosaico VPN: MEGAsync ya no se toma por una VPN (MEGA VPN sigue reconocida). Cerrar el cliente cierra también sus programas auxiliares (ProtonVPN.Client para Proton), así el túnel se corta de verdad.
+- Botones: «Detener» queda con contorno mientras nada se ejecuta y se rellena durante la acción.
+- Módulos de varios archivos instalados desde el catálogo: Tor (con su navegador integrado WebView2) vuelve al catálogo.
+
 ## 3.5.5 «Sparky» — 11/12/2026
 
 - Nuevo: tráfico por aplicación. El botón del mosaico Tráfico en directo abre una ventana con la velocidad de cada programa en recepción y envío, sus volúmenes desde la apertura, y si está activo o inactivo (conexión abierta sin tráfico). Medición de Windows en tiempo real, como el Administrador de tareas.
