@@ -4,6 +4,19 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.6.0 “Sparky” — 11/12/2026
+
+- New Traffic tab: choice of application (or all), chart over 1 min, 5 min, 1 h or the session (top 5 consumers stacked, or the application's download and upload), peak, average, total and share of the line in use (from the last speed test), and the traffic per application list with each program's signature.
+- Traffic tab details: usage (today, 7 and 30 days, kept between sessions), connections (host name, country, latency and retransmissions measured by Windows), DNS names requested, destinations map, network adapters used (warning if traffic goes outside the VPN), listening ports, TCP/UDP and IPv4/IPv6 breakdown, alerts, traffic while you were away.
+- Traffic tab, application actions: block or unblock in the firewall, limit upload, end the process, open the file location, see in Connections; CSV export of the period.
+- Game mode: the upload of every application is limited except the allowed ones (Discord…), chosen in a small window; Windows only limits uploads. Also in the Gaming module (1.0.10, “In game” section).
+- Traffic alerts (Windows notification): first connection of an application, threshold exceeded, abnormal upload, unusual traffic, unsigned application, connection to a flagged address. Address reputation: Spamhaus DROP by default, IPsum as an option (Options › Network), lists read on the PC.
+- Continuous traffic measurement (usage, alerts, away), optional daily report, top consumer in the tray icon tooltip. Settings in Options › Network.
+- Wi-Fi: read through the Windows API, in every language: real network scan on each refresh, BSSID shown, real RSSI of neighbours, channel width, unit on both rates. Recommended channels by country (Windows region, or country chosen in Options › Network).
+- Traffic per application: application name only, rates and totals in the same units, margins for the title and bottom text (windows without the Windows title bar keep their margin).
+- Options › Appearance: Traffic, Useful links, Repair and Passwords tabs can be hidden.
+- Acknowledgements: The Spamhaus Project and IPsum (Miroslav Štampar).
+
 ## 3.5.7 “Sparky” — 11/12/2026
 
 - VPN tile: switch off = the tunnel is cut (the client's services are stopped; Proton otherwise keeps them running) and the client is closed; on = services started again and client opened. The tile turns “Inactive”.
