@@ -4,6 +4,15 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.6 « Sparky » — 11/12/2026
+
+- Données en anglais, comme si l'outil était en anglais par défaut : clés de Settings.json et derniers fichiers (dernier scan, mises à jour, modules en attente) renommés automatiquement au premier lancement, sans rien perdre. Les rapports, exports et tâches planifiées, eux, sont nommés dans la langue choisie.
+- Journal (.log) en anglais, pour l'outil et ses modules.
+- Trafic par application : bouton Épingler (fenêtre au premier plan) ; avec la barre de titre Windows masquée, plus de bande en plus, les boutons de la fenêtre sont dans la ligne du haut.
+- Tuile VPN : MEGAsync n'est plus pris pour un VPN (MEGA VPN reste reconnu). Fermer le client ferme aussi ses programmes annexes (ProtonVPN.Client pour Proton), le tunnel est donc bien coupé.
+- Boutons : « Arrêter » est à contour tant que rien ne tourne et se remplit pendant l'action.
+- Modules à plusieurs fichiers installés depuis le catalogue : Tor (avec son navigateur intégré WebView2) revient dans le catalogue.
+
 ## 3.5.5 « Sparky » — 11/12/2026
 
 - Nouveau : trafic par application. Le bouton de la tuile Trafic en direct ouvre une fenêtre avec le débit de chaque programme en réception et en envoi, ses volumes depuis l'ouverture, et s'il est actif ou inactif (connexion ouverte sans trafic). Mesure Windows en temps réel, comme le Gestionnaire des tâches.
