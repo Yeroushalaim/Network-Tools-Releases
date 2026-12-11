@@ -4,6 +4,11 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.8 “Sparky” — 11/12/2026
+
+- Options › Updates: number of downloads of each version (installer and ZIP) and of the modules, read from GitHub on demand.
+- Microsoft Store preparation: the tool also works installed as an MSIX package (modules in ProgramData, tool updated by the Store, shortcuts handled by Windows, start with Windows through the app alias).
+
 ## 3.5.7 “Sparky” — 11/12/2026
 
 - VPN tile: closing the client also brings the tunnel down. If the connection stays up (Proton keeps it through its Windows service), the client's services are stopped; they start again when the client is reopened. The tile turns “Inactive”.
