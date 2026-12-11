@@ -205,6 +205,9 @@ https://www.spamhaus.org/drop/ — provided free of charge for any use by The Sp
 ### IPsum (Traffic tab, address reputation, optional)
 https://github.com/stamparm/ipsum — by Miroslav Štampar, released under The Unlicense (public domain). Level 3 list (addresses found on at least 3 public lists), downloaded at most once a day and checked locally.
 
+### Emerging Threats compromised IPs (Traffic tab, address reputation, optional)
+https://rules.emergingthreats.net/blockrules/compromised-ips.txt — Proofpoint Emerging Threats. Third-party list distributed with ET Open, free to download and use under the GNU General Public License v2.0 according to Emerging Threats. Downloaded by each PC at most once a day and checked locally; not redistributed with Network Tools.
+
 ## Online services queried by Network Tools
 
 | Service | Used for | Terms |
@@ -237,7 +240,7 @@ Network Tools stands on the work of many people. Thank you to all the developers
 - **NOAA / NCEI and the British Geological Survey** — for the World Magnetic Model.
 - **IEEE Registration Authority** — for the MAC address assignments.
 - **DB-IP** — for the free Lite geolocation databases.
-- **The Spamhaus Project** — for the DROP list — and **Miroslav Štampar** — for IPsum — used for address reputation in the Traffic tab.
+- **The Spamhaus Project** — for the DROP list — **Miroslav Štampar** — for IPsum — and **Proofpoint Emerging Threats** — for the compromised IPs list — used for address reputation in the Traffic tab.
 - **IPinfo, CelesTrak (Dr T.S. Kelso), OpenStreetMap contributors and Nominatim, RIPE NCC (RIPEstat), macvendors.com and Cloudflare** — for the online services.
 - **IANA, the regional Internet registries and the domain registries** — for RDAP and WHOIS.
 - **Cloudflare, Google Public DNS and Quad9** — for the public DNS resolvers.
