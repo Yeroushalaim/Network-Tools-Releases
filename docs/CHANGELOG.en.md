@@ -4,6 +4,14 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.6.3 “Sparky” — 12/12/2026
+
+- Traffic tab, Detail: Connections and Destinations show again (they stayed empty in 3.6.2); “Open map” at the height of the sections, the line no longer moves.
+- Traffic charts: Download and Upload titles centred above, figures centred below, curves smoothed over 3 s; the selected application is shown in the title, ✕ (or another double-click on its line) goes back to all applications; state and signature aligned right.
+- Modules: with the Modules tab, up to two modules can be pinned as normal tabs, right after Modules (pin or right-click).
+- Smoothness: lighter charts (fixed part drawn once, no more points than pixels), scrolling banner synced with the display, tasks blocking the display written to the log.
+- Satellites module 1.4.3: the globe shows with an animated theme (Rainbow…).
+
 ## 3.6.2 “Sparky” — 11/12/2026
 
 - Traffic tab, connections: direction of each connection (outgoing → or incoming ←, yellow if it comes from the Internet), local address, and ↓ Received from / ↑ Sent to columns; Destinations and Network adapters also show ↓ / ↑. Fix: remote addresses are no longer taken for local ones (“Unknown” adapters).
