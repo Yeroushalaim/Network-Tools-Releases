@@ -4,6 +4,15 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.6 «Sparky» — 11/12/2026
+
+- Dades en anglès, com si l'eina estigués en anglès per defecte: claus de Settings.json i darrers fitxers (darrer escaneig, actualitzacions, mòduls pendents) reanomenats automàticament al primer inici, sense perdre res. Els informes, exportacions i tasques programades es diuen en l'idioma triat.
+- Registre (.log) en anglès, per a l'eina i els seus mòduls.
+- Trànsit per aplicació: botó Fixar (finestra sempre al davant); amb la barra de títol de Windows amagada, ja no hi ha franja de més, els botons de la finestra són a la fila de dalt.
+- Mosaic VPN: MEGAsync ja no es pren per una VPN (MEGA VPN continua reconeguda). Tancar el client tanca també els seus programes auxiliars (ProtonVPN.Client per a Proton), així el túnel es talla de debò.
+- Botons: «Atura» queda amb contorn mentre res no s'executa i s'omple durant l'acció.
+- Mòduls de diversos fitxers instal·lats des del catàleg: Tor (amb el seu navegador integrat WebView2) torna al catàleg.
+
 ## 3.5.5 «Sparky» — 11/12/2026
 
 - Nou: trànsit per aplicació. El botó del mosaic Trànsit en directe obre una finestra amb la velocitat de cada programa en recepció i enviament, els seus volums des de l'obertura, i si està actiu o inactiu (connexió oberta sense trànsit). Mesura de Windows en temps real, com l'Administrador de tasques.
