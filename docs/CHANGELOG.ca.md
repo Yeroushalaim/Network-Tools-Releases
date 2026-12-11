@@ -4,6 +4,18 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.6.1 «Sparky» — 11/12/2026
+
+- Alertes de trànsit: s'ha acabat l'allau de notificacions (una alerta es reconeix per l'aplicació i el seu tipus, com a màxim una notificació cada 30 s), cap alerta repetida sense trànsit, llindar per defecte de 500 MB per minut. Cada tipus d'alerta pot ser notificació, només a la llista d'Alertes o desactivat; clic dret en una alerta per no tornar a alertar per a una aplicació (llista a Opcions › Xarxa).
+- Signatures: l'eina ja no s'alerta a si mateixa, es reconeixen les aplicacions de Microsoft Store, tor.exe apareix «sense signatura (Tor Project)» sense alerta.
+- Pestanya Trànsit: just després de Wi-Fi; dos gràfics de costat (Recepció i Enviament), cadascun reductible cap al seu costat; mosaics plegables (clic al títol), alçada ajustable, ordre modificable, tot desat; la llista d'aplicacions conserva l'alçada i té un filtre; les columnes ja no es mouen; la llista «Aplicació» torna a omplir-se.
+- Destinacions: taula de països (amb les adreces assenyalades); el mapa s'obre en una finestra pròpia (amb el mòdul Connexions), que segueix la configuració de la barra de títol.
+- Reputació de les adreces: Emerging Threats (Proofpoint, adreces compromeses) com a 3a font opcional.
+- Text seleccionable amb el ratolí (arrossegar, doble clic, Ctrl+C) a les taules i textos de l'eina i dels mòduls.
+- Wi-Fi: país dels canals permesos entre parèntesis després del canal recomanat.
+- Eines › Contrasenyes: generador de contrasenyes (longitud, majúscules, minúscules, xifres, caràcters especials, sense caràcters ambigus) i de frases de contrasenya (paraules a l'atzar en l'idioma de l'eina, xifra després de cada paraula, guionet entre paraules); la darrera continua visible després de tancar, desada xifrada per al vostre compte.
+- Agraïments: Proofpoint Emerging Threats.
+
 ## 3.6.0 «Sparky» — 11/12/2026
 
 - Nova pestanya Trànsit: tria de l'aplicació (o totes), gràfic d'1 min, 5 min, 1 h o la sessió (els 5 principals consumidors apilats, o recepció i enviament de l'aplicació), pic, mitjana, total i part de la línia utilitzada (segons la darrera prova de velocitat), i la llista del trànsit per aplicació amb la signatura de cada programa.
