@@ -1,30 +1,36 @@
-Network Tools — Licence v1
+Network Tools — Licence v2
 
 Copyright © 2026-2036 Yerou. Tous droits réservés.
-Contact : admin-network-tools@alejandro-nicolas.fr
+Contact : depuis l'outil (Outils › Contact).
 
 Tous droits réservés. Aucun droit n'est accordé par défaut.
 
 1. Usage
-L'utilisation de Network Tools est gratuite pour un usage personnel ou non commercial, y compris par une association ou une organisation à but non lucratif.
+L'utilisation de Network Tools et de ses modules est gratuite pour tout usage non commercial : particuliers, associations, ONG et organisations à but non lucratif. Les dons (Buy Me a Coffee) sont volontaires et ne donnent aucun droit supplémentaire.
 
-2. Copie et redistribution
-La copie et la redistribution sont autorisées sans modification, à condition de conserver la mention de copyright ci-dessus et le présent texte de licence.
+2. Distribution
+Network Tools et ses modules se téléchargent uniquement depuis leur source officielle (dépôt GitHub Network-Tools-Releases et mises à jour intégrées à l'outil). Toute redistribution, copie publique, mise en ligne sur un autre site, miroir ou intégration dans une autre distribution est interdite sans accord écrit préalable du titulaire des droits.
 
-3. Modification, revente et usage commercial
+3. Attribution
+Toute mention, capture d'écran, présentation ou publication concernant Network Tools doit créditer « Network Tools — Yerou » et renvoyer à la source officielle. Il est interdit de retirer, masquer ou modifier la mention de copyright, le nom de l'outil ou de son auteur.
+
+4. Modification, revente et usage commercial
 Sont interdits sans accord écrit préalable du titulaire des droits :
-- toute modification du logiciel, de son code ou de ses fichiers ;
+- toute modification du logiciel, de son code ou de ses fichiers, ainsi que la décompilation ou l'ingénierie inverse, sauf dans la mesure où la loi l'autorise expressément ;
 - toute revente, y compris l'intégration dans un produit vendu ou un service facturé ;
 - tout usage commercial.
 
-4. Réserve à la fouille de données et à l'entraînement d'IA
-Les droits du titulaire sont expressément réservés contre la fouille de textes et de données (text and data mining, TDM) au sens de la directive (UE) 2019/790, ainsi que contre toute utilisation du logiciel, de son code, de sa documentation ou de ses contenus pour entraîner, évaluer ou alimenter un modèle d'intelligence artificielle. Cette réserve s'applique indépendamment de la copie autorisée à l'article 2.
+5. Usage approprié
+Network Tools est destiné au diagnostic et à la sécurité de vos propres équipements et réseaux, ou de ceux que vous êtes autorisé à analyser. Il est interdit de l'utiliser à des fins illégales, pour accéder sans autorisation à un système, ou pour nuire à des tiers ou porter atteinte à leurs droits. L'utilisateur est seul responsable de l'usage qu'il en fait.
 
-5. Garantie et responsabilité
+6. Réserve à la fouille de données et à l'entraînement d'IA
+Les droits du titulaire sont expressément réservés contre la fouille de textes et de données (text and data mining, TDM) au sens de la directive (UE) 2019/790, ainsi que contre toute utilisation du logiciel, de son code, de sa documentation ou de ses contenus pour entraîner, évaluer ou alimenter un modèle d'intelligence artificielle.
+
+7. Garantie et responsabilité
 Le logiciel est fourni « en l'état », sans garantie d'aucune sorte, expresse ou implicite. Le titulaire ne répond pas des dommages directs ou indirects liés à son utilisation, dans la mesure permise par la loi.
 
-6. Bibliothèques tierces
+8. Bibliothèques tierces
 Chaque bibliothèque et source de données reste soumise à sa propre licence. Les mentions requises figurent dans la fenêtre « Sources et licences » de l'outil et dans docs/THIRD-PARTY-NOTICES.md.
 
-7. Versions
-Les conditions s'appliquent version par version : une copie diffusée reste régie par les conditions sous lesquelles elle a été donnée. Tout changement de conditions donne lieu à un nouveau numéro de licence.
+9. Versions
+Les conditions s'appliquent version par version : une copie diffusée reste régie par les conditions sous lesquelles elle a été donnée. Tout changement de conditions donne lieu à un nouveau numéro de licence. La Licence v2 (version 3.5.5 de l'outil) remplace la Licence v1 : la redistribution n'est plus autorisée, l'attribution et l'usage approprié sont précisés.
