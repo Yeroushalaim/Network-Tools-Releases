@@ -4,6 +4,20 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.5 «Sparky» — 11/12/2026
+
+- Nou: trànsit per aplicació. El botó del mosaic Trànsit en directe obre una finestra amb la velocitat de cada programa en recepció i enviament, els seus volums des de l'obertura, i si està actiu o inactiu (connexió oberta sense trànsit). Mesura de Windows en temps real, com l'Administrador de tasques.
+- Mòduls: es poden adjuntar tres mòduls com a pestanyes (dos abans). Nou mode «pestanya Mòduls» a Opcions › Mòduls: els mòduls adjunts (vuit com a màxim) s'agrupen en una pestanya que es desplega en vertical en passar el ratolí.
+- Opcions › Mòduls: llista en acordió, un sol mòdul desplegat alhora (descripció i accions); un clic en un altre tanca l'anterior.
+- Mosaic VPN: elecció del client mostrat a Opcions › Tauler quan n'hi ha diversos d'instal·lats (Mega, Proton…); el mosaic s'actualitza de seguida.
+- Trànsit en directe: ja no es queda buit quan la targeta triada ja no està connectada (pas del Wi-Fi a Ethernet, per exemple); l'eina torna a la targeta activa.
+- Iniciar amb Windows: l'interruptor segueix l'estat real de la tasca programada; una tasca eliminada a mà ja no impedeix desactivar-lo (error «fitxer no trobat»).
+- Barres de desplaçament: un mateix estil fi i arrodonit, amb els colors del tema, a tota l'eina.
+- Barra de tasques: títol curt «Network Tools», ja no es talla. L'adreça de correu ja no es mostra a la part inferior de l'eina (continua a Eines › Contacte).
+- Catàleg de mòduls: un segon intent si GitHub no respon de seguida.
+- Dades (ProgramData): carpetes i fitxers reanomenats en anglès (Reports, Icons, Fonts, Settings.json, LoadTests.json, SshHosts.json…), traslladats automàticament en el primer inici, sense perdre res.
+- Llicència v2: descàrrega només des de la font oficial (sense redistribució), atribució obligatòria «Network Tools — Yerou», ús adequat (els teus propis equips i xarxes), gratuïta per a qualsevol ús no comercial.
+
 ## 3.5.4 «Sparky» — 05/12/2026
 
 - Cabal en directe: l'eina recorda el cabal màxim de la connexió, per separat en ↓ i ↑ (proves de velocitat i directe, limitat per la velocitat de la targeta). Indicadors i Anells s'omplen a la velocitat màxima i es reajusten de seguida si se supera; botó «Tornar a aprendre» a Opcions › Tauler.
