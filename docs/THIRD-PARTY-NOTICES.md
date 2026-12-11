@@ -183,7 +183,7 @@ authorization of the copyright holder.
 SPDX-License-Identifier: Unicode-3.0
 ```
 
-### Natural Earth (countries, borders, capitals and cities in the Satellites module; world map in the Connections module)
+### Natural Earth (countries, borders, capitals and cities in the Satellites module; world map in the Connections module and the Traffic tab)
 https://www.naturalearthdata.com — public domain. Made with Natural Earth.
 
 ### NOAA World Magnetic Model WMM2025 (VSAT pointing module)
@@ -198,6 +198,12 @@ https://standards.ieee.org/products-programs/regauth/ — derived from the IEEE 
 IP to Country Lite, IP to ASN Lite and, on request, IP to City Lite databases, downloaded by each user from DB-IP (they are not shipped with Network Tools) and read locally: no IP address is sent to an online service.
 https://db-ip.com — Creative Commons Attribution 4.0 International License (https://creativecommons.org/licenses/by/4.0/).
 Attribution shown in the Connections tab and in its options: <a href='https://db-ip.com'>IP Geolocation by DB-IP</a>
+
+### Spamhaus DROP (Traffic tab, address reputation, default source)
+https://www.spamhaus.org/drop/ — provided free of charge for any use by The Spamhaus Project, subject to its terms of use. Downloaded at most once a day and checked locally on the PC; no address is sent. Credit: The Spamhaus Project; the date of the list in use is shown in the Traffic tab.
+
+### IPsum (Traffic tab, address reputation, optional)
+https://github.com/stamparm/ipsum — by Miroslav Štampar, released under The Unlicense (public domain). Level 3 list (addresses found on at least 3 public lists), downloaded at most once a day and checked locally.
 
 ## Online services queried by Network Tools
 
@@ -231,6 +237,7 @@ Network Tools stands on the work of many people. Thank you to all the developers
 - **NOAA / NCEI and the British Geological Survey** — for the World Magnetic Model.
 - **IEEE Registration Authority** — for the MAC address assignments.
 - **DB-IP** — for the free Lite geolocation databases.
+- **The Spamhaus Project** — for the DROP list — and **Miroslav Štampar** — for IPsum — used for address reputation in the Traffic tab.
 - **IPinfo, CelesTrak (Dr T.S. Kelso), OpenStreetMap contributors and Nominatim, RIPE NCC (RIPEstat), macvendors.com and Cloudflare** — for the online services.
 - **IANA, the regional Internet registries and the domain registries** — for RDAP and WHOIS.
 - **Cloudflare, Google Public DNS and Quad9** — for the public DNS resolvers.
