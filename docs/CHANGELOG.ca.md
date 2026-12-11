@@ -4,6 +4,19 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.6.0 «Sparky» — 11/12/2026
+
+- Nova pestanya Trànsit: tria de l'aplicació (o totes), gràfic d'1 min, 5 min, 1 h o la sessió (els 5 principals consumidors apilats, o recepció i enviament de l'aplicació), pic, mitjana, total i part de la línia utilitzada (segons la darrera prova de velocitat), i la llista del trànsit per aplicació amb la signatura de cada programa.
+- Pestanya Trànsit, detall per apartat: consum (avui, 7 i 30 dies, conservat entre sessions), connexions (nom d'amfitrió, país, latència i retransmissions mesurades per Windows), noms DNS sol·licitats, mapa de destinacions, adaptadors de xarxa utilitzats (avís si part del trànsit surt fora de la VPN), ports en escolta, distribució TCP/UDP i IPv4/IPv6, alertes, trànsit en la vostra absència.
+- Pestanya Trànsit, accions sobre l'aplicació: bloquejar o desbloquejar al tallafoc, limitar l'enviament, tancar el procés, obrir la ubicació del fitxer, mostrar a Connexions; exportació CSV del període.
+- Mode joc: es limita l'enviament de totes les aplicacions excepte les permeses (Discord…), triades en una petita finestra; Windows només limita l'enviament. També al mòdul Gaming (1.0.10, apartat «En partida»).
+- Alertes de trànsit (notificació de Windows): primera connexió d'una aplicació, llindar superat, enviament anòmal, trànsit inusual, aplicació sense signatura, connexió a una adreça assenyalada. Reputació de les adreces: Spamhaus DROP per defecte, IPsum com a opció (Opcions › Xarxa), llistes llegides al PC.
+- Mesura contínua del trànsit (consum, alertes, absència), informe diari opcional, principal consumidor a la informació de la icona. Configuració a Opcions › Xarxa.
+- Wi-Fi: lectura mitjançant l'API de Windows, en tots els idiomes: cerca real de xarxes a cada actualització, BSSID visible, RSSI real dels veïns, amplada de canal, unitat a les dues velocitats. Canals recomanats segons el país (regió de Windows o país triat a Opcions › Xarxa).
+- Trànsit per aplicació: només el nom de l'aplicació, velocitats i totals en les mateixes unitats, marges del títol i del text inferior (les finestres sense barra de títol de Windows conserven el marge).
+- Opcions › Aparença: les pestanyes Trànsit, Enllaços útils, Reparació i Contrasenyes es poden amagar.
+- Agraïments: The Spamhaus Project i IPsum (Miroslav Štampar).
+
 ## 3.5.7 «Sparky» — 11/12/2026
 
 - Mosaic VPN: interruptor apagat = es talla el túnel (s'aturen els serveis del client; si no, Proton els manté) i es tanca el client; encès = serveis reiniciats i client obert. El mosaic passa a «Inactiu».
