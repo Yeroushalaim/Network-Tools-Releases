@@ -4,6 +4,18 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.6.1 « Sparky » — 11/12/2026
+
+- Alertes du trafic : fini l'avalanche de bulles (une alerte est reconnue par l'application et son type, au plus une bulle toutes les 30 s), plus d'alerte répétée sans trafic, seuil par défaut à 500 Mo par minute. Chaque type d'alerte peut être en bulle, seulement dans la rubrique Alertes, ou désactivé ; clic droit sur une alerte pour ne plus alerter pour une application (liste dans Options › Réseau).
+- Signatures : l'outil ne s'alerte plus sur lui-même, les applications du Microsoft Store sont reconnues, tor.exe est indiqué « non signée (Tor Project) » sans alerte.
+- Onglet Trafic : juste après Wi-Fi ; deux graphiques côte à côte (Réception et Envoi), chacun réductible vers son côté ; tuiles repliables (clic sur le titre), hauteur réglable, ordre modifiable, le tout gardé ; la liste des applications garde sa hauteur et a un filtre ; colonnes qui ne bougent plus ; liste « Application » remplie de nouveau.
+- Destinations : tableau des pays (adresses signalées comprises) ; la carte s'ouvre dans sa propre fenêtre (avec le module Connexions), qui suit le réglage de la barre de titre.
+- Réputation des adresses : Emerging Threats (Proofpoint, adresses compromises) en 3e source, en option.
+- Texte sélectionnable à la souris (glisser, double-clic, Ctrl+C) dans les tableaux et les textes de l'outil et des modules.
+- Wi-Fi : le pays des canaux autorisés entre parenthèses après le canal conseillé.
+- Outils › Mots de passe : générateur de mots de passe (longueur, majuscules, minuscules, chiffres, caractères spéciaux, sans caractères ambigus) et de phrases de passe (mots au hasard dans la langue de l'outil, chiffre après chaque mot, tiret entre les mots) ; le dernier reste affiché après fermeture, gardé chiffré pour votre compte.
+- Remerciements : Proofpoint Emerging Threats.
+
 ## 3.6.0 « Sparky » — 11/12/2026
 
 - Nouvel onglet Trafic : choix de l'application (ou toutes), graphique sur 1 min, 5 min, 1 h ou la session (les 5 plus gros consommateurs empilés, ou réception et envoi de l'application), pic, moyenne, total et part de la ligne utilisée (d'après le dernier test de débit), et la liste du trafic par application avec la signature de chaque programme.
