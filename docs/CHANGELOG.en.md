@@ -4,16 +4,15 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
-## 3.5.8 “Sparky” — 11/12/2026
-
-- Options › Updates: number of downloads of each version (installer and ZIP) and of the modules, read from GitHub on demand.
-- Microsoft Store preparation: the tool also works installed as an MSIX package (modules in ProgramData, tool updated by the Store, shortcuts handled by Windows, start with Windows through the app alias).
-
 ## 3.5.7 “Sparky” — 11/12/2026
 
-- VPN tile: closing the client also brings the tunnel down. If the connection stays up (Proton keeps it through its Windows service), the client's services are stopped; they start again when the client is reopened. The tile turns “Inactive”.
+- VPN tile: switch off = the tunnel is cut (the client's services are stopped; Proton otherwise keeps them running) and the client is closed; on = services started again and client opened. The tile turns “Inactive”.
 - Ticker: it scrolls again (safer start, late frames caught up, pause on hover based on the real mouse position). Zero Day Initiative: published vulnerabilities instead of upcoming ones; with no recent alert, the last 5 titles are shown with their date.
 - Traffic per application: left margin.
+- Dashboard: no more “VPN tunnel” tile in the first row; the VPN state is in the VPN tile.
+- Update: a failing module is skipped (message in the bottom bar), the others and the tool are updated. Catalog: the Tor archive is published (404 error fixed).
+- Dashboard: tile switches have a color different from the tile; in Rainbow, their color changes offset (opposite to the tile's cycle).
+- Options › Updates: number of downloads of each version (installer and ZIP) and of the modules, read from GitHub on demand.
 
 ## 3.5.6 “Sparky” — 11/12/2026
 
