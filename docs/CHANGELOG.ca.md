@@ -4,16 +4,15 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
-## 3.5.8 «Sparky» — 11/12/2026
-
-- Opcions › Actualitzacions: nombre de baixades de cada versió (instal·lador i ZIP) i dels mòduls, llegit a GitHub a petició.
-- Preparació de Microsoft Store: l'eina també funciona instal·lada com a paquet MSIX (mòduls a ProgramData, eina actualitzada per la Store, dreceres gestionades per Windows, inici amb Windows mitjançant l'àlies de l'aplicació).
-
 ## 3.5.7 «Sparky» — 11/12/2026
 
-- Mosaic VPN: tancar el client talla també el túnel. Si la connexió continua oberta (Proton la manté amb el seu servei de Windows), s'aturen els serveis del client; tornen a arrencar en reobrir el client. El mosaic passa a «Inactiu».
+- Mosaic VPN: interruptor apagat = es talla el túnel (s'aturen els serveis del client; si no, Proton els manté) i es tanca el client; encès = serveis reiniciats i client obert. El mosaic passa a «Inactiu».
 - Barra de desplaçament de text: torna a desplaçar-se (arrencada més segura, imatges endarrerides recuperades, pausa en passar el ratolí segons la seva posició real). Zero Day Initiative: vulnerabilitats publicades en lloc de les properes; sense alerta recent, es mostren els 5 darrers títols amb la data.
 - Trànsit per aplicació: marge esquerre.
+- Tauler: ja no hi ha mosaic «Túnel VPN» a la primera fila; l'estat de la VPN és al mosaic VPN.
+- Actualització: un mòdul que falla s'omet (missatge a la barra inferior), els altres i l'eina s'actualitzen. Catàleg: es publica l'arxiu de Tor (error 404 corregit).
+- Tauler: els interruptors dels mosaics tenen un color diferent del mosaic; a Arc de Sant Martí, el seu color canvia desfasat (oposat al cicle del mosaic).
+- Opcions › Actualitzacions: nombre de baixades de cada versió (instal·lador i ZIP) i dels mòduls, llegit a GitHub a petició.
 
 ## 3.5.6 «Sparky» — 11/12/2026
 
