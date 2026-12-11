@@ -4,6 +4,20 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.5 “Sparky” — 11/12/2026
+
+- New: traffic by application. The button on the Live traffic tile opens a window with each program's download and upload rate, its volumes since opening, and whether it is active or inactive (open connection without traffic). Real-time Windows measurement, like Task Manager.
+- Modules: three modules can be attached as tabs (two before). New "Modules tab" mode in Options › Modules: attached modules (up to eight) are grouped in a tab that drops down vertically when the mouse hovers over it.
+- Options › Modules: accordion list, only one module expanded at a time (description and actions); clicking another one closes the previous one.
+- VPN tile: choose the client shown in Options › Dashboard when several are installed (Mega, Proton…); the tile updates straight away.
+- Live traffic: it no longer stays empty when the chosen adapter is no longer connected (switching from Wi-Fi to Ethernet, for example); the tool falls back to the active adapter.
+- Start with Windows: the switch follows the real state of the scheduled task; a task deleted by hand no longer blocks turning it off ("file not found" error).
+- Scroll bars: one thin, rounded style in the theme colours throughout the tool.
+- Taskbar: short "Network Tools" title, no longer cut off. The e-mail address is no longer shown at the bottom of the tool (it remains in Tools › Contact).
+- Module catalogue: a second attempt if GitHub does not answer straight away.
+- Data (ProgramData): folders and files renamed in English (Reports, Icons, Fonts, Settings.json, LoadTests.json, SshHosts.json…), moved automatically on first launch, with nothing lost.
+- License v2: downloads only from the official source (no redistribution), mandatory attribution "Network Tools — Yerou", appropriate use (your own devices and networks), free for any non-commercial use.
+
 ## 3.5.4 “Sparky” — 05/12/2026
 
 - Live throughput: the tool remembers your connection's maximum throughput, separately for ↓ and ↑ (speed tests and live traffic, capped by the adapter speed). Gauges and Rings are full at maximum speed and readjust immediately if it is exceeded; “Relearn” button in Options › Dashboard.
