@@ -4,6 +4,19 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.6.0 « Sparky » — 11/12/2026
+
+- Nouvel onglet Trafic : choix de l'application (ou toutes), graphique sur 1 min, 5 min, 1 h ou la session (les 5 plus gros consommateurs empilés, ou réception et envoi de l'application), pic, moyenne, total et part de la ligne utilisée (d'après le dernier test de débit), et la liste du trafic par application avec la signature de chaque programme.
+- Onglet Trafic, détail par rubrique : consommation (aujourd'hui, 7 et 30 jours, gardée d'une session à l'autre), connexions (nom d'hôte, pays, latence et retransmissions mesurées par Windows), domaines DNS demandés, carte des destinations, cartes réseau utilisées (avertissement si du trafic passe hors du VPN), ports en écoute, répartition TCP/UDP et IPv4/IPv6, alertes, trafic en votre absence.
+- Onglet Trafic, actions sur l'application : bloquer ou débloquer dans le pare-feu, limiter l'envoi, fermer le processus, ouvrir l'emplacement du fichier, voir dans Connexions ; export CSV de la période.
+- Mode jeu : l'envoi de toutes les applications est limité, sauf celles autorisées (Discord…), choisies dans une petite fenêtre ; Windows ne limite que l'envoi. Aussi dans le module Gaming (1.0.10, partie « En jeu »).
+- Alertes du trafic (bulle Windows) : première connexion d'une application, seuil dépassé, envoi anormal, trafic inhabituel, application non signée, connexion vers une adresse signalée. Réputation des adresses : Spamhaus DROP par défaut, IPsum en option (Options › Réseau), listes lues sur le PC.
+- Mesure du trafic en continu (consommation, alertes, absence), rapport quotidien en option, plus gros consommateur dans l'info-bulle de l'icône. Réglages dans Options › Réseau.
+- Wi-Fi : lecture par l'API de Windows, dans toutes les langues : vraie recherche des réseaux à chaque actualisation, BSSID affiché, RSSI réel des voisins, largeur de canal, unité sur les deux débits. Canaux conseillés selon le pays (région de Windows, ou pays choisi dans Options › Réseau).
+- Trafic par application : nom de l'application seul, débits et totaux dans les mêmes unités, marges du titre et du texte du bas (les fenêtres sans barre de titre Windows gardent leur marge).
+- Options › Apparence : onglets Trafic, Liens utiles, Réparation et Mots de passe masquables.
+- Remerciements : The Spamhaus Project et IPsum (Miroslav Štampar).
+
 ## 3.5.7 « Sparky » — 11/12/2026
 
 - Tuile VPN : interrupteur éteint = le tunnel est coupé (services du client arrêtés, Proton les garde ouverts sinon) et le client est fermé ; allumé = services relancés et client ouvert. La tuile passe à « Inactif ».
