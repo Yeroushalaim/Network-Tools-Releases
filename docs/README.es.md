@@ -144,7 +144,7 @@ dotnet publish src/NetworkTools.App/NetworkTools.App.csproj -c Release -r win-x6
 
 ## ⚖ Licencia
 
-Network Tools se publica bajo la **Licencia v1**: todos los derechos reservados, gratuita para uso personal o no comercial, sin modificación ni reventa sin consentimiento por escrito, y reserva frente a la minería de datos y el entrenamiento de IA. Ver [LICENSE](../LICENSE). También en [English](../LICENSE) · [Français](LICENSE.fr.md) · [Català](LICENSE.ca.md) — texto español: [LICENSE.es.md](LICENSE.es.md).
+Network Tools se publica bajo la **Licencia v2**: todos los derechos reservados, gratuita para cualquier uso no comercial (particulares, asociaciones, ONG), descarga solo desde la fuente oficial (sin redistribución), atribución obligatoria («Network Tools — Yerou»), sin modificación ni reventa sin consentimiento por escrito, solo uso adecuado (tus propios equipos y redes), y reserva frente a la minería de datos y el entrenamiento de IA. Ver [LICENSE](../LICENSE). También en [English](../LICENSE) · [Français](LICENSE.fr.md) · [Català](LICENSE.ca.md) — texto español: [LICENSE.es.md](LICENSE.es.md).
 
 ## ⚖ Fuentes y licencias
 
