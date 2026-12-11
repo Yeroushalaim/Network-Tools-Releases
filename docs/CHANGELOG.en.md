@@ -4,6 +4,17 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.6.2 “Sparky” — 11/12/2026
+
+- Traffic tab, connections: direction of each connection (outgoing → or incoming ←, yellow if it comes from the Internet), local address, and ↓ Received from / ↑ Sent to columns; Destinations and Network adapters also show ↓ / ↑. Fix: remote addresses are no longer taken for local ones (“Unknown” adapters).
+- Destinations map: wheel zoom, drag to move, double-click for the whole view, country names, city-level points when the Connections city database is present, light blue or red (flagged address) with a legend, tooltip (place, addresses, ↓ / ↑, applications). “Open map” button on the right of the section line.
+- Charts: “Combine / Split” button (download and upload in one chart or side by side); smoothed curves.
+- Tiles: the whole title line collapses the tile, on press; tables updated in place (no more rebuild every second), single-line rows, tighter columns.
+- Traffic alerts: off by default; switch and “Alert settings…” link in the Alerts section.
+- Tools: File comparer and Folders and documents swapped, as are Wireshark and Subnet calculator.
+- Options: new Traffic category (Measurement, Alerts, Daily report, Game mode, Address reputation); with alerts off, their settings are greyed out; one line per added reputation source.
+- Dashboard, Live traffic: rate computed over the last 3 seconds, no more spikes with adapters that update their counters only every 2 s (USB adapters).
+
 ## 3.6.1 “Sparky” — 11/12/2026
 
 - Traffic alerts: no more flood of notifications (an alert is identified by the application and its type, at most one notification every 30 s), no repeated alert without traffic, default threshold 500 MB per minute. Each alert type can be a notification, alerts list only, or disabled; right-click an alert to stop alerting for an application (list in Options › Network).
