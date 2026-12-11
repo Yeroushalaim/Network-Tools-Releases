@@ -4,6 +4,18 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.6.1 «Sparky» — 11/12/2026
+
+- Alertas de tráfico: se acabó la avalancha de notificaciones (una alerta se reconoce por la aplicación y su tipo, como máximo una notificación cada 30 s), sin alertas repetidas sin tráfico, umbral predeterminado de 500 MB por minuto. Cada tipo de alerta puede ser notificación, solo en la lista de Alertas o desactivado; clic derecho en una alerta para no volver a alertar para una aplicación (lista en Opciones › Red).
+- Firmas: la herramienta ya no se alerta a sí misma, se reconocen las aplicaciones de Microsoft Store, tor.exe aparece «sin firma (Tor Project)» sin alerta.
+- Pestaña Tráfico: justo después de Wi-Fi; dos gráficos lado a lado (Recepción y Envío), cada uno reducible hacia su lado; mosaicos plegables (clic en el título), altura ajustable, orden modificable, todo guardado; la lista de aplicaciones conserva su altura y tiene un filtro; las columnas ya no se mueven; la lista «Aplicación» vuelve a llenarse.
+- Destinos: tabla de países (incluidas las direcciones señaladas); el mapa se abre en su propia ventana (con el módulo Conexiones), que sigue el ajuste de la barra de título.
+- Reputación de las direcciones: Emerging Threats (Proofpoint, direcciones comprometidas) como 3.ª fuente opcional.
+- Texto seleccionable con el ratón (arrastrar, doble clic, Ctrl+C) en las tablas y textos de la herramienta y sus módulos.
+- Wi-Fi: país de los canales permitidos entre paréntesis después del canal recomendado.
+- Herramientas › Contraseñas: generador de contraseñas (longitud, mayúsculas, minúsculas, números, caracteres especiales, sin caracteres ambiguos) y de frases de contraseña (palabras al azar en el idioma de la herramienta, número después de cada palabra, guion entre palabras); la última sigue visible tras cerrar, guardada cifrada para su cuenta.
+- Agradecimientos: Proofpoint Emerging Threats.
+
 ## 3.6.0 «Sparky» — 11/12/2026
 
 - Nueva pestaña Tráfico: elección de la aplicación (o todas), gráfico de 1 min, 5 min, 1 h o la sesión (los 5 mayores consumidores apilados, o recepción y envío de la aplicación), pico, media, total y parte de la línea usada (según la última prueba de velocidad), y la lista del tráfico por aplicación con la firma de cada programa.
