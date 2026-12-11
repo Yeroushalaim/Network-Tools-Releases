@@ -4,16 +4,15 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
-## 3.5.8 «Sparky» — 11/12/2026
-
-- Opciones › Actualizaciones: número de descargas de cada versión (instalador y ZIP) y de los módulos, leído en GitHub a petición.
-- Preparación de Microsoft Store: la herramienta funciona también instalada como paquete MSIX (módulos en ProgramData, herramienta actualizada por la Store, accesos directos gestionados por Windows, inicio con Windows mediante el alias de la aplicación).
-
 ## 3.5.7 «Sparky» — 11/12/2026
 
-- Mosaico VPN: cerrar el cliente corta también el túnel. Si la conexión sigue abierta (Proton la mantiene con su servicio de Windows), se detienen los servicios del cliente; vuelven a arrancar al reabrir el cliente. El mosaico pasa a «Inactivo».
+- Mosaico VPN: interruptor apagado = se corta el túnel (se detienen los servicios del cliente; si no, Proton los mantiene) y se cierra el cliente; encendido = servicios reiniciados y cliente abierto. El mosaico pasa a «Inactivo».
 - Banda desplazable: vuelve a desplazarse (arranque más seguro, imágenes retrasadas recuperadas, pausa al pasar el ratón según su posición real). Zero Day Initiative: vulnerabilidades publicadas en lugar de las próximas; sin alerta reciente, se muestran los 5 últimos títulos con su fecha.
 - Tráfico por aplicación: margen izquierdo.
+- Panel: ya no hay mosaico «Túnel VPN» en la primera fila; el estado de la VPN está en el mosaico VPN.
+- Actualización: un módulo que falla se omite (mensaje en la barra inferior), los demás y la herramienta se actualizan. Catálogo: se publica el archivo de Tor (error 404 corregido).
+- Panel: los interruptores de los mosaicos tienen un color distinto del mosaico; en Arcoíris, su color cambia desfasado (opuesto al ciclo del mosaico).
+- Opciones › Actualizaciones: número de descargas de cada versión (instalador y ZIP) y de los módulos, leído en GitHub a petición.
 
 ## 3.5.6 «Sparky» — 11/12/2026
 
