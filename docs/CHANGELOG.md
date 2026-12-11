@@ -4,6 +4,14 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.6.3 « Sparky » — 12/12/2026
+
+- Onglet Trafic, Détail : Connexions et Destinations s'affichent de nouveau (elles restaient vides en 3.6.2) ; « Ouvrir la carte » à la hauteur des rubriques, la ligne ne bouge plus.
+- Graphiques du Trafic : titres Réception et Envoi centrés au-dessus, chiffres centrés en dessous, courbes lissées sur 3 s ; l'application choisie est rappelée dans le titre, ✕ (ou un nouveau double-clic sur sa ligne) revient à toutes les applications ; état et signature alignés à droite.
+- Modules : avec l'onglet Modules, deux modules au plus peuvent être épinglés comme onglets normaux, juste après Modules (punaise ou clic droit).
+- Fluidité : graphiques allégés (partie fixe dessinée une fois, pas plus de points que de pixels), bandeau défilant calé sur l'affichage, tâches qui bloquent l'affichage notées au journal.
+- Module Satellites 1.4.3 : le globe s'affiche avec un thème animé (Arc-en-ciel…).
+
 ## 3.6.2 « Sparky » — 11/12/2026
 
 - Onglet Trafic, connexions : sens de chaque connexion (sortante → ou entrante ←, en jaune si elle vient d'Internet), adresse locale, et colonnes ↓ Reçu de / ↑ Envoyé vers ; Destinations et Cartes réseau aussi en ↓ / ↑. Correction : les adresses distantes ne sont plus prises pour des adresses locales (cartes « Inconnue »).
