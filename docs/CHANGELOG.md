@@ -4,6 +4,12 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.7 « Sparky » — 11/12/2026
+
+- Tuile VPN : fermer le client coupe aussi le tunnel. Si la connexion reste ouverte (Proton la garde par son service Windows), les services du client sont arrêtés ; ils redémarrent à la réouverture du client. La tuile passe à « Inactif ».
+- Barre défilante : elle défile de nouveau (démarrage plus sûr, images en retard rattrapées, arrêt au survol selon la vraie position de la souris). Zero Day Initiative : failles publiées au lieu des failles à venir ; sans alerte récente, les 5 derniers titres s'affichent avec leur date.
+- Trafic par application : marge à gauche.
+
 ## 3.5.6 « Sparky » — 11/12/2026
 
 - Données en anglais, comme si l'outil était en anglais par défaut : clés de Settings.json et derniers fichiers (dernier scan, mises à jour, modules en attente) renommés automatiquement au premier lancement, sans rien perdre. Les rapports, exports et tâches planifiées, eux, sont nommés dans la langue choisie.
