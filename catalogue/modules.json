@@ -2,6 +2,20 @@
   "catalogue": "modules",
   "modules": [
     {
+      "id": "Connexions",
+      "nom": "Connexions",
+      "description": "Connexions actives de l'ordinateur sur une carte du monde, un faisceau laser par destination, avec le programme, le pays, la ville et l'opérateur (base DB-IP locale).",
+      "version": "1.3.1",
+      "socleMinimum": "3.4",
+      "socleMaximum": "",
+      "icone": "Web",
+      "expert": false,
+      "fichier": "NetworkTools.Module.Connexions.dll",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Connexions_v1.3.1_e186862d.dll",
+      "sha256": "e186862d870f2abd4adbb831138c434c80c441e1650b8a14499ed68abb034af2",
+      "taille": 245248
+    },
+    {
       "id": "Dns",
       "nom": "DNS/WHOIS",
       "description": "Requêtes DNS (A, AAAA, MX, TXT, NS, CNAME, SOA, PTR, CAA, SRV) sur le serveur choisi, comparaison entre serveurs et WHOIS d'un domaine, d'une IP ou d'un AS.",
@@ -11,9 +25,23 @@
       "icone": "Dns",
       "expert": false,
       "fichier": "NetworkTools.Module.Dns.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Dns_v1.0.1_90e4138e.dll",
-      "sha256": "90e4138e72424b26bc2b2efc2a931db300cf7f83b35a53e63b205d6f7126e16e",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Dns_v1.0.1_acf42a1a.dll",
+      "sha256": "acf42a1ac8b4736d3e7d56fb0c51322953ad8e5315f79adc70e5ba3c3a34344e",
       "taille": 60416
+    },
+    {
+      "id": "Gaming",
+      "nom": "Gaming",
+      "description": "Connexion pour le jeu : ping, gigue et pertes vers les serveurs des plateformes (Steam, GeForce NOW, Ubisoft, Riot, Epic, Battle.net…), test sous charge, NAT et ports, réglages du PC réversibles, surveillance pendant une partie et historique avant / après.",
+      "version": "1.0.8",
+      "socleMinimum": "3.4",
+      "socleMaximum": "",
+      "icone": "GamepadVariant",
+      "expert": false,
+      "fichier": "NetworkTools.Module.Gaming.dll",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Gaming_v1.0.8_cc28e56d.dll",
+      "sha256": "cc28e56df8db882caf7cb9837938baa6639f171b597e5fc7d1ef0534021362ba",
+      "taille": 520192
     },
     {
       "id": "LookingGlass",
@@ -25,9 +53,51 @@
       "icone": "Earth",
       "expert": false,
       "fichier": "NetworkTools.Module.LookingGlass.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.LookingGlass_v1.0.1_02f4e99a.dll",
-      "sha256": "02f4e99af52259115ca67674ef32927a6357c46fc0e2ade147d818f12beea745",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.LookingGlass_v1.0.1_358f9040.dll",
+      "sha256": "358f9040a2f3f8b1a99f8b79fe790293869c9bebb2cb0744effb9c27087eaf29",
       "taille": 26112
+    },
+    {
+      "id": "Routeurs",
+      "nom": "Routeurs",
+      "description": "Référentiel routeurs & FAI : paramètres WAN/VLAN par opérateur (France, Espagne, Europe, Afrique, Asie), débrickage TFTP/UART, annuaire de scripts et de firmwares alternatifs open-source (OpenWrt, Merlin, 8311…) avec liens, familles verrouillées, projets de recherche et fiches détaillées de vos routeurs. Lecture seule : aucun script n'est exécuté ni téléchargé.",
+      "version": "1.0.3",
+      "socleMinimum": "3.4",
+      "socleMaximum": "",
+      "icone": "Router",
+      "expert": false,
+      "fichier": "NetworkTools.Module.Routeurs.dll",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Routeurs_v1.0.3_f7821014.dll",
+      "sha256": "f7821014ebbdc8e7587ee0d8462b5a5a8b452ad415c846dce976d76d9e0734ac",
+      "taille": 122880
+    },
+    {
+      "id": "Satellites",
+      "nom": "Satellites",
+      "description": "Starlink, Amazon Leo, OneWeb, Guowang, Qianfan, Iridium et satellites géostationnaires (Inmarsat, Intelsat, SES, Eutelsat, Arabsat, Yahsat, Hispasat) en temps réel sur un globe ou une carte, et satellites visibles depuis votre position.",
+      "version": "1.4.1",
+      "socleMinimum": "3.1",
+      "socleMaximum": "",
+      "icone": "SatelliteUplink",
+      "expert": false,
+      "fichier": "NetworkTools.Module.Satellites.dll",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Satellites_v1.4.1_04a57565.dll",
+      "sha256": "04a57565427614a65af0a63d08ca9900337a898bc853a00997ace1fbd136cd3b",
+      "taille": 697344
+    },
+    {
+      "id": "Serveurs",
+      "nom": "Serveurs",
+      "description": "Serveurs TFTP, FTP, SFTP/SCP et SNMP temporaires (durée maximale, arrêt à la fermeture, pare-feu limité au réseau local) et connexion à des serveurs distants.",
+      "version": "1.1.2",
+      "socleMinimum": "3.0",
+      "socleMaximum": "",
+      "icone": "ServerNetwork",
+      "expert": true,
+      "fichier": "NetworkTools.Module.Serveurs.dll",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Serveurs_v1.1.2_9000ab4c.dll",
+      "sha256": "9000ab4c4e8aad3e32f7fbedc616369539d91089e8c8ea00fd501e5e3735d65a",
+      "taille": 151552
     },
     {
       "id": "Ssl",
@@ -39,8 +109,8 @@
       "icone": "Certificate",
       "expert": false,
       "fichier": "NetworkTools.Module.Ssl.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Ssl_v1.1.0_d9b7f816.dll",
-      "sha256": "d9b7f816aa5be153c00b54baaf95ef2541338aebd043b845c17f8427c080cdcf",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Ssl_v1.1.0_f7948309.dll",
+      "sha256": "f79483093eddb75c35368e5da142f1803660599edaf73aae24114194d714440f",
       "taille": 46080
     },
     {
@@ -53,9 +123,23 @@
       "icone": "Console",
       "expert": false,
       "fichier": "NetworkTools.Module.Terminal.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Terminal_v1.1.0_1b4950c7.dll",
-      "sha256": "1b4950c723d3986bf61e62351d0fbb9d8a7e66f9fe21d08a918b72b50b62a81e",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Terminal_v1.1.0_4ddfa458.dll",
+      "sha256": "4ddfa458e0111870edc870211e2c623b9bb7f4f4f4a5e7f50ce66f87e5a74640",
       "taille": 56832
+    },
+    {
+      "id": "Themes",
+      "nom": "Thèmes",
+      "description": "Thèmes de couleurs supplémentaires : Noir et blanc, Aluminium, Code Vert et Arc-en-ciel (Options › Apparence).",
+      "version": "1.1.2",
+      "socleMinimum": "3.4",
+      "socleMaximum": "",
+      "icone": "PaletteSwatchOutline",
+      "expert": false,
+      "fichier": "NetworkTools.Module.Themes.dll",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Themes_v1.1.2_c599f7cf.dll",
+      "sha256": "c599f7cfb61395fb53ef44730f3aab050748583441c7abdf5c0398fa3929ed77",
+      "taille": 974336
     },
     {
       "id": "Traceroute",
@@ -67,9 +151,37 @@
       "icone": "Routes",
       "expert": false,
       "fichier": "NetworkTools.Module.Traceroute.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Traceroute_v1.1.0_0c57d05b.dll",
-      "sha256": "0c57d05bcbbbf451e9c77bdd81c033ab154bc17d9608b7afcb51324b332c036b",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Traceroute_v1.1.0_3ea896d7.dll",
+      "sha256": "3ea896d75af5e982a16c188732763b6df0a1aebaf2f22302e783bb6debcce4bb",
       "taille": 50688
+    },
+    {
+      "id": "Vsat",
+      "nom": "Pointage VSAT",
+      "description": "Azimut, élévation et inclinaison du LNB pour pointer une antenne satellite, avec boussole et sites enregistrés.",
+      "version": "1.0.5",
+      "socleMinimum": "3.0",
+      "socleMaximum": "",
+      "icone": "SatelliteVariant",
+      "expert": false,
+      "fichier": "NetworkTools.Module.Vsat.dll",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Vsat_v1.0.5_70d5b157.dll",
+      "sha256": "70d5b157e32cdbf2072bfaf51fba812ceaedbe34d159b01b30c455c871d98df7",
+      "taille": 67072
+    },
+    {
+      "id": "Vulnerabilites",
+      "nom": "Vulnérabilités",
+      "description": "Scanneur de vulnérabilités : hygiène de sécurité du PC (logiciels à jour, réglages Windows, failles connues), du réseau local, de l'exposition à Internet, de vos sites web et de votre domaine (anti-usurpation d'e-mail SPF/DKIM/DMARC). Constats clairs, corrections réversibles, note et conseils.",
+      "version": "1.0.6",
+      "socleMinimum": "3.4",
+      "socleMaximum": "",
+      "icone": "ShieldSearch",
+      "expert": false,
+      "fichier": "NetworkTools.Module.Vulnerabilites.dll",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules/NetworkTools.Module.Vulnerabilites_v1.0.6_ef76801e.dll",
+      "sha256": "ef76801e7119ec97c800ab09c7ed0da8e397d78883b8b2e6834ae00a0f49246d",
+      "taille": 313344
     }
   ]
 }
