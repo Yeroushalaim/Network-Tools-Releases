@@ -4,6 +4,17 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.6.2 «Sparky» — 11/12/2026
+
+- Pestanya Trànsit, connexions: sentit de cada connexió (sortint → o entrant ←, en groc si ve d'Internet), adreça local i columnes ↓ Rebut de / ↑ Enviat a; Destinacions i Adaptadors de xarxa també en ↓ / ↑. Correcció: les adreces remotes ja no es prenen per locals (adaptadors «Desconegut»).
+- Mapa de destinacions: zoom amb la roda, desplaçament arrossegant, doble clic per a la vista completa, noms dels països, punts per ciutat si hi ha la base de ciutats de Connexions, blau clar o vermell (adreça assenyalada) amb llegenda, informació emergent (lloc, adreces, ↓ / ↑, aplicacions). Botó «Obre el mapa» a la dreta de la línia de seccions.
+- Gràfics: botó «Agrupa / Separa» (recepció i enviament en un sol gràfic o de costat); corbes suavitzades.
+- Mosaics: tota la línia del títol plega el mosaic, en prémer; taules actualitzades al seu lloc (sense reconstrucció cada segon), files en una sola línia, columnes més estretes.
+- Alertes del trànsit: desactivades per defecte; interruptor i enllaç «Configuració de les alertes…» a la secció Alertes.
+- Eines: Comparador de fitxers i Carpetes i documents intercanviats, igual que Wireshark i Calculadora de subxarxes.
+- Opcions: nova categoria Trànsit (Mesura, Alertes, Informe diari, Mode joc, Reputació de les adreces); amb les alertes desactivades, la seva configuració apareix en gris; una línia per font de reputació afegida.
+- Tauler, Trànsit en directe: velocitat calculada sobre els darrers 3 segons, sense pics amb els adaptadors que només actualitzen els comptadors cada 2 s (adaptadors USB).
+
 ## 3.6.1 «Sparky» — 11/12/2026
 
 - Alertes de trànsit: s'ha acabat l'allau de notificacions (una alerta es reconeix per l'aplicació i el seu tipus, com a màxim una notificació cada 30 s), cap alerta repetida sense trànsit, llindar per defecte de 500 MB per minut. Cada tipus d'alerta pot ser notificació, només a la llista d'Alertes o desactivat; clic dret en una alerta per no tornar a alertar per a una aplicació (llista a Opcions › Xarxa).
