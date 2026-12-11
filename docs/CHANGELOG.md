@@ -4,6 +4,11 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.8 « Sparky » — 11/12/2026
+
+- Options › Mises à jour : nombre de téléchargements de chaque version (installateur et ZIP) et des modules, lu sur GitHub à la demande.
+- Préparation du Microsoft Store : l'outil fonctionne aussi installé en paquet MSIX (modules dans ProgramData, mise à jour de l'outil par le Store, raccourcis gérés par Windows, démarrage avec Windows par l'alias de l'application).
+
 ## 3.5.7 « Sparky » — 11/12/2026
 
 - Tuile VPN : fermer le client coupe aussi le tunnel. Si la connexion reste ouverte (Proton la garde par son service Windows), les services du client sont arrêtés ; ils redémarrent à la réouverture du client. La tuile passe à « Inactif ».
