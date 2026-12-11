@@ -4,6 +4,12 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.7 “Sparky” — 11/12/2026
+
+- VPN tile: closing the client also brings the tunnel down. If the connection stays up (Proton keeps it through its Windows service), the client's services are stopped; they start again when the client is reopened. The tile turns “Inactive”.
+- Ticker: it scrolls again (safer start, late frames caught up, pause on hover based on the real mouse position). Zero Day Initiative: published vulnerabilities instead of upcoming ones; with no recent alert, the last 5 titles are shown with their date.
+- Traffic per application: left margin.
+
 ## 3.5.6 “Sparky” — 11/12/2026
 
 - Data in English, as if the tool were in English by default: Settings.json keys and the last files (last scan, updates, pending modules) renamed automatically at first start, without losing anything. Reports, exports and scheduled tasks are named in the chosen language.
