@@ -4,6 +4,18 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.6.1 “Sparky” — 11/12/2026
+
+- Traffic alerts: no more flood of notifications (an alert is identified by the application and its type, at most one notification every 30 s), no repeated alert without traffic, default threshold 500 MB per minute. Each alert type can be a notification, alerts list only, or disabled; right-click an alert to stop alerting for an application (list in Options › Network).
+- Signatures: the tool no longer alerts about itself, Microsoft Store apps are recognised, tor.exe is shown “unsigned (Tor Project)” without an alert.
+- Traffic tab: right after Wi-Fi; two charts side by side (Download and Upload), each collapsible to its side; tiles collapsible (click the title), adjustable height, reorderable, all remembered; the application list keeps its height and has a filter; columns no longer move; the “Application” list is filled again.
+- Destinations: table of countries (flagged addresses included); the map opens in its own window (with the Connections module), which follows the title bar setting.
+- Address reputation: Emerging Threats (Proofpoint, compromised addresses) as a 3rd optional source.
+- Mouse-selectable text (drag, double-click, Ctrl+C) in the tables and texts of the tool and its modules.
+- Wi-Fi: country of the allowed channels in brackets after the recommended channel.
+- Tools › Passwords: password generator (length, uppercase, lowercase, digits, special characters, no ambiguous characters) and passphrase generator (random words in the tool's language, digit after each word, hyphen between words); the last one stays shown after closing, kept encrypted for your account.
+- Acknowledgements: Proofpoint Emerging Threats.
+
 ## 3.6.0 “Sparky” — 11/12/2026
 
 - New Traffic tab: choice of application (or all), chart over 1 min, 5 min, 1 h or the session (top 5 consumers stacked, or the application's download and upload), peak, average, total and share of the line in use (from the last speed test), and the traffic per application list with each program's signature.
