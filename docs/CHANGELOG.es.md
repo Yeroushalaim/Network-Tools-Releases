@@ -4,6 +4,11 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.8 «Sparky» — 11/12/2026
+
+- Opciones › Actualizaciones: número de descargas de cada versión (instalador y ZIP) y de los módulos, leído en GitHub a petición.
+- Preparación de Microsoft Store: la herramienta funciona también instalada como paquete MSIX (módulos en ProgramData, herramienta actualizada por la Store, accesos directos gestionados por Windows, inicio con Windows mediante el alias de la aplicación).
+
 ## 3.5.7 «Sparky» — 11/12/2026
 
 - Mosaico VPN: cerrar el cliente corta también el túnel. Si la conexión sigue abierta (Proton la mantiene con su servicio de Windows), se detienen los servicios del cliente; vuelven a arrancar al reabrir el cliente. El mosaico pasa a «Inactivo».
