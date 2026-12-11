@@ -4,6 +4,12 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.5.7 «Sparky» — 11/12/2026
+
+- Mosaic VPN: tancar el client talla també el túnel. Si la connexió continua oberta (Proton la manté amb el seu servei de Windows), s'aturen els serveis del client; tornen a arrencar en reobrir el client. El mosaic passa a «Inactiu».
+- Barra de desplaçament de text: torna a desplaçar-se (arrencada més segura, imatges endarrerides recuperades, pausa en passar el ratolí segons la seva posició real). Zero Day Initiative: vulnerabilitats publicades en lloc de les properes; sense alerta recent, es mostren els 5 darrers títols amb la data.
+- Trànsit per aplicació: marge esquerre.
+
 ## 3.5.6 «Sparky» — 11/12/2026
 
 - Dades en anglès, com si l'eina estigués en anglès per defecte: claus de Settings.json i darrers fitxers (darrer escaneig, actualitzacions, mòduls pendents) reanomenats automàticament al primer inici, sense perdre res. Els informes, exportacions i tasques programades es diuen en l'idioma triat.
