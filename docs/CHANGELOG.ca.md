@@ -4,6 +4,14 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.6.3 «Sparky» — 12/12/2026
+
+- Pestanya Trànsit, Detall: Connexions i Destinacions tornen a mostrar-se (es quedaven buides a la 3.6.2); «Obre el mapa» a l'alçada de les seccions, la línia ja no es mou.
+- Gràfics del Trànsit: títols Recepció i Enviament centrats a sobre, xifres centrades a sota, corbes suavitzades en 3 s; l'aplicació triada apareix al títol, ✕ (o un nou doble clic a la seva línia) torna a totes les aplicacions; estat i signatura alineats a la dreta.
+- Mòduls: amb la pestanya Mòduls, es poden fixar fins a dos mòduls com a pestanyes normals, just després de Mòduls (xinxeta o clic dret).
+- Fluïdesa: gràfics alleugerits (part fixa dibuixada un cop, no més punts que píxels), banda desplaçable sincronitzada amb la pantalla, tasques que bloquegen la pantalla anotades al registre.
+- Mòdul Satèl·lits 1.4.3: el globus es mostra amb un tema animat (Arc de Sant Martí…).
+
 ## 3.6.2 «Sparky» — 11/12/2026
 
 - Pestanya Trànsit, connexions: sentit de cada connexió (sortint → o entrant ←, en groc si ve d'Internet), adreça local i columnes ↓ Rebut de / ↑ Enviat a; Destinacions i Adaptadors de xarxa també en ↓ / ↑. Correcció: les adreces remotes ja no es prenen per locals (adaptadors «Desconegut»).
