@@ -4,6 +4,15 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.1 « Sparky » — 12/12/2026
+
+- Mode expert supprimé : tout est toujours visible ; Scan réseau, Réparation et Mots de passe gardent leur place, le module Serveurs rejoint les autres modules.
+- Mise à jour : plus de fenêtre surgissante ; une petite icône clignote à droite de la version, un clic ouvre la mise à jour.
+- Outils : nouvelle tuile Wake-on-LAN (réveil par l'adresse MAC, appareils connus, vérification par ping) ; tuiles « Dossiers et documents » et « Contact » retirées ; dernière ligne de tuiles sur toute la largeur.
+- Options : bouton Rapports dans Données et configuration ; bouton Contact dans Version.
+- Menu à gauche : bandeau sur toute la largeur ; recherche dans tout l'outil (pages, modules, tuiles, réglages des Options, contenu des pages ouvertes), un clic ouvre l'endroit.
+- Correctif : réglages parfois non enregistrés quand deux parties de l'outil les enregistraient en même temps.
+
 ## 3.7.0 « Sparky » — 12/12/2026
 
 - Nouvelle présentation au choix (Options › Apparence › Présentation) : onglets en haut, ou menu à gauche.
