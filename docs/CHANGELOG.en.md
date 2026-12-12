@@ -4,6 +4,11 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.5 “Sparky” — 12/12/2026
+
+- Live throughput, Flames: real flickering tongues of fire in gradients, glow at the base, sparks; natural fire by default.
+- Live throughput, Explosions: bigger, streaking fragments, central flash.
+
 ## 3.7.4 “Sparky” — 12/12/2026
 
 - Update icon aligned with the version text; a click opens Options › Updates.
