@@ -4,6 +4,15 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.1 «Sparky» — 12/12/2026
+
+- Modo experto suprimido: todo está siempre visible; Escaneo de red, Reparación y Contraseñas mantienen su lugar, el módulo Servidores se une a los demás módulos.
+- Actualización: sin ventana emergente; un pequeño icono parpadea a la derecha de la versión, un clic abre la actualización.
+- Herramientas: nuevo mosaico Wake-on-LAN (despertar por dirección MAC, dispositivos conocidos, comprobación por ping); mosaicos «Carpetas y documentos» y «Contacto» quitados; última fila de mosaicos en todo el ancho.
+- Opciones: botón Informes en Datos y configuración; botón Contacto en Versión.
+- Menú a la izquierda: banda en todo el ancho; búsqueda en toda la herramienta (páginas, módulos, mosaicos, ajustes de Opciones, contenido de las páginas abiertas), un clic abre el lugar.
+- Corrección: ajustes a veces no guardados cuando dos partes de la herramienta los guardaban a la vez.
+
 ## 3.7.0 «Sparky» — 12/12/2026
 
 - Nueva presentación a elegir (Opciones › Apariencia › Presentación): pestañas arriba, o menú a la izquierda.
