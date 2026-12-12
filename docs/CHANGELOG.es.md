@@ -4,6 +4,11 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.4 «Sparky» — 12/12/2026
+
+- Icono de actualización alineado con el texto de la versión; un clic abre Opciones › Actualizaciones.
+- Opciones › Actualizaciones: botón «Instalar la versión» cuando hay una actualización disponible.
+
 ## 3.7.3 «Sparky» — 12/12/2026
 
 - Caudal en directo, Llamas y Explosiones: escala logarítmica, se ve la diferencia entre descarga y subida; nada se mueve sin tráfico; auténticas lenguas de fuego.
