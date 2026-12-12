@@ -4,6 +4,11 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.3 «Sparky» — 12/12/2026
+
+- Cabal en directe, Flames i Explosions: escala logarítmica, es veu la diferència entre baixada i pujada; res no es mou sense trànsit; autèntiques llengües de foc.
+- Rajola Latència · Jitter · Pèrdues: «min 9 ms / max 9 ms».
+
 ## 3.7.2 «Sparky» — 12/12/2026
 
 - Serveis: Cancel·la i Desa tornen a la llista de serveis.
