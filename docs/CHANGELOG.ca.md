@@ -4,6 +4,13 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.6.5 «Sparky» — 12/12/2026
+
+- Textos centrats en alçada a tots els camps d'una línia (quadres de text, contrasenyes, llistes), eina i mòduls.
+- Ull de les contrasenyes: lloc fix a la dreta del camp; la contrasenya mostrada té el mateix aspecte que amagada (sense ratlla vermella).
+- Mòdul Servidors 1.1.5: Connecta / Desconnecta plens quan l'acció és possible; carpetes, enllaços i fitxers diferents (icona, color, carpetes primer); els enllaços (etc, home…) s'obren com a carpetes.
+- Mòdul Gaming 1.0.11: mosaics amb cantonades arrodonides i petita nansa centrada per ajustar l'alçada, com les altres pestanyes.
+
 ## 3.6.4 «Sparky» — 12/12/2026
 
 - Banda desplaçable: torna a desplaçar-se (congelada a la 3.6.3).
