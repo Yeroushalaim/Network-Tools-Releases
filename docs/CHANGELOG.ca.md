@@ -4,6 +4,18 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.6.4 «Sparky» — 12/12/2026
+
+- Banda desplaçable: torna a desplaçar-se (congelada a la 3.6.3).
+- Ull a la dreta de cada camp de contrasenya (eina i mòduls): mostra o amaga la contrasenya; s'amaga de nou en sortir del camp.
+- Pestanya Trànsit: cada mosaic cap a la zona visible (l'últim passava per sota de la finestra, sense final ni cantonades arrodonides).
+- Textos centrats en alçada als botons el text dels quals canvia (Mode joc, Agrupa / Separa, Bloqueja, aplicació triada) i a les llistes.
+- Eines › Contrasenyes: enllaços externs retirats (Proton, LastPass, dCode, Weakpass), queda el generador.
+- Mòduls fixats: la xinxeta actua en deixar anar (l'enllaç de la banda de sota ja no s'obre).
+- Registre: nom exacte de les tasques que bloquegen la pantalla; una finestra oberta ja no compta com a lentitud.
+- Mòdul Satèl·lits 1.4.4: òrbites llegides fora del fil de la interfície (sense bloqueig en carregar Starlink).
+- Mòdul Servidors 1.1.4: en SCP, llista de les carpetes remotes (per SFTP, si no per ls via SSH), navegació, carpeta nova, canviar el nom i suprimir; missatges a tota l'amplada del panell.
+
 ## 3.6.3 «Sparky» — 12/12/2026
 
 - Pestanya Trànsit, Detall: Connexions i Destinacions tornen a mostrar-se (es quedaven buides a la 3.6.2); «Obre el mapa» a l'alçada de les seccions, la línia ja no es mou.
