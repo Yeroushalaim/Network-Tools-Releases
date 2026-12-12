@@ -4,6 +4,11 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.6 «Sparky» — 12/12/2026
+
+- Taules: ordre natural (adreces IP en ordre, nombres per valor, cel·les buides al final), inclòs l'escaneig de xarxa.
+- Cabal en directe, Flames: llengües més altes i esveltes que tremolen de dalt a baix; base sobre la barra.
+
 ## 3.7.5 «Sparky» — 12/12/2026
 
 - Cabal en directe, Flames: autèntiques llengües de foc en degradat que tremolen, resplendor a la base, espurnes; foc natural per defecte.
