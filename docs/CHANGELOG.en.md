@@ -4,6 +4,11 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.2 “Sparky” — 12/12/2026
+
+- Services: Cancel and Save go back to the service list.
+- Modules in alphabetical order: Options › Modules, tabs, Modules menu and left menu (pinned ones stay first).
+
 ## 3.7.1 “Sparky” — 12/12/2026
 
 - Expert mode removed: everything is always visible; Network scan, Repair and Passwords keep their place, the Servers module joins the other modules.
