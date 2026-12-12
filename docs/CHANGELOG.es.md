@@ -4,6 +4,12 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.0 «Sparky» — 12/12/2026
+
+- Nueva presentación a elegir (Opciones › Apariencia › Presentación): pestañas arriba, o menú a la izquierda.
+- Menú a la izquierda: entradas agrupadas (Red, Herramientas, Módulos, Modo experto) con icono, entrada activa resaltada, búsqueda, plegado a solo iconos (flecha arriba), clic derecho en un módulo (ventana, separar, poner al principio).
+- Indicadores: número de mosaicos en rojo en el Panel, número de alertas del tráfico (cuando están activadas).
+
 ## 3.6.5 «Sparky» — 12/12/2026
 
 - Textos centrados en altura en todos los campos de una línea (cuadros de texto, contraseñas, listas), herramienta y módulos.
