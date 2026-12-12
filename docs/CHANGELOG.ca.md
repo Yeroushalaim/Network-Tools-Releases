@@ -4,6 +4,11 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.5 «Sparky» — 12/12/2026
+
+- Cabal en directe, Flames: autèntiques llengües de foc en degradat que tremolen, resplendor a la base, espurnes; foc natural per defecte.
+- Cabal en directe, Explosions: més grans, fragments amb estela, flaix central.
+
 ## 3.7.4 «Sparky» — 12/12/2026
 
 - Icona d'actualització alineada amb el text de la versió; un clic obre Opcions › Actualitzacions.
