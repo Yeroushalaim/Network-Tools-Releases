@@ -4,6 +4,15 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.1 «Sparky» — 12/12/2026
+
+- Mode expert suprimit: tot és sempre visible; Escaneig de xarxa, Reparació i Contrasenyes mantenen el seu lloc, el mòdul Servidors s'uneix als altres mòduls.
+- Actualització: sense finestra emergent; una petita icona parpelleja a la dreta de la versió, un clic obre l'actualització.
+- Eines: nou mosaic Wake-on-LAN (despertar per adreça MAC, dispositius coneguts, comprovació per ping); mosaics «Carpetes i documents» i «Contacte» retirats; darrera fila de mosaics a tota l'amplada.
+- Opcions: botó Informes a Dades i configuració; botó Contacte a Versió.
+- Menú a l'esquerra: banda a tota l'amplada; cerca a tota l'eina (pàgines, mòduls, mosaics, configuració de les Opcions, contingut de les pàgines obertes), un clic obre el lloc.
+- Correcció: configuració de vegades no desada quan dues parts de l'eina la desaven alhora.
+
 ## 3.7.0 «Sparky» — 12/12/2026
 
 - Nova presentació a triar (Opcions › Aparença › Presentació): pestanyes a dalt, o menú a l'esquerra.
