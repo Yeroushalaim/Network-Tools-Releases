@@ -4,6 +4,15 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.1 “Sparky” — 12/12/2026
+
+- Expert mode removed: everything is always visible; Network scan, Repair and Passwords keep their place, the Servers module joins the other modules.
+- Update: no more pop-up; a small icon blinks to the right of the version, a click opens the update.
+- Tools: new Wake-on-LAN tile (wake-up by MAC address, known devices, ping check); “Folders and documents” and “Contact” tiles removed; last row of tiles across the whole width.
+- Options: Reports button in Data and configuration; Contact button in Version.
+- Left menu: banner across the whole width; search in the whole tool (pages, modules, tiles, Options settings, content of opened pages), a click opens the place.
+- Fix: settings sometimes not saved when two parts of the tool saved them at the same time.
+
 ## 3.7.0 “Sparky” — 12/12/2026
 
 - New layout to choose (Options › Appearance › Layout): tabs at the top, or a left menu.
