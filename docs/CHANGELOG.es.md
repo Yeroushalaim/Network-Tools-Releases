@@ -4,6 +4,11 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.6 «Sparky» — 12/12/2026
+
+- Tablas: orden natural (direcciones IP en orden, números por valor, celdas vacías al final), incluido el escaneo de red.
+- Caudal en directo, Llamas: lenguas más altas y esbeltas que titilan de arriba abajo; base encima de la barra.
+
 ## 3.7.5 «Sparky» — 12/12/2026
 
 - Caudal en directo, Llamas: auténticas lenguas de fuego en degradado que titilan, resplandor en la base, chispas; fuego natural por defecto.
