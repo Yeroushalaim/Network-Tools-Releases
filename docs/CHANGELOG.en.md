@@ -4,6 +4,12 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.0 “Sparky” — 12/12/2026
+
+- New layout to choose (Options › Appearance › Layout): tabs at the top, or a left menu.
+- Left menu: entries grouped (Network, Tools, Modules, Expert mode) with icons, active entry highlighted, search, collapse to icons only (arrow at the top), right-click on a module (window, detach, put at the top).
+- Badges: number of red tiles on the Dashboard, number of traffic alerts (when enabled).
+
 ## 3.6.5 “Sparky” — 12/12/2026
 
 - Texts vertically centred in every single-line field (text boxes, passwords, lists), tool and modules.
