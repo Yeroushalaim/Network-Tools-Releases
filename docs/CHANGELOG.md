@@ -4,6 +4,18 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.6.4 « Sparky » — 12/12/2026
+
+- Bandeau défilant : il défile de nouveau (figé en 3.6.3).
+- Œil à droite de chaque champ de mot de passe (outil et modules) : afficher ou masquer le mot de passe ; masqué de nouveau en quittant le champ.
+- Onglet Trafic : chaque tuile tient dans la zone visible (la dernière passait sous le bas de la fenêtre, sans fin ni coins arrondis).
+- Textes centrés en hauteur dans les boutons dont le texte change (Mode jeu, Regrouper / Séparer, Bloquer, application choisie) et dans les listes.
+- Outils › Mots de passe : liens externes retirés (Proton, LastPass, dCode, Weakpass), reste le générateur.
+- Modules épinglés : la punaise agit au relâchement (le lien du bandeau situé dessous ne s'ouvre plus).
+- Journal : nom exact des tâches qui bloquent l'affichage ; une fenêtre ouverte n'est plus comptée comme une lenteur.
+- Module Satellites 1.4.4 : orbites lues hors du fil de l'interface (plus de blocage au chargement de Starlink).
+- Module Serveurs 1.1.4 : en SCP, liste des dossiers distants (par SFTP, sinon par ls via SSH), navigation, nouveau dossier, renommer et supprimer ; messages sur toute la largeur du volet.
+
 ## 3.6.3 « Sparky » — 12/12/2026
 
 - Onglet Trafic, Détail : Connexions et Destinations s'affichent de nouveau (elles restaient vides en 3.6.2) ; « Ouvrir la carte » à la hauteur des rubriques, la ligne ne bouge plus.
