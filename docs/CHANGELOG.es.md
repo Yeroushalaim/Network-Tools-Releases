@@ -4,6 +4,13 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.6.5 «Sparky» — 12/12/2026
+
+- Textos centrados en altura en todos los campos de una línea (cuadros de texto, contraseñas, listas), herramienta y módulos.
+- Ojo de las contraseñas: lugar fijo a la derecha del campo; la contraseña mostrada tiene el mismo aspecto que oculta (sin raya roja).
+- Módulo Servidores 1.1.5: Conectar / Desconectar llenos cuando la acción es posible; carpetas, enlaces y archivos distintos (icono, color, carpetas primero); los enlaces (etc, home…) se abren como carpetas.
+- Módulo Gaming 1.0.11: mosaicos con esquinas redondeadas y pequeño tirador centrado para ajustar la altura, como las demás pestañas.
+
 ## 3.6.4 «Sparky» — 12/12/2026
 
 - Banda desplazable: vuelve a desplazarse (congelada en 3.6.3).
