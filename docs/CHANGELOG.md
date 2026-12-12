@@ -4,6 +4,13 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.6.5 « Sparky » — 12/12/2026
+
+- Textes centrés en hauteur dans tous les champs d'une ligne (zones de texte, mots de passe, listes), outil et modules.
+- Œil des mots de passe : place fixe à droite du champ ; le mot de passe affiché a le même aspect que masqué (plus de trait rouge).
+- Module Serveurs 1.1.5 : Se connecter / Se déconnecter pleins quand l'action est possible ; dossiers, liens et fichiers distincts (pictogramme, couleur, dossiers en tête) ; les liens (etc, home…) s'ouvrent comme des dossiers.
+- Module Gaming 1.0.11 : tuiles aux coins arrondis et petite poignée centrée pour régler la hauteur, comme les autres onglets.
+
 ## 3.6.4 « Sparky » — 12/12/2026
 
 - Bandeau défilant : il défile de nouveau (figé en 3.6.3).
