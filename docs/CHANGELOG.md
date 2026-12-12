@@ -4,6 +4,11 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.5 « Sparky » — 12/12/2026
+
+- Débit en direct, Flammes : vraies langues de feu en dégradé qui vacillent, lueur à la base, étincelles ; feu naturel par défaut.
+- Débit en direct, Explosions : plus grandes, éclats en traînées, flash central.
+
 ## 3.7.4 « Sparky » — 12/12/2026
 
 - Icône de mise à jour alignée sur le texte de la version ; un clic ouvre Options › Mises à jour.
