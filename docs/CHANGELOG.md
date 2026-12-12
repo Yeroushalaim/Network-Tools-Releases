@@ -4,6 +4,11 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.6 « Sparky » — 12/12/2026
+
+- Tableaux : tri naturel (adresses IP dans l'ordre, nombres par valeur, cases vides en dernier), dont le Scan réseau.
+- Débit en direct, Flammes : langues plus hautes et plus élancées, qui vacillent de haut en bas ; base au-dessus de la barre.
+
 ## 3.7.5 « Sparky » — 12/12/2026
 
 - Débit en direct, Flammes : vraies langues de feu en dégradé qui vacillent, lueur à la base, étincelles ; feu naturel par défaut.
