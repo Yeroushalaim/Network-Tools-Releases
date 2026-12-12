@@ -4,6 +4,11 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.4 « Sparky » — 12/12/2026
+
+- Icône de mise à jour alignée sur le texte de la version ; un clic ouvre Options › Mises à jour.
+- Options › Mises à jour : bouton « Installer la version » quand une mise à jour est disponible.
+
 ## 3.7.3 « Sparky » — 12/12/2026
 
 - Débit en direct, Flammes et Explosions : échelle logarithmique, l'écart entre réception et envoi se voit ; rien ne bouge sans trafic ; vraies langues de feu.
