@@ -4,6 +4,11 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.6 “Sparky” — 12/12/2026
+
+- Tables: natural sorting (IP addresses in order, numbers by value, empty cells last), including the network scan.
+- Live throughput, Flames: taller, slimmer tongues that flicker up and down; base above the bar.
+
 ## 3.7.5 “Sparky” — 12/12/2026
 
 - Live throughput, Flames: real flickering tongues of fire in gradients, glow at the base, sparks; natural fire by default.
