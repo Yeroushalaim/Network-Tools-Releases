@@ -4,6 +4,11 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.3 «Sparky» — 12/12/2026
+
+- Caudal en directo, Llamas y Explosiones: escala logarítmica, se ve la diferencia entre descarga y subida; nada se mueve sin tráfico; auténticas lenguas de fuego.
+- Mosaico Latencia · Jitter · Pérdidas: «min 9 ms / max 9 ms».
+
 ## 3.7.2 «Sparky» — 12/12/2026
 
 - Servicios: Cancelar y Guardar vuelven a la lista de servicios.
