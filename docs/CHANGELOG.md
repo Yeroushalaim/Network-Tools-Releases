@@ -4,6 +4,11 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.2 « Sparky » — 12/12/2026
+
+- Services : Annuler et Enregistrer reviennent bien à la liste des services.
+- Modules par ordre alphabétique : Options › Modules, onglets, menu Modules et menu à gauche (les épinglés restent en tête).
+
 ## 3.7.1 « Sparky » — 12/12/2026
 
 - Mode expert supprimé : tout est toujours visible ; Scan réseau, Réparation et Mots de passe gardent leur place, le module Serveurs rejoint les autres modules.
