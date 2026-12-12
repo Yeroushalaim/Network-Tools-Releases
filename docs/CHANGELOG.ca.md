@@ -4,6 +4,11 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.2 «Sparky» — 12/12/2026
+
+- Serveis: Cancel·la i Desa tornen a la llista de serveis.
+- Mòduls per ordre alfabètic: Opcions › Mòduls, pestanyes, menú Mòduls i menú a l'esquerra (els fixats continuen primer).
+
 ## 3.7.1 «Sparky» — 12/12/2026
 
 - Mode expert suprimit: tot és sempre visible; Escaneig de xarxa, Reparació i Contrasenyes mantenen el seu lloc, el mòdul Servidors s'uneix als altres mòduls.
