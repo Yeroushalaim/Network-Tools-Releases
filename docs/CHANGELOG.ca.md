@@ -4,6 +4,12 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.0 «Sparky» — 12/12/2026
+
+- Nova presentació a triar (Opcions › Aparença › Presentació): pestanyes a dalt, o menú a l'esquerra.
+- Menú a l'esquerra: entrades agrupades (Xarxa, Eines, Mòduls, Mode expert) amb icona, entrada activa ressaltada, cerca, plegat a només icones (fletxa a dalt), clic dret en un mòdul (finestra, separar, posar al capdavant).
+- Indicadors: nombre de mosaics en vermell al Tauler, nombre d'alertes del trànsit (quan estan activades).
+
 ## 3.6.5 «Sparky» — 12/12/2026
 
 - Textos centrats en alçada a tots els camps d'una línia (quadres de text, contrasenyes, llistes), eina i mòduls.
