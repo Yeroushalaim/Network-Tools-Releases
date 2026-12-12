@@ -4,6 +4,11 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.4 «Sparky» — 12/12/2026
+
+- Icona d'actualització alineada amb el text de la versió; un clic obre Opcions › Actualitzacions.
+- Opcions › Actualitzacions: botó «Instal·la la versió» quan hi ha una actualització disponible.
+
 ## 3.7.3 «Sparky» — 12/12/2026
 
 - Cabal en directe, Flames i Explosions: escala logarítmica, es veu la diferència entre baixada i pujada; res no es mou sense trànsit; autèntiques llengües de foc.
