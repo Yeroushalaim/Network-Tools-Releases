@@ -4,6 +4,18 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.6.4 «Sparky» — 12/12/2026
+
+- Banda desplazable: vuelve a desplazarse (congelada en 3.6.3).
+- Ojo a la derecha de cada campo de contraseña (herramienta y módulos): mostrar u ocultar la contraseña; se oculta de nuevo al salir del campo.
+- Pestaña Tráfico: cada mosaico cabe en la zona visible (el último pasaba por debajo de la ventana, sin final ni esquinas redondeadas).
+- Textos centrados en altura en los botones cuyo texto cambia (Modo juego, Agrupar / Separar, Bloquear, aplicación elegida) y en las listas.
+- Herramientas › Contraseñas: enlaces externos quitados (Proton, LastPass, dCode, Weakpass), queda el generador.
+- Módulos fijados: la chincheta actúa al soltar (el enlace de la banda que está debajo ya no se abre).
+- Registro: nombre exacto de las tareas que bloquean la pantalla; una ventana abierta ya no cuenta como lentitud.
+- Módulo Satélites 1.4.4: órbitas leídas fuera del hilo de la interfaz (sin bloqueo al cargar Starlink).
+- Módulo Servidores 1.1.4: en SCP, lista de las carpetas remotas (por SFTP, si no por ls vía SSH), navegación, nueva carpeta, renombrar y suprimir; mensajes en todo el ancho del panel.
+
 ## 3.6.3 «Sparky» — 12/12/2026
 
 - Pestaña Tráfico, Detalle: Conexiones y Destinos vuelven a mostrarse (se quedaban vacías en 3.6.2); «Abrir el mapa» a la altura de las secciones, la línea ya no se mueve.
