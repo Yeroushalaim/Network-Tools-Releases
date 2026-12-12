@@ -4,6 +4,11 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.5 «Sparky» — 12/12/2026
+
+- Caudal en directo, Llamas: auténticas lenguas de fuego en degradado que titilan, resplandor en la base, chispas; fuego natural por defecto.
+- Caudal en directo, Explosiones: más grandes, fragmentos con estela, destello central.
+
 ## 3.7.4 «Sparky» — 12/12/2026
 
 - Icono de actualización alineado con el texto de la versión; un clic abre Opciones › Actualizaciones.
