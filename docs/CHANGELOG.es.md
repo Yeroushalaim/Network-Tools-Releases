@@ -4,6 +4,11 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.2 «Sparky» — 12/12/2026
+
+- Servicios: Cancelar y Guardar vuelven a la lista de servicios.
+- Módulos por orden alfabético: Opciones › Módulos, pestañas, menú Módulos y menú a la izquierda (los fijados siguen primero).
+
 ## 3.7.1 «Sparky» — 12/12/2026
 
 - Modo experto suprimido: todo está siempre visible; Escaneo de red, Reparación y Contraseñas mantienen su lugar, el módulo Servidores se une a los demás módulos.
