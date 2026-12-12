@@ -4,6 +4,12 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.0 « Sparky » — 12/12/2026
+
+- Nouvelle présentation au choix (Options › Apparence › Présentation) : onglets en haut, ou menu à gauche.
+- Menu à gauche : entrées groupées (Réseau, Outils, Modules, Mode expert) avec icône, entrée active surlignée, recherche, repli en icônes seules (flèche en haut), clic droit sur un module (fenêtre, détacher, mettre en tête).
+- Badges : nombre de tuiles en rouge sur le Tableau de bord, nombre d'alertes du trafic (quand elles sont activées).
+
 ## 3.6.5 « Sparky » — 12/12/2026
 
 - Textes centrés en hauteur dans tous les champs d'une ligne (zones de texte, mots de passe, listes), outil et modules.
