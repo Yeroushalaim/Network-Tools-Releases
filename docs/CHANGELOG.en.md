@@ -4,6 +4,18 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.6.4 “Sparky” — 12/12/2026
+
+- Scrolling banner: it scrolls again (frozen in 3.6.3).
+- Eye on the right of every password field (tool and modules): show or hide the password; hidden again when leaving the field.
+- Traffic tab: every tile fits in the visible area (the last one went below the window, with no end or rounded corners).
+- Texts vertically centred in buttons whose text changes (Game mode, Combine / Split, Block, selected application) and in lists.
+- Tools › Passwords: external links removed (Proton, LastPass, dCode, Weakpass), the generator remains.
+- Pinned modules: the pin acts on release (the banner link underneath no longer opens).
+- Log: exact name of the tasks blocking the display; an open window is no longer counted as slowness.
+- Satellites module 1.4.4: orbits read off the interface thread (no more freeze while loading Starlink).
+- Servers module 1.1.4: in SCP, remote folder listing (through SFTP, otherwise ls over SSH), navigation, new folder, rename and delete; messages across the whole pane.
+
 ## 3.6.3 “Sparky” — 12/12/2026
 
 - Traffic tab, Detail: Connections and Destinations show again (they stayed empty in 3.6.2); “Open map” at the height of the sections, the line no longer moves.
