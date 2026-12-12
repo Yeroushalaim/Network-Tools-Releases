@@ -4,6 +4,11 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.3 “Sparky” — 12/12/2026
+
+- Live throughput, Flames and Explosions: logarithmic scale, the gap between download and upload shows; nothing moves without traffic; real tongues of fire.
+- Latency · Jitter · Loss tile: “min 9 ms / max 9 ms”.
+
 ## 3.7.2 “Sparky” — 12/12/2026
 
 - Services: Cancel and Save go back to the service list.
