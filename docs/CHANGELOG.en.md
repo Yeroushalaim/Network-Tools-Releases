@@ -4,6 +4,11 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.4 “Sparky” — 12/12/2026
+
+- Update icon aligned with the version text; a click opens Options › Updates.
+- Options › Updates: “Install version” button when an update is available.
+
 ## 3.7.3 “Sparky” — 12/12/2026
 
 - Live throughput, Flames and Explosions: logarithmic scale, the gap between download and upload shows; nothing moves without traffic; real tongues of fire.
