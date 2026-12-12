@@ -4,6 +4,13 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.6.5 “Sparky” — 12/12/2026
+
+- Texts vertically centred in every single-line field (text boxes, passwords, lists), tool and modules.
+- Password eye: fixed place on the right of the field; the shown password looks the same as the hidden one (no more red line).
+- Servers module 1.1.5: Connect / Disconnect filled when the action is available; folders, links and files distinct (icon, colour, folders first); links (etc, home…) open like folders.
+- Gaming module 1.0.11: rounded tiles and small centred grip to set the height, like the other tabs.
+
 ## 3.6.4 “Sparky” — 12/12/2026
 
 - Scrolling banner: it scrolls again (frozen in 3.6.3).
