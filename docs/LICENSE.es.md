@@ -1,7 +1,7 @@
 Network Tools — Licencia v2
 
 Copyright © 2026-2036 Yerou. Todos los derechos reservados.
-Contacto: desde la herramienta (Herramientas › Contacto).
+Contacto: desde la herramienta (Opciones › Versión).
 
 Todos los derechos reservados. No se concede ningún derecho por defecto.
 
