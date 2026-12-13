@@ -4,6 +4,10 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.8 « Sparky » — 13/12/2026
+
+- Barre du bas : chaque page garde son propre message (le résultat du Scan ne reste plus affiché ailleurs).
+
 ## 3.7.7 « Sparky » — 13/12/2026
 
 - Scan réseau : routeurs, points d'accès et CPL reconnus (fabricant et modèle), même avec un disque USB partagé.
