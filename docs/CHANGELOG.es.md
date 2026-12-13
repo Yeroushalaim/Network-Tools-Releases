@@ -4,6 +4,13 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.7 «Sparky» — 13/12/2026
+
+- Escaneo de red: routers, puntos de acceso y PLC reconocidos (fabricante y modelo), incluso con un disco USB compartido.
+- Icono del área de notificación recreado cuando arranca la barra de tareas (desaparecía al iniciar sesión).
+- Unidades de red: nuevos intentos tras 30 s y 2 min al iniciar sesión.
+- Registro: la suspensión ya no cuenta como lentitud.
+
 ## 3.7.6 «Sparky» — 12/12/2026
 
 - Tablas: orden natural (direcciones IP en orden, números por valor, celdas vacías al final), incluido el escaneo de red.
