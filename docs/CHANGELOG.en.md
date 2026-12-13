@@ -6,8 +6,8 @@ Contact: admin-network-tools@alejandro-nicolas.fr
 
 ## 3.7.9 “Sparky” — 13/12/2026
 
-- Installer: “License agreement” page (licence v2) before installation, in the chosen language.
-- Licence v2: the contact is under Options › Version.
+- Installer: “License agreement” page (License v2) before installation, in the chosen language.
+- License v2: the contact is under Options › Version.
 
 ## 3.7.8 “Sparky” — 13/12/2026
 
