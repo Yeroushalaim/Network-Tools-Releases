@@ -1,7 +1,7 @@
 Network Tools — Llicència v2
 
 Copyright © 2026-2036 Yerou. Tots els drets reservats.
-Contacte: des de l'eina (Eines › Contacte).
+Contacte: des de l'eina (Opcions › Versió).
 
 Tots els drets reservats. No es concedeix cap dret per defecte.
 
