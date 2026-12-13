@@ -4,6 +4,10 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.8 “Sparky” — 13/12/2026
+
+- Status bar: each page keeps its own message (the scan result no longer stays shown elsewhere).
+
 ## 3.7.7 “Sparky” — 13/12/2026
 
 - Network scan: routers, access points and powerline adapters recognised (vendor and model), even with a shared USB drive.
