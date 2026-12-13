@@ -4,6 +4,13 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.7 “Sparky” — 13/12/2026
+
+- Network scan: routers, access points and powerline adapters recognised (vendor and model), even with a shared USB drive.
+- Notification area icon recreated when the taskbar starts (it disappeared at session start).
+- Network drives: new attempts after 30 s and 2 min at session start.
+- Log: sleep is no longer counted as slowness.
+
 ## 3.7.6 “Sparky” — 12/12/2026
 
 - Tables: natural sorting (IP addresses in order, numbers by value, empty cells last), including the network scan.
