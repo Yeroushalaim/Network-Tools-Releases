@@ -4,6 +4,10 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.8 «Sparky» — 13/12/2026
+
+- Barra inferior: cada pàgina conserva el seu propi missatge (el resultat de l'escaneig ja no es queda a les altres).
+
 ## 3.7.7 «Sparky» — 13/12/2026
 
 - Escaneig de xarxa: routers, punts d'accés i PLC reconeguts (fabricant i model), fins i tot amb un disc USB compartit.
