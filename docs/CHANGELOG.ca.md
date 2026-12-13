@@ -4,6 +4,11 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.9 «Sparky» — 13/12/2026
+
+- Instal·lador: pàgina «Acord de llicència» (llicència v2) abans d'instal·lar, en l'idioma escollit.
+- Llicència v2: el contacte és a Opcions › Versió.
+
 ## 3.7.8 «Sparky» — 13/12/2026
 
 - Barra inferior: cada pàgina conserva el seu propi missatge (el resultat de l'escaneig ja no es queda a les altres).
