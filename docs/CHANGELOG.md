@@ -4,6 +4,13 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.7 « Sparky » — 13/12/2026
+
+- Scan réseau : routeurs, points d'accès et CPL reconnus (fabricant et modèle), même avec un disque USB partagé.
+- Icône près de l'horloge recréée quand la barre des tâches démarre (elle disparaissait au démarrage de la session).
+- Lecteurs réseau : nouveaux essais après 30 s et 2 min au démarrage de la session.
+- Journal : la mise en veille n'est plus comptée comme une lenteur.
+
 ## 3.7.6 « Sparky » — 12/12/2026
 
 - Tableaux : tri naturel (adresses IP dans l'ordre, nombres par valeur, cases vides en dernier), dont le Scan réseau.
