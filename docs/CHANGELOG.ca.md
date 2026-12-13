@@ -4,6 +4,13 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.7.7 «Sparky» — 13/12/2026
+
+- Escaneig de xarxa: routers, punts d'accés i PLC reconeguts (fabricant i model), fins i tot amb un disc USB compartit.
+- Icona de l'àrea de notificació recreada quan s'inicia la barra de tasques (desapareixia en iniciar la sessió).
+- Unitats de xarxa: nous intents després de 30 s i 2 min en iniciar la sessió.
+- Registre: la suspensió ja no compta com a lentitud.
+
 ## 3.7.6 «Sparky» — 12/12/2026
 
 - Taules: ordre natural (adreces IP en ordre, nombres per valor, cel·les buides al final), inclòs l'escaneig de xarxa.
