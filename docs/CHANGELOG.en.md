@@ -4,6 +4,13 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.8.3 “Sparky” — 18/12/2026
+
+- Icon near the clock: the bubble shows higher, without a title (the small Windows box shows “Network Tools” below it); speeds, ping and Gaming Mode easy to read.
+- Quality tests › Load test: Waveform aligned to the right again.
+- Gaming module 1.0.17: Windows Update blocked during Gaming Mode even when clicking “Check for updates” (Windows Update access suspended in Settings, service disabled again if restarted); everything restored on stop.
+- Firewall module 1.0.6: HTML report, letter in a coloured badge, result row vertically centred.
+
 ## 3.8.2 “Sparky” — 18/12/2026
 
 - Icon near the clock: on hover, a simple bubble in the theme colours (no window or title bar); speeds and ping large and bold.
