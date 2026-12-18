@@ -4,6 +4,15 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.8.1 “Sparky” — 18/12/2026
+
+- Icon near the clock: on hover, a card in the theme colours (Gaming Mode On in green).
+- Options › Data: “Anonymize exports” (PC name, account, Wi-Fi, end of MAC addresses and public IPs replaced in Scan, Traffic, load test, Firewall and Gaming reports).
+- Window: minimum width that keeps the Diagnostic buttons and the Quality tests › Commands and Load test rows on one line; Commands: 2nd row aligned with the Ping button.
+- Gaming module 1.0.15: Windows Update really paused during Gaming Mode (Windows pause, lifted on stop); no more UI freeze during monitoring.
+- Firewall module 1.0.4: risky port linked to the right rule (Wi-Fi Direct rules no longer count); history without empty rows (network profile, setting and value readable); log written only when the rule count changes.
+- Tor module 1.0.11: .onion shortcuts: SecureDrop before the news sites, BBC Mundo (ES), Mediapart (FR) and The New York Times added, ProPublica and Debian removed.
+
 ## 3.8.0 “Sparky” — 18/12/2026
 
 - Icon near the clock: on hover, “Gaming Mode: On/Off” replaces the application using the most bandwidth; right-click › Gaming Mode to turn it on or off (Gaming module 1.0.14 installed).
