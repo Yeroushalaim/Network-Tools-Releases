@@ -4,6 +4,12 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.8.0 «Sparky» — 18/12/2026
+
+- Icono junto al reloj: al pasar el ratón, «Modo Gaming: On/Off» sustituye a la aplicación que más consume; clic derecho › Modo Gaming para activarlo o desactivarlo (módulo Gaming 1.0.14 instalado).
+- Tráfico: el modo juego se quita de la pestaña (se controla desde el módulo Gaming).
+- Módulo Gaming 1.0.14: la pestaña «En juego» pasa a ser «Modo Gaming»; lanzado desde el icono, retoma el último servidor y las últimas opciones.
+
 ## 3.7.9 «Sparky» — 13/12/2026
 
 - Instalador: página «Acuerdo de licencia» (licencia v2) antes de instalar, en el idioma elegido.
