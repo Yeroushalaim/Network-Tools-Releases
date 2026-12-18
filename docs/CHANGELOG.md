@@ -4,6 +4,15 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.8.1 « Sparky » — 18/12/2026
+
+- Icône près de l'horloge : au survol, carte aux couleurs du thème (Mode Gaming On en vert).
+- Options › Données : « Anonymiser les exports » (nom du PC, compte, Wi-Fi, fin des adresses MAC et des IP publiques remplacés dans les rapports du Scan, du Trafic, des tests sous charge, du Pare-feu et du Gaming).
+- Fenêtre : largeur minimale qui garde sur une ligne les boutons de Diagnostic et les lignes de Tests qualité › Commandes et Test sous charge ; Commandes : 2e ligne alignée sur le bouton Ping.
+- Module Gaming 1.0.15 : Windows Update vraiment en pause pendant le Mode Gaming (pause de Windows, levée à l'arrêt) ; plus de gel de l'interface pendant la surveillance.
+- Module Pare-feu 1.0.4 : port à risque relié à la bonne règle (les règles Wi-Fi Direct ne comptent plus) ; historique sans lignes vides (profil réseau, réglage et valeur lisibles) ; journal écrit seulement quand le nombre de règles change.
+- Module Tor 1.0.11 : raccourcis .onion : SecureDrop avant les sites d'information, BBC Mundo (ES), Mediapart (FR) et The New York Times ajoutés, ProPublica et Debian retirés.
+
 ## 3.8.0 « Sparky » — 18/12/2026
 
 - Icône près de l'horloge : au survol, « Mode Gaming : On/Off » remplace l'application qui consomme le plus ; clic droit › Mode Gaming pour l'activer ou le désactiver (module Gaming 1.0.14 installé).
