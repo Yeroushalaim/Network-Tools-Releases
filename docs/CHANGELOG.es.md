@@ -4,6 +4,14 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.8.2 «Sparky» — 18/12/2026
+
+- Icono junto al reloj: al pasar el ratón, simple burbuja con los colores del tema (sin ventana ni barra de título); velocidades y ping en grande y en negrita.
+- Barra de tareas: el icono de la herramienta ya no desaparece.
+- Pruebas de calidad › Prueba bajo carga: Waveform justo después de Detener; anchura mínima de la ventana reducida.
+- Módulo Gaming 1.0.16: durante el Modo Gaming, el servicio Windows Update se desactiva (una búsqueda ya no puede reiniciarlo) y se restablece al parar.
+- Módulo Cortafuegos 1.0.5: informe HTML, «Resultado» delante de la letra, alineados en altura; resumen centrado.
+
 ## 3.8.1 «Sparky» — 18/12/2026
 
 - Icono junto al reloj: al pasar el ratón, tarjeta con los colores del tema (Modo Gaming On en verde).
