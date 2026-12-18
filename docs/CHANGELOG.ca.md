@@ -4,6 +4,14 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.8.2 «Sparky» — 18/12/2026
+
+- Icona al costat del rellotge: en passar-hi el ratolí, simple bombolla amb els colors del tema (sense finestra ni barra de títol); velocitats i ping en gran i en negreta.
+- Barra de tasques: la icona de l'eina ja no desapareix.
+- Proves de qualitat › Prova sota càrrega: Waveform just després d'Aturar; amplada mínima de la finestra reduïda.
+- Mòdul Gaming 1.0.16: durant el Mode Gaming, el servei Windows Update es desactiva (una cerca ja no el pot reiniciar) i es restableix en aturar-lo.
+- Mòdul Tallafoc 1.0.5: informe HTML, «Resultat» davant de la lletra, alineats en alçada; resum centrat.
+
 ## 3.8.1 «Sparky» — 18/12/2026
 
 - Icona al costat del rellotge: en passar-hi el ratolí, targeta amb els colors del tema (Mode Gaming On en verd).
