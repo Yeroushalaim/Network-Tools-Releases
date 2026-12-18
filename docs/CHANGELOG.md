@@ -4,6 +4,13 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.8.3 « Sparky » — 18/12/2026
+
+- Icône près de l'horloge : la bulle s'affiche plus haut, sans titre (le petit cadre de Windows affiche « Network Tools » dessous) ; débits, ping et Mode Gaming bien lisibles.
+- Tests qualité › Test sous charge : Waveform de nouveau calé à droite.
+- Module Gaming 1.0.17 : Windows Update bloqué pendant le Mode Gaming même si on clique sur « Rechercher » (accès à Windows Update suspendu dans Paramètres, service de nouveau désactivé s'il est relancé) ; tout est remis à l'arrêt.
+- Module Pare-feu 1.0.6 : rapport HTML, lettre dans un encadré de couleur, ligne de résultat centrée en hauteur.
+
 ## 3.8.2 « Sparky » — 18/12/2026
 
 - Icône près de l'horloge : au survol, simple bulle aux couleurs du thème (plus de fenêtre ni de barre de titre) ; débits et ping en grand et en gras.
