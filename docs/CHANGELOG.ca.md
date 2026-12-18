@@ -4,6 +4,12 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.8.0 «Sparky» — 18/12/2026
+
+- Icona al costat del rellotge: en passar-hi el ratolí, «Mode Gaming: On/Off» substitueix l'aplicació que més consumeix; clic dret › Mode Gaming per activar-lo o desactivar-lo (mòdul Gaming 1.0.14 instal·lat).
+- Trànsit: el mode joc es treu de la pestanya (es controla des del mòdul Gaming).
+- Mòdul Gaming 1.0.14: la pestanya «En joc» passa a ser «Mode Gaming»; llançat des de la icona, reprèn l'últim servidor i les últimes opcions.
+
 ## 3.7.9 «Sparky» — 13/12/2026
 
 - Instal·lador: pàgina «Acord de llicència» (llicència v2) abans d'instal·lar, en l'idioma escollit.
