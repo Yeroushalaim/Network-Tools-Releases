@@ -4,6 +4,13 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.8.3 «Sparky» — 18/12/2026
+
+- Icona al costat del rellotge: la bombolla apareix més amunt, sense títol (el petit requadre de Windows mostra «Network Tools» a sota); velocitats, ping i Mode Gaming ben llegibles.
+- Proves de qualitat › Prova sota càrrega: Waveform de nou alineat a la dreta.
+- Mòdul Gaming 1.0.17: Windows Update bloquejat durant el Mode Gaming encara que es premi «Cercar» (accés a Windows Update suspès a Configuració, servei desactivat de nou si es reinicia); tot es restableix en aturar-lo.
+- Mòdul Tallafoc 1.0.6: informe HTML, lletra en un requadre de color, línia de resultat centrada en alçada.
+
 ## 3.8.2 «Sparky» — 18/12/2026
 
 - Icona al costat del rellotge: en passar-hi el ratolí, simple bombolla amb els colors del tema (sense finestra ni barra de títol); velocitats i ping en gran i en negreta.
