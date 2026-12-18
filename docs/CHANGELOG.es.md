@@ -4,6 +4,13 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.8.3 «Sparky» — 18/12/2026
+
+- Icono junto al reloj: la burbuja aparece más arriba, sin título (el pequeño recuadro de Windows muestra «Network Tools» debajo); velocidades, ping y Modo Gaming bien legibles.
+- Pruebas de calidad › Prueba bajo carga: Waveform de nuevo alineado a la derecha.
+- Módulo Gaming 1.0.17: Windows Update bloqueado durante el Modo Gaming aunque se pulse «Buscar» (acceso a Windows Update suspendido en Configuración, servicio desactivado de nuevo si se reinicia); todo se restablece al parar.
+- Módulo Cortafuegos 1.0.6: informe HTML, letra en un recuadro de color, línea de resultado centrada en altura.
+
 ## 3.8.2 «Sparky» — 18/12/2026
 
 - Icono junto al reloj: al pasar el ratón, simple burbuja con los colores del tema (sin ventana ni barra de título); velocidades y ping en grande y en negrita.
