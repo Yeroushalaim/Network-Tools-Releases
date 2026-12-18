@@ -4,6 +4,14 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.8.2 “Sparky” — 18/12/2026
+
+- Icon near the clock: on hover, a simple bubble in the theme colours (no window or title bar); speeds and ping large and bold.
+- Taskbar: the tool icon no longer disappears.
+- Quality tests › Load test: Waveform right after Stop; smaller minimum window width.
+- Gaming module 1.0.16: during Gaming Mode, the Windows Update service is disabled (a search can no longer restart it), then restored on stop.
+- Firewall module 1.0.5: HTML report, “Result” before the letter, vertically aligned; summary centred.
+
 ## 3.8.1 “Sparky” — 18/12/2026
 
 - Icon near the clock: on hover, a card in the theme colours (Gaming Mode On in green).
