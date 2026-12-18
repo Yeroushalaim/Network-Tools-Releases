@@ -4,6 +4,12 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.8.0 « Sparky » — 18/12/2026
+
+- Icône près de l'horloge : au survol, « Mode Gaming : On/Off » remplace l'application qui consomme le plus ; clic droit › Mode Gaming pour l'activer ou le désactiver (module Gaming 1.0.14 installé).
+- Trafic : le mode jeu est retiré de l'onglet (il se pilote depuis le module Gaming).
+- Module Gaming 1.0.14 : l'onglet « En jeu » devient « Mode Gaming » ; lancé depuis l'icône, il reprend le dernier serveur et les derniers choix.
+
 ## 3.7.9 « Sparky » — 13/12/2026
 
 - Installateur : page « Accord de licence » (licence v2) avant l'installation, dans la langue choisie.
