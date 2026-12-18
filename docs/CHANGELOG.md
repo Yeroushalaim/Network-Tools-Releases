@@ -4,6 +4,14 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.8.2 « Sparky » — 18/12/2026
+
+- Icône près de l'horloge : au survol, simple bulle aux couleurs du thème (plus de fenêtre ni de barre de titre) ; débits et ping en grand et en gras.
+- Barre des tâches : l'icône de l'outil ne disparaît plus.
+- Tests qualité › Test sous charge : Waveform juste après Arrêter ; largeur minimale de la fenêtre réduite.
+- Module Gaming 1.0.16 : pendant le Mode Gaming, le service Windows Update est désactivé (une recherche ne peut plus le relancer), puis remis comme avant à l'arrêt.
+- Module Pare-feu 1.0.5 : rapport HTML, « Résultat » devant la lettre, alignés en hauteur ; résumé centré.
+
 ## 3.8.1 « Sparky » — 18/12/2026
 
 - Icône près de l'horloge : au survol, carte aux couleurs du thème (Mode Gaming On en vert).
