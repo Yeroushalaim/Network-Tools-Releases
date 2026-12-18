@@ -4,6 +4,15 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.8.1 «Sparky» — 18/12/2026
+
+- Icono junto al reloj: al pasar el ratón, tarjeta con los colores del tema (Modo Gaming On en verde).
+- Opciones › Datos: «Anonimizar las exportaciones» (nombre del PC, cuenta, Wi-Fi, final de las direcciones MAC y de las IP públicas sustituidos en los informes del Escaneo, del Tráfico, de las pruebas bajo carga, del Cortafuegos y del Gaming).
+- Ventana: anchura mínima que mantiene en una línea los botones de Diagnóstico y las líneas de Pruebas de calidad › Comandos y Prueba bajo carga; Comandos: 2.ª línea alineada con el botón Ping.
+- Módulo Gaming 1.0.15: Windows Update realmente en pausa durante el Modo Gaming (pausa de Windows, retirada al parar); la interfaz ya no se congela durante la vigilancia.
+- Módulo Cortafuegos 1.0.4: puerto de riesgo vinculado a la regla correcta (las reglas Wi-Fi Direct ya no cuentan); historial sin líneas vacías (perfil de red, ajuste y valor legibles); registro escrito solo cuando cambia el número de reglas.
+- Módulo Tor 1.0.11: accesos .onion: SecureDrop antes de los sitios de noticias, BBC Mundo (ES), Mediapart (FR) y The New York Times añadidos, ProPublica y Debian retirados.
+
 ## 3.8.0 «Sparky» — 18/12/2026
 
 - Icono junto al reloj: al pasar el ratón, «Modo Gaming: On/Off» sustituye a la aplicación que más consume; clic derecho › Modo Gaming para activarlo o desactivarlo (módulo Gaming 1.0.14 instalado).
