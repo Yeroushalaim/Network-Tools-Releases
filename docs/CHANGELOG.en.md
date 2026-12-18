@@ -4,6 +4,12 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.8.0 “Sparky” — 18/12/2026
+
+- Icon near the clock: on hover, “Gaming Mode: On/Off” replaces the application using the most bandwidth; right-click › Gaming Mode to turn it on or off (Gaming module 1.0.14 installed).
+- Traffic: game mode removed from the tab (it is controlled from the Gaming module).
+- Gaming module 1.0.14: the “In game” tab becomes “Gaming Mode”; when started from the icon, it reuses the last server and settings.
+
 ## 3.7.9 “Sparky” — 13/12/2026
 
 - Installer: “License agreement” page (License v2) before installation, in the chosen language.
