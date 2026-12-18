@@ -4,6 +4,15 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.8.1 «Sparky» — 18/12/2026
+
+- Icona al costat del rellotge: en passar-hi el ratolí, targeta amb els colors del tema (Mode Gaming On en verd).
+- Opcions › Dades: «Anonimitzar les exportacions» (nom del PC, compte, Wi-Fi, final de les adreces MAC i de les IP públiques substituïts als informes de l'Escaneig, del Trànsit, de les proves sota càrrega, del Tallafoc i del Gaming).
+- Finestra: amplada mínima que manté en una línia els botons de Diagnòstic i les línies de Proves de qualitat › Ordres i Prova sota càrrega; Ordres: 2a línia alineada amb el botó Ping.
+- Mòdul Gaming 1.0.15: Windows Update realment en pausa durant el Mode Gaming (pausa de Windows, retirada en aturar-lo); la interfície ja no es congela durant la vigilància.
+- Mòdul Tallafoc 1.0.4: port de risc vinculat a la regla correcta (les regles Wi-Fi Direct ja no compten); historial sense línies buides (perfil de xarxa, configuració i valor llegibles); registre escrit només quan canvia el nombre de regles.
+- Mòdul Tor 1.0.11: accessos .onion: SecureDrop abans dels llocs de notícies, BBC Mundo (ES), Mediapart (FR) i The New York Times afegits, ProPublica i Debian retirats.
+
 ## 3.8.0 «Sparky» — 18/12/2026
 
 - Icona al costat del rellotge: en passar-hi el ratolí, «Mode Gaming: On/Off» substitueix l'aplicació que més consumeix; clic dret › Mode Gaming per activar-lo o desactivar-lo (mòdul Gaming 1.0.14 instal·lat).
