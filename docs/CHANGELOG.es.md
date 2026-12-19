@@ -4,6 +4,11 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.0.1 «Phénix» — 19/12/2026
+
+- Opciones › Versión reorganizada en tres bloques: identidad (versión, edición instalada, portable o Microsoft Store, compilación, enlace «Su historia»), información (historial, fuentes y licencias, nuevo botón Privacidad) y contacto y apoyo (Contacto, Buy me a coffee; código QR fuera de la versión Store).
+- Módulo Servidores 1.1.8: corregidos dos avisos de compilación.
+
 ## 4.0.0 «Phénix» — 19/12/2026
 
 - Nuevo nombre de versión: Phénix (Fénix), heredero de Sparky.
