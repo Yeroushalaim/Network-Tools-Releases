@@ -4,6 +4,14 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.0.0 «Phénix» — 19/12/2026
+
+- Nou nom de versió: Phénix (Fènix), hereu de Sparky.
+- Mòduls acoblats: sense el límit de 8 al menú lateral i a la pestanya desplegable «Mòduls» (3 com a màxim en pestanyes separades).
+- Versió de Microsoft Store (paquet MSIX): mòduls inclosos al paquet i desactivats per defecte (s'activen a Opcions › Mòduls), actualitzacions per la Store, inici amb Windows a Configuració › Aplicacions › Inici, drecera a l'Escriptori amb la icona de l'eina, sense opció de menú Inici, carpeta real de dades a Opcions › Dades; sense codi QR (el botó Buy me a coffee es manté).
+- Mòdul Gaming 1.0.18 (versió Store): l'eina ja no posa en pausa Windows Update; franja al peu de la pestanya Mode Gaming amb un botó «Obrir Windows Update».
+- Mòdul Tor 1.0.12 (versió Store): Tor ja no es baixa; es detecta el Tor Browser instal·lat (o la seva carpeta indicada als ajustos del mòdul); si no, una finestra ho explica.
+
 ## 3.8.5 «Sparky» — 19/12/2026
 
 - Icona al costat del rellotge: la bombolla apareix després d'un breu pas del ratolí (la icona continua sent fàcil d'agafar) i es mostra a la dreta del tot, damunt de l'hora; velocitats amb icones (recepció en blau, enviament en verd), ping en color (verd, groc, vermell segons la latència), Mode Gaming ON en verd i OFF en vermell.
