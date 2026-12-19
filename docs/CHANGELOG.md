@@ -4,6 +4,11 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 4.0.2 « Sparky » — 19/12/2026
+
+- Version GitHub : nom « Sparky » et description de Sparky. La version Microsoft Store garde le nom « Phénix ».
+- Setup : nom de produit « Sparky ».
+
 ## 4.0.1 « Phénix » — 19/12/2026
 
 - Options › Version réorganisée en trois blocs : identité (version, édition installée, portable ou Microsoft Store, compilation, lien « Son histoire »), informations (historique, sources et licences, nouveau bouton Confidentialité) et contact et soutien (Contact, Buy me a coffee ; QR code hors version Store).
