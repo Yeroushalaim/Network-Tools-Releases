@@ -4,6 +4,16 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 3.8.5 «Sparky» — 19/12/2026
+
+- Icono junto al reloj: la burbuja aparece tras un breve paso del ratón (el icono sigue siendo fácil de coger) y se muestra a la derecha del todo, encima de la hora; velocidades con iconos (recepción en azul, envío en verde), ping en color (verde, amarillo, rojo según la latencia), Modo Gaming ON en verde y OFF en rojo.
+- Opciones: ventana algo más alta al abrirse; Opciones › Versión indica «Microsoft Store» para la versión de la Store.
+- Módulo Cortafuegos 1.0.7: Perfiles del cortafuegos, «Resultado» y la letra en un pequeño mosaico de color, a la derecha de la fila de botones.
+
+## 3.8.4 «Sparky» — 18/12/2026
+
+- Versión Microsoft Store (MSIX): datos en la carpeta del usuario (%LOCALAPPDATA%\Network Tools); la versión instalada con el Setup no cambia.
+
 ## 3.8.3 «Sparky» — 18/12/2026
 
 - Icono junto al reloj: la burbuja aparece más arriba, sin título (el pequeño recuadro de Windows muestra «Network Tools» debajo); velocidades, ping y Modo Gaming bien legibles.
