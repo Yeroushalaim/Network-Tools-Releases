@@ -4,6 +4,16 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 3.8.5 « Sparky » — 19/12/2026
+
+- Icône près de l'horloge : la bulle apparaît après un court survol (l'icône reste facile à attraper) et s'affiche tout à droite, au-dessus de l'heure ; débits avec icônes (réception en bleu, envoi en vert), ping en couleur (vert, jaune, rouge selon la latence), Mode Gaming ON en vert et OFF en rouge.
+- Options : fenêtre un peu plus haute à l'ouverture ; Options › Version indique « Microsoft Store » pour la version du Store.
+- Module Pare-feu 1.0.7 : Profils du pare-feu, « Résultat » et la lettre dans une petite tuile de couleur, à droite de la ligne des boutons.
+
+## 3.8.4 « Sparky » — 18/12/2026
+
+- Version Microsoft Store (MSIX) : données dans le dossier de l'utilisateur (%LOCALAPPDATA%\Network Tools) ; la version installée par le Setup ne change pas.
+
 ## 3.8.3 « Sparky » — 18/12/2026
 
 - Icône près de l'horloge : la bulle s'affiche plus haut, sans titre (le petit cadre de Windows affiche « Network Tools » dessous) ; débits, ping et Mode Gaming bien lisibles.
