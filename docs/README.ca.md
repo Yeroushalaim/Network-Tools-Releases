@@ -7,7 +7,7 @@
 <h1 align="center">Network Tools</h1>
 
 <p align="center"><b>Diagnòstic de xarxa per a Windows, amb estil Material Design 3</b><br>
-Versió 3.1.2 «Sparky» estable · 2.4.32: versió anterior, només correccions</p>
+Versió 4.0.0 «Phénix» estable · 2.4.32: versió anterior, només correccions</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -157,9 +157,9 @@ Network Tools utilitza aquests serveis i dades externs, respectant-ne les condic
 
 Llista completa i avisos de llicència: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). A l'eina: Opcions › Versió › Fonts i llicències.
 
-## 🐶 Sparky
+## 🔥 Phénix
 
-El nom de la versió ve de Sparky, fidel company de Yerou. Únic membre de l'equip que no ha provocat mai un tall de xarxa: disponibilitat del 100 %, latència nul·la tan bon punt sent obrir-se la nevera. [Conèixer en Sparky](https://www.alejandro-nicolas.fr)
+El nom de la versió ve de Phénix (Fènix), hereu de Sparky. Ha agafat el relleu, en sentit literal, per vetllar per la teva connexió dia i nit. Talls, pèrdues de paquets, DNS capriciosos: tot acaba en cendres, menys el teu ping. [La seva història](https://www.alejandro-nicolas.fr)
 
 ## ☕ Donar suport
 
