@@ -4,6 +4,16 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 3.8.5 “Sparky” — 19/12/2026
+
+- Icon next to the clock: the bubble appears after a short hover (the icon stays easy to grab) and shows at the far right, above the clock; speeds with icons (download in blue, upload in green), ping in colour (green, yellow, red by latency), Gaming Mode ON in green and OFF in red.
+- Options: window slightly taller when opened; Options › Version shows “Microsoft Store” for the Store version.
+- Firewall module 1.0.7: Firewall profiles, “Result” and the grade in a small coloured tile, right of the button row.
+
+## 3.8.4 “Sparky” — 18/12/2026
+
+- Microsoft Store version (MSIX): data in the user's folder (%LOCALAPPDATA%\Network Tools); the version installed with the Setup is unchanged.
+
 ## 3.8.3 “Sparky” — 18/12/2026
 
 - Icon near the clock: the bubble shows higher, without a title (the small Windows box shows “Network Tools” below it); speeds, ping and Gaming Mode easy to read.
