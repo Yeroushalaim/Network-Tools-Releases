@@ -7,7 +7,7 @@
 <h1 align="center">Network Tools</h1>
 
 <p align="center"><b>Diagnóstico de red para Windows, con estilo Material Design 3</b><br>
-Versión 3.1.2 «Sparky» estable · 2.4.32: versión anterior, solo correcciones</p>
+Versión 4.0.0 «Phénix» estable · 2.4.32: versión anterior, solo correcciones</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -157,9 +157,9 @@ Network Tools utiliza estos servicios y datos externos, respetando sus condicion
 
 Lista completa y avisos de licencia: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). En la herramienta: Opciones › Versión › Fuentes y licencias.
 
-## 🐶 Sparky
+## 🔥 Phénix
 
-El nombre de la versión viene de Sparky, fiel compañero de Yerou. Único miembro del equipo que nunca ha provocado un corte de red: disponibilidad del 100 %, latencia nula en cuanto oye abrirse la nevera. [Conocer a Sparky](https://www.alejandro-nicolas.fr)
+El nombre de la versión viene de Phénix (Fénix), heredero de Sparky. Ha tomado el relevo, en sentido literal, para velar por tu conexión día y noche. Cortes, pérdidas de paquetes, DNS caprichosos: todo acaba en cenizas, menos tu ping. [Su historia](https://www.alejandro-nicolas.fr)
 
 ## ☕ Apoyar
 
