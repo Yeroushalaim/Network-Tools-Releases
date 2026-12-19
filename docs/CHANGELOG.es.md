@@ -4,6 +4,14 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.0.0 «Phénix» — 19/12/2026
+
+- Nuevo nombre de versión: Phénix (Fénix), heredero de Sparky.
+- Módulos acoplados: sin el límite de 8 en el menú lateral y en la pestaña desplegable «Módulos» (3 como máximo en pestañas separadas).
+- Versión de Microsoft Store (paquete MSIX): módulos incluidos en el paquete y desactivados por defecto (se activan en Opciones › Módulos), actualizaciones por la Store, inicio con Windows en Configuración › Aplicaciones › Inicio, acceso directo en el Escritorio con el icono de la herramienta, sin opción de menú Inicio, carpeta real de datos en Opciones › Datos; sin código QR (el botón Buy me a coffee se mantiene).
+- Módulo Gaming 1.0.18 (versión Store): la herramienta ya no pausa Windows Update; banda al pie de la pestaña Modo Gaming con un botón «Abrir Windows Update».
+- Módulo Tor 1.0.12 (versión Store): Tor ya no se descarga; se detecta el Tor Browser instalado (o su carpeta indicada en los ajustes del módulo); si no, una ventana lo explica.
+
 ## 3.8.5 «Sparky» — 19/12/2026
 
 - Icono junto al reloj: la burbuja aparece tras un breve paso del ratón (el icono sigue siendo fácil de coger) y se muestra a la derecha del todo, encima de la hora; velocidades con iconos (recepción en azul, envío en verde), ping en color (verde, amarillo, rojo según la latencia), Modo Gaming ON en verde y OFF en rojo.
