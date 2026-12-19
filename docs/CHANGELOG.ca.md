@@ -4,6 +4,16 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 3.8.5 «Sparky» — 19/12/2026
+
+- Icona al costat del rellotge: la bombolla apareix després d'un breu pas del ratolí (la icona continua sent fàcil d'agafar) i es mostra a la dreta del tot, damunt de l'hora; velocitats amb icones (recepció en blau, enviament en verd), ping en color (verd, groc, vermell segons la latència), Mode Gaming ON en verd i OFF en vermell.
+- Opcions: finestra una mica més alta en obrir-se; Opcions › Versió indica «Microsoft Store» per a la versió de la Store.
+- Mòdul Tallafoc 1.0.7: Perfils del tallafoc, «Resultat» i la lletra en una petita rajola de color, a la dreta de la fila de botons.
+
+## 3.8.4 «Sparky» — 18/12/2026
+
+- Versió Microsoft Store (MSIX): dades a la carpeta de l'usuari (%LOCALAPPDATA%\Network Tools); la versió instal·lada amb el Setup no canvia.
+
 ## 3.8.3 «Sparky» — 18/12/2026
 
 - Icona al costat del rellotge: la bombolla apareix més amunt, sense títol (el petit requadre de Windows mostra «Network Tools» a sota); velocitats, ping i Mode Gaming ben llegibles.
