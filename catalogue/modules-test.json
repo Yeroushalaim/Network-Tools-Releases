@@ -11,8 +11,8 @@
       "icone": "Web",
       "expert": false,
       "fichier": "NetworkTools.Module.Connexions.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Connexions_v1.3.2_49e8236e.dll",
-      "sha256": "49e8236ee8edd3d002f923486e20e7b81c6d98b3682de0a467e86d326fe13885",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Connexions_v1.3.2_6b118a13.dll",
+      "sha256": "6b118a13a79964bc57963cbce6840d28d24f2415af098530667ddb5295b76bac",
       "taille": 252928
     },
     {
@@ -25,8 +25,8 @@
       "icone": "Dns",
       "expert": false,
       "fichier": "NetworkTools.Module.Dns.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Dns_v1.0.2_e0c36c02.dll",
-      "sha256": "e0c36c02bf47b8e209917f80c89120599e2262be159110cd640ee78fe51c48f1",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Dns_v1.0.2_f7fdc140.dll",
+      "sha256": "f7fdc140f7ceed61ee4fc9bbad7551f8415f360c4a844f4ee9006bb34efe4199",
       "taille": 60416
     },
     {
@@ -39,8 +39,8 @@
       "icone": "GamepadVariant",
       "expert": false,
       "fichier": "NetworkTools.Module.Gaming.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Gaming_v1.0.18_49ce8577.dll",
-      "sha256": "49ce8577f3d66389803e33fdf162a0e270ce742fbcf92b98d9331bb00f0be121",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Gaming_v1.0.18_f5dda1e7.dll",
+      "sha256": "f5dda1e762c7ab5bffb7ea785b6b1417f228dfc3fe8ced1e8545a2020af40fe3",
       "taille": 570880
     },
     {
@@ -53,8 +53,8 @@
       "icone": "Earth",
       "expert": false,
       "fichier": "NetworkTools.Module.LookingGlass.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.LookingGlass_v1.0.2_e0f5beb5.dll",
-      "sha256": "e0f5beb549efdd9ae366fd660a3a8619ddbef24607ff4828f15e78b478d3b337",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.LookingGlass_v1.0.2_b8d14721.dll",
+      "sha256": "b8d14721acb5392547f7c60738984bbaceee39aa5641ea242297fb518b188374",
       "taille": 26112
     },
     {
@@ -67,8 +67,8 @@
       "icone": "WallFire",
       "expert": false,
       "fichier": "NetworkTools.Module.Parefeu.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Parefeu_v1.0.7_095f6ca9.dll",
-      "sha256": "095f6ca94530f28f9433eb91a2b685aa51d30067fcdb8a50c9895b5310352a54",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Parefeu_v1.0.7_2ce950d9.dll",
+      "sha256": "2ce950d9e973f9899db0a9bd11f0e3cfc8007afea32a211b3ec86f3eabeef5bb",
       "taille": 245248
     },
     {
@@ -81,8 +81,8 @@
       "icone": "FolderNetworkOutline",
       "expert": false,
       "fichier": "NetworkTools.Module.Partages.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Partages_v1.0.3_25687369.dll",
-      "sha256": "2568736901d779ef3aecef419a3d724767348a102180ada55e58932931b2ac3b",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Partages_v1.0.3_9e16d79d.dll",
+      "sha256": "9e16d79dd21d7dc509ff9ecad6e42b2eb2c97de1f1674c9b996f3f6a0556a1db",
       "taille": 167424
     },
     {
@@ -95,8 +95,8 @@
       "icone": "Router",
       "expert": false,
       "fichier": "NetworkTools.Module.Routeurs.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Routeurs_v1.0.4_c97e4e7c.dll",
-      "sha256": "c97e4e7c3fd49828c6350fad0e7fae0437eabe8b925b0aff666bdcb2db2fadb1",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Routeurs_v1.0.4_9c12a587.dll",
+      "sha256": "9c12a587742ebd36af1df1a337c3ac957585b0bfe1988e2d93b0628687f12bf2",
       "taille": 123392
     },
     {
@@ -109,8 +109,8 @@
       "icone": "SatelliteUplink",
       "expert": false,
       "fichier": "NetworkTools.Module.Satellites.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Satellites_v1.4.4_35afa07a.dll",
-      "sha256": "35afa07aa78922b96f3561ea7476156b9227bf02061b7ef63701c5279ce9591d",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Satellites_v1.4.4_59984be8.dll",
+      "sha256": "59984be8e29465d0bbc823adb8af65e4825c38121bdd78ea2e12f8c6bfeb1fe1",
       "taille": 697856
     },
     {
@@ -123,8 +123,8 @@
       "icone": "ServerNetwork",
       "expert": true,
       "fichier": "NetworkTools.Module.Serveurs.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Serveurs_v1.1.8_7319fd3b.dll",
-      "sha256": "7319fd3b0c0e1425c362e0cec7e4cb60087d39673d1de1689ea40bceacfe9d28",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Serveurs_v1.1.8_df2c1d6e.dll",
+      "sha256": "df2c1d6e1ed609f1c4f53cc0c06cc722127618a513f14861b6e7f3dd372274e6",
       "taille": 160768
     },
     {
@@ -137,8 +137,8 @@
       "icone": "Certificate",
       "expert": false,
       "fichier": "NetworkTools.Module.Ssl.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Ssl_v1.1.1_d44073c6.dll",
-      "sha256": "d44073c68f7b2dfb9cd93d15e1f2a3ac9a4010cd12542cc07ddd22a12cf50ce8",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Ssl_v1.1.1_46ab8cd4.dll",
+      "sha256": "46ab8cd4e1cf8179847067aff9367a7c9f656cab9028c3f30ac5da19f4380dfa",
       "taille": 46080
     },
     {
@@ -151,8 +151,8 @@
       "icone": "Console",
       "expert": false,
       "fichier": "NetworkTools.Module.Terminal.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Terminal_v1.1.1_148bd9aa.dll",
-      "sha256": "148bd9aa9a9ac993317e49b9766d84bfc6f93a00ba5ae10fcaec93f31411be08",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Terminal_v1.1.1_91ca101d.dll",
+      "sha256": "91ca101dbc05823e11c5507175f87238069732910c7d738298a2e6f255f598a0",
       "taille": 60416
     },
     {
@@ -165,8 +165,8 @@
       "icone": "PaletteSwatchOutline",
       "expert": false,
       "fichier": "NetworkTools.Module.Themes.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Themes_v1.1.3_1946e1aa.dll",
-      "sha256": "1946e1aa3aa53d308c73a3c6efe7e3e4e5e630ab9caca70d86d330e38cd11fc9",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Themes_v1.1.3_4821b061.dll",
+      "sha256": "4821b0613552ea838d7229ede347ad67653568753f3089a2695cadb2309473be",
       "taille": 974336
     },
     {
@@ -179,8 +179,8 @@
       "icone": "Routes",
       "expert": false,
       "fichier": "NetworkTools.Module.Traceroute.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Traceroute_v1.1.1_9b67a97c.dll",
-      "sha256": "9b67a97c0200e6edcb9df1bdabdd0510533f9dd861711d8e9006de894c00966f",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Traceroute_v1.1.1_0f031176.dll",
+      "sha256": "0f0311766066d5b5d7236b77aa197ecca220e218cac7d5743b3065671f9d6940",
       "taille": 50688
     },
     {
@@ -193,8 +193,8 @@
       "icone": "SatelliteVariant",
       "expert": false,
       "fichier": "NetworkTools.Module.Vsat.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Vsat_v1.0.6_2668a259.dll",
-      "sha256": "2668a259bf365fa484adbac2a0c998aec1a6861dd35924ac6ffa6c0e61ebc88a",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Vsat_v1.0.6_5fc0a785.dll",
+      "sha256": "5fc0a7854820cf49632bb8c6b20269194e4fad4860ea727cc64cba5572b08d90",
       "taille": 67072
     },
     {
@@ -207,8 +207,8 @@
       "icone": "ShieldSearch",
       "expert": false,
       "fichier": "NetworkTools.Module.Vulnerabilites.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Vulnerabilites_v1.0.8_5c535c91.dll",
-      "sha256": "5c535c91b445aed2c366257c81984292cc58ed2add532ae98256d554150cb7e9",
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Vulnerabilites_v1.0.8_38328e78.dll",
+      "sha256": "38328e787388f7b785ac077cfd9a2138d30427ba3a194274eca1b5fb36ab3f44",
       "taille": 372736
     }
   ],
@@ -223,9 +223,9 @@
       "icone": "Incognito",
       "expert": false,
       "fichier": "NetworkTools.Module.Tor.dll",
-      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Tor_v1.0.12_9fad6d41.zip",
-      "sha256": "9fad6d41b8d9c7547c3bccfde7f0782fb0c1caacd1a7f291f335b6cb0cd2dad1",
-      "taille": 848272
+      "url": "https://github.com/Yeroushalaim/Network-Tools-Releases/releases/download/modules-test/NetworkTools.Module.Tor_v1.0.12_f4aacafe.zip",
+      "sha256": "f4aacafe85837ab6a1fa51d2ddb7b681656aee5b588543aece83188c62a3409b",
+      "taille": 848270
     }
   ]
 }
