@@ -4,6 +4,18 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.1.0.0 «Phénix» (Microsoft Store) — 20/12/2026
+
+- Versió de Microsoft Store: l'eina s'obre sense drets d'administrador (ja no hi ha finestra de Control de comptes en iniciar). Una acció que modifica el sistema (reparació, adaptadors de xarxa, tallafoc, mòduls…) demana el consentiment de Windows en fer-hi clic; «Reinicia com a administrador» per al trànsit per aplicació i el tallafoc; distintiu «Administrador» al costat de la versió quan l'eina s'ha reiniciat així.
+- Número de versió propi per a la versió de la Store (4.1.0.0); la versió de GitHub conserva el seu.
+- Reobrir a l'última pestanya en iniciar (Opcions › Inici i accés, activat per defecte); nou ordre de les seccions de les Opcions.
+- Mòduls (versió Store): activació immediata, sense reiniciar; «Activa-ho tot» i «Desactiva-ho tot»; un sol avís «Reinicia ara» després d'una desactivació.
+- Taules: el clic dret només proposa les accions possibles per a la línia, cadascuna amb la seva icona.
+- Mòdul Vulnerabilitats: «Aplica la correcció» i «Copia l'ordre» també a les Accions prioritàries; actualitzacions winget seguides en una finestra petita de progrés; llistes de llocs i dominis sense capçalera.
+- Mòdul Servidors: selector Públic / Privat de la xarxa de l'adaptador d'escolta.
+- Mòdul Terminal: línia d'entrada més curta, sessió i carpeta en una línia a sobre; sessió «Usuari connectat» corregida a la versió Store.
+- Mòdul Tor (versió Store): connexió corregida (Tor no trobava el seu fitxer de configuració).
+
 ## 4.0.2 «Sparky» — 19/12/2026
 
 - Versió de GitHub: nom «Sparky» i descripció de Sparky. La versió del Microsoft Store manté el nom «Phénix».
