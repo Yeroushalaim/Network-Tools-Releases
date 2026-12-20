@@ -8,6 +8,7 @@ Contacto: admin-network-tools@alejandro-nicolas.fr
 
 - Versión de Microsoft Store: la herramienta se abre sin derechos de administrador (ya no hay ventana de Control de cuentas al iniciar). Una acción que modifica el sistema (reparación, adaptadores de red, cortafuegos, módulos…) pide el consentimiento de Windows al hacer clic; «Reiniciar como administrador» para el tráfico por aplicación y el cortafuegos; distintivo «Administrador» junto a la versión cuando la herramienta se ha reiniciado así.
 - Número de versión propio para la versión de la Store (4.1.0.0); la versión de GitHub conserva el suyo.
+- Primer inicio en el idioma de Windows (inglés si no está disponible); una elección hecha en las Opciones nunca se modifica.
 - Reabrir en la última pestaña al iniciar (Opciones › Inicio y acceso, activado por defecto); nuevo orden de las secciones de Opciones.
 - Módulos (versión Store): activación inmediata, sin reiniciar; «Activar todo» y «Desactivar todo»; un solo aviso «Reiniciar ahora» tras una desactivación.
 - Tablas: el clic derecho solo propone las acciones posibles para la línea, cada una con su icono.
