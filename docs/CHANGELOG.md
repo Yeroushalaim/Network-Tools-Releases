@@ -4,6 +4,18 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 4.1.0.0 « Phénix » (Microsoft Store) — 20/12/2026
+
+- Version Microsoft Store : l'outil s'ouvre sans droits administrateur (plus de fenêtre de contrôle de compte au démarrage). Une action qui modifie le système (réparation, cartes réseau, pare-feu, modules…) demande l'accord de Windows au moment du clic ; « Relancer en administrateur » pour le trafic par application et le pare-feu ; badge « Administrateur » à côté de la version quand l'outil a été relancé ainsi.
+- Numéro de version propre à la version Store (4.1.0.0) ; la version GitHub garde le sien.
+- Rouvrir sur le dernier onglet au démarrage (Options › Démarrage et accès, activé par défaut) ; nouvel ordre des sections des Options.
+- Modules (version Store) : activation immédiate, sans redémarrage ; « Tout activer » et « Tout désactiver » ; un seul bandeau « Redémarrer maintenant » après une désactivation.
+- Tableaux : le clic droit ne propose que les actions possibles pour la ligne, chacune avec son icône.
+- Module Vulnérabilités : « Appliquer la correction » et « Copier la commande » aussi dans les Actions prioritaires ; mises à jour winget suivies dans une petite fenêtre de progression ; listes des sites et domaines sans en-tête.
+- Module Serveurs : bascule Public / Privé du réseau de la carte d'écoute.
+- Module Terminal : ligne de saisie raccourcie, session et dossier sur une ligne au-dessus ; session « Utilisateur connecté » corrigée dans la version Store.
+- Module Tor (version Store) : connexion corrigée (Tor ne trouvait pas son fichier de configuration).
+
 ## 4.0.2 « Sparky » — 19/12/2026
 
 - Version GitHub : nom « Sparky » et description de Sparky. La version Microsoft Store garde le nom « Phénix ».
