@@ -8,6 +8,7 @@ Contact : admin-network-tools@alejandro-nicolas.fr
 
 - Version Microsoft Store : l'outil s'ouvre sans droits administrateur (plus de fenêtre de contrôle de compte au démarrage). Une action qui modifie le système (réparation, cartes réseau, pare-feu, modules…) demande l'accord de Windows au moment du clic ; « Relancer en administrateur » pour le trafic par application et le pare-feu ; badge « Administrateur » à côté de la version quand l'outil a été relancé ainsi.
 - Numéro de version propre à la version Store (4.1.0.0) ; la version GitHub garde le sien.
+- Premier lancement dans la langue de Windows (anglais si elle n'est pas proposée) ; un choix fait dans les Options n'est jamais modifié.
 - Rouvrir sur le dernier onglet au démarrage (Options › Démarrage et accès, activé par défaut) ; nouvel ordre des sections des Options.
 - Modules (version Store) : activation immédiate, sans redémarrage ; « Tout activer » et « Tout désactiver » ; un seul bandeau « Redémarrer maintenant » après une désactivation.
 - Tableaux : le clic droit ne propose que les actions possibles pour la ligne, chacune avec son icône.
