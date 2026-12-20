@@ -8,6 +8,7 @@ Contacte: admin-network-tools@alejandro-nicolas.fr
 
 - Versió de Microsoft Store: l'eina s'obre sense drets d'administrador (ja no hi ha finestra de Control de comptes en iniciar). Una acció que modifica el sistema (reparació, adaptadors de xarxa, tallafoc, mòduls…) demana el consentiment de Windows en fer-hi clic; «Reinicia com a administrador» per al trànsit per aplicació i el tallafoc; distintiu «Administrador» al costat de la versió quan l'eina s'ha reiniciat així.
 - Número de versió propi per a la versió de la Store (4.1.0.0); la versió de GitHub conserva el seu.
+- Primer inici en l'idioma de Windows (anglès si no està disponible); una tria feta a les Opcions no es modifica mai.
 - Reobrir a l'última pestanya en iniciar (Opcions › Inici i accés, activat per defecte); nou ordre de les seccions de les Opcions.
 - Mòduls (versió Store): activació immediata, sense reiniciar; «Activa-ho tot» i «Desactiva-ho tot»; un sol avís «Reinicia ara» després d'una desactivació.
 - Taules: el clic dret només proposa les accions possibles per a la línia, cadascuna amb la seva icona.
