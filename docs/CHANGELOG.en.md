@@ -4,6 +4,20 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.0.3 “Sparky” — 20/12/2026
+
+- Brings the shared improvements of 4.1.0.0 (Microsoft Store); the GitHub version still starts as administrator.
+- New installation: first start in the Windows language (English if it is not offered); a choice made in the Options is never changed.
+- Reopen on the last tab at startup (Options › Startup and access, on by default); new order of the Options sections.
+- Tables: right-click only offers the actions possible for the line, each with its icon; site, domain and e-mail lists without a header line.
+- Windows without a title bar: no more double frame.
+- Core 3.5: the Gaming 1.0.19, Firewall 1.0.8, Shares 1.0.4, Servers 1.1.9, Terminal 1.1.2, Tor 1.0.13 and Vulnerabilities 1.0.9 modules need 4.0.3 or later.
+- Vulnerabilities module: “Apply the fix” and “Copy the command” also in Priority actions; winget updates followed in a small progress window; PC, Local network, Exposure, Sites and Domains tabs up to date after a Dashboard scan.
+- Servers module: switch the network between Public and Private.
+- Terminal module: two-line prompt.
+- Tor module: relay countries, circuit map and country choice also with the tor.exe of Tor Browser (GeoIP files).
+- Licences and acknowledgements completed: Microsoft WebView2, flag-icons, Microsoft.Xaml.Behaviors, winget.
+
 ## 4.1.0.0 “Phénix” (Microsoft Store) — 20/12/2026
 
 - Microsoft Store version: the tool opens without administrator rights (no more User Account Control prompt at startup). An action that changes the system (repair, network adapters, firewall, modules…) asks for Windows consent when you click it; “Restart as administrator” for per-application traffic and the firewall; “Administrator” badge next to the version when the tool was restarted that way.
