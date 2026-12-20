@@ -4,6 +4,20 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.0.3 «Sparky» — 20/12/2026
+
+- Incorpora les millores comunes de la 4.1.0.0 (Microsoft Store); la versió de GitHub continua iniciant-se com a administrador.
+- Instal·lació nova: primer inici en l'idioma de Windows (anglès si no està disponible); una tria feta a les Opcions no es modifica mai.
+- Reobrir a l'última pestanya en iniciar (Opcions › Inici i accés, activat per defecte); nou ordre de les seccions de les Opcions.
+- Taules: el clic dret només proposa les accions possibles per a la línia, cadascuna amb la seva icona; llistes de llocs, dominis i correus sense línia de capçalera.
+- Finestres sense barra de títol: ja no hi ha doble marc.
+- Nucli 3.5: els mòduls Gaming 1.0.19, Tallafoc 1.0.8, Recursos compartits 1.0.4, Servidors 1.1.9, Terminal 1.1.2, Tor 1.0.13 i Vulnerabilitats 1.0.9 requereixen la 4.0.3 o posterior.
+- Mòdul Vulnerabilitats: «Aplica la correcció» i «Copia l'ordre» també a les Accions prioritàries; actualitzacions winget seguides en una finestra petita de progrés; pestanyes PC, Xarxa local, Exposició, Llocs i Dominis actualitzades després d'una anàlisi del Tauler.
+- Mòdul Servidors: canvi de la xarxa entre Pública i Privada.
+- Mòdul Terminal: indicador en dues línies.
+- Mòdul Tor: països dels repetidors, mapa del circuit i tria per país també amb el tor.exe de Tor Browser (fitxers GeoIP).
+- Llicències i agraïments completats: Microsoft WebView2, flag-icons, Microsoft.Xaml.Behaviors, winget.
+
 ## 4.1.0.0 «Phénix» (Microsoft Store) — 20/12/2026
 
 - Versió de Microsoft Store: l'eina s'obre sense drets d'administrador (ja no hi ha finestra de Control de comptes en iniciar). Una acció que modifica el sistema (reparació, adaptadors de xarxa, tallafoc, mòduls…) demana el consentiment de Windows en fer-hi clic; «Reinicia com a administrador» per al trànsit per aplicació i el tallafoc; distintiu «Administrador» al costat de la versió quan l'eina s'ha reiniciat així.
