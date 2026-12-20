@@ -8,6 +8,7 @@ Contact: admin-network-tools@alejandro-nicolas.fr
 
 - Microsoft Store version: the tool opens without administrator rights (no more User Account Control prompt at startup). An action that changes the system (repair, network adapters, firewall, modules…) asks for Windows consent when you click it; “Restart as administrator” for per-application traffic and the firewall; “Administrator” badge next to the version when the tool was restarted that way.
 - Version number of its own for the Store version (4.1.0.0); the GitHub version keeps its own.
+- First start in the Windows language (English if it is not offered); a choice made in the Options is never changed.
 - Reopen on the last tab at startup (Options › Startup and access, on by default); new order of the Options sections.
 - Modules (Store version): enabled immediately, without restart; “Enable all” and “Disable all”; a single “Restart now” banner after disabling.
 - Tables: right-click only offers the actions possible for the line, each with its icon.
