@@ -4,6 +4,18 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.1.0.0 “Phénix” (Microsoft Store) — 20/12/2026
+
+- Microsoft Store version: the tool opens without administrator rights (no more User Account Control prompt at startup). An action that changes the system (repair, network adapters, firewall, modules…) asks for Windows consent when you click it; “Restart as administrator” for per-application traffic and the firewall; “Administrator” badge next to the version when the tool was restarted that way.
+- Version number of its own for the Store version (4.1.0.0); the GitHub version keeps its own.
+- Reopen on the last tab at startup (Options › Startup and access, on by default); new order of the Options sections.
+- Modules (Store version): enabled immediately, without restart; “Enable all” and “Disable all”; a single “Restart now” banner after disabling.
+- Tables: right-click only offers the actions possible for the line, each with its icon.
+- Vulnerabilities module: “Apply the fix” and “Copy the command” also in Priority actions; winget updates followed in a small progress window; site and domain lists without a header.
+- Servers module: Public / Private switch for the network of the listening adapter.
+- Terminal module: shorter input line, session and folder on a line above; “Logged-on user” session fixed in the Store version.
+- Tor module (Store version): connection fixed (Tor could not find its configuration file).
+
 ## 4.0.2 “Sparky” — 19/12/2026
 
 - GitHub version: named “Sparky”, with Sparky's description. The Microsoft Store version keeps the name “Phénix”.
