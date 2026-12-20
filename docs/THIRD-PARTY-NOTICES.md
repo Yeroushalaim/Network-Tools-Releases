@@ -133,6 +133,45 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 ```
 
+### Microsoft.Xaml.Behaviors.Wpf (interface, used by Material Design In XAML Toolkit)
+https://github.com/microsoft/XamlBehaviorsWpf — MIT License (same terms as above), Copyright (c) Microsoft Corporation.
+
+### Microsoft WebView2 SDK (built-in browser of the Tor module, WebView2Loader.dll)
+https://www.nuget.org/packages/Microsoft.Web.WebView2 — Microsoft BSD-style license. The web engine itself is the Microsoft Edge WebView2 Runtime installed with Windows; it is not shipped with Network Tools.
+
+```
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+   * Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+   * Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+   * The name of Microsoft Corporation, or the names of its contributors
+may not be used to endorse or promote products derived from this
+software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+```
+
+### flag-icons (country flags of the Tor module)
+https://github.com/lipis/flag-icons — MIT License (same terms as above), Copyright (c) 2013 Panayiotis Lipiridis. PNG images made from the original SVG files, stored in the module.
+
 ### .NET (runtime and libraries: System.Management, System.Security.Cryptography.ProtectedData)
 https://github.com/dotnet/runtime — MIT License (same terms as above), Copyright (c) .NET Foundation and Contributors.
 
@@ -225,7 +264,8 @@ https://rules.emergingthreats.net/blockrules/compromised-ips.txt — Proofpoint 
 | Public DNS resolvers (Cloudflare 1.1.1.1, Google 8.8.8.8, Quad9 9.9.9.9) | DNS queries and server comparison (DNS/WHOIS module) | Each operator's terms — https://1.1.1.1 , https://developers.google.com/speed/public-dns/terms , https://quad9.net/service/privacy |
 | Game platforms' public measurement points: Valve (Steam Datagram Relay list, GetSDRConfig), NVIDIA (GeForce NOW status page), Epic Games (Fortnite ping endpoints), Blizzard (support test addresses), Riot Games (League of Legends addresses), Amazon Web Services (regional EC2 endpoints) | Ping, jitter and loss to game servers (Gaming module); only ping or a TCP connection, no data sent | Each platform's terms — https://partner.steamgames.com/doc/features/multiplayer/steamdatagramrelay , https://status.geforcenow.com , https://www.epicgames.com/help , https://support.blizzard.com/article/000007870 |
 | NVD (National Vulnerability Database, NIST), CISA KEV catalog, EPSS (FIRST.org), Shodan InternetDB, Certificate Transparency / crt.sh, Have I Been Pwned | Known flaws, actively-exploited flaws, exploitation probability, ports/flaws seen from the Internet, subdomains and breach links (Vulnerabilities module) | This product uses the NVD API but is not endorsed or certified by the NVD. Other sources under their respective terms; cached and queried at a limited rate — https://nvd.nist.gov , https://www.cisa.gov/known-exploited-vulnerabilities-catalog , https://www.first.org/epss , https://internetdb.shodan.io , https://crt.sh , https://haveibeenpwned.com |
-| The Tor Project (Tor Expert Bundle, obfs4/lyrebird, Snowflake, meek) and check.torproject.org | Tor connection, pluggable transports and exit verification (Tor module) | Tor is distributed under the 3-clause BSD license; the “Tor” name and logo are trademarks of The Tor Project. Downloaded from the official site — https://www.torproject.org |
+| The Tor Project (Tor Expert Bundle, obfs4/lyrebird, Snowflake, meek, Tor Browser) and check.torproject.org | Tor connection, pluggable transports and exit verification (Tor module) | Tor is distributed under the 3-clause BSD license; the “Tor” name and logo are trademarks of The Tor Project. GitHub version: downloaded from the official site. Microsoft Store version: nothing is downloaded, the Tor Browser already installed on the PC is used — https://www.torproject.org |
+| winget, the Windows Package Manager (Microsoft) | Updates offered by the Vulnerabilities module, run by winget already present in Windows | MIT License — https://github.com/microsoft/winget-cli |
 
 ## Acknowledgements
 
@@ -233,6 +273,9 @@ Network Tools stands on the work of many people. Thank you to all the developers
 
 - **.NET and WPF** (Microsoft and the .NET community), on which the whole application is built.
 - **Material Design In XAML Toolkit** — James Willock, Mulholland Software and all its contributors — for the interface.
+- **Microsoft.Xaml.Behaviors** — Microsoft and its contributors — used by the interface.
+- **Microsoft WebView2** — for the built-in browser of the Tor module.
+- **flag-icons** — Panayiotis Lipiridis and contributors — for the country flags.
 - **SGP.NET** — Colby Newman and contributors — for satellite predictions.
 - **Inter** — Rasmus Andersson and the Inter Project Authors — for the Aluminium theme typeface.
 - **Unicode CLDR** — the Unicode Consortium and its contributors — for country and language names.
@@ -251,4 +294,5 @@ Network Tools stands on the work of many people. Thank you to all the developers
 - **Valve, NVIDIA, Epic Games, Blizzard, Riot Games and Amazon Web Services** — whose public measurement points are used by the Gaming module.
 - **The NIST National Vulnerability Database, CISA (KEV), FIRST.org (EPSS), Shodan (InternetDB), the Certificate Transparency project and crt.sh, and Have I Been Pwned (Troy Hunt)** — whose data powers the Vulnerabilities module. This product uses the NVD API but is not endorsed or certified by the NVD.
 - **The Tor Project** — whose Tor software, pluggable transports (obfs4, Snowflake, meek) and Tor Browser power the Tor module. The "Tor" name and onion logo are trademarks of The Tor Project; this tool is not affiliated with or endorsed by The Tor Project.
+- **winget, the Windows Package Manager** (Microsoft) — for the updates offered by the Vulnerabilities module.
 - **GitHub** — for hosting and GitHub Actions, which build every version.
