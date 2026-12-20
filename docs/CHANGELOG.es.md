@@ -4,6 +4,20 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.0.3 «Sparky» — 20/12/2026
+
+- Incorpora las mejoras comunes de la 4.1.0.0 (Microsoft Store); la versión de GitHub sigue iniciándose como administrador.
+- Nueva instalación: primer inicio en el idioma de Windows (inglés si no está disponible); una elección hecha en las Opciones nunca se modifica.
+- Reabrir en la última pestaña al iniciar (Opciones › Inicio y acceso, activado por defecto); nuevo orden de las secciones de Opciones.
+- Tablas: el clic derecho solo propone las acciones posibles para la línea, cada una con su icono; listas de sitios, dominios y correos sin línea de encabezado.
+- Ventanas sin barra de título: ya no hay doble marco.
+- Núcleo 3.5: los módulos Gaming 1.0.19, Cortafuegos 1.0.8, Recursos compartidos 1.0.4, Servidores 1.1.9, Terminal 1.1.2, Tor 1.0.13 y Vulnerabilidades 1.0.9 requieren la 4.0.3 o posterior.
+- Módulo Vulnerabilidades: «Aplicar la corrección» y «Copiar el comando» también en Acciones prioritarias; actualizaciones winget seguidas en una pequeña ventana de progreso; pestañas PC, Red local, Exposición, Sitios y Dominios actualizadas tras un análisis del Panel.
+- Módulo Servidores: cambio de la red entre Pública y Privada.
+- Módulo Terminal: indicador en dos líneas.
+- Módulo Tor: países de los repetidores, mapa del circuito y elección por país también con el tor.exe de Tor Browser (archivos GeoIP).
+- Licencias y agradecimientos completados: Microsoft WebView2, flag-icons, Microsoft.Xaml.Behaviors, winget.
+
 ## 4.1.0.0 «Phénix» (Microsoft Store) — 20/12/2026
 
 - Versión de Microsoft Store: la herramienta se abre sin derechos de administrador (ya no hay ventana de Control de cuentas al iniciar). Una acción que modifica el sistema (reparación, adaptadores de red, cortafuegos, módulos…) pide el consentimiento de Windows al hacer clic; «Reiniciar como administrador» para el tráfico por aplicación y el cortafuegos; distintivo «Administrador» junto a la versión cuando la herramienta se ha reiniciado así.
