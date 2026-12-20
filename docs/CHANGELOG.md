@@ -4,6 +4,20 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 4.0.3 « Sparky » — 20/12/2026
+
+- Reprend les améliorations communes de la 4.1.0.0 (Microsoft Store) ; la version GitHub démarre toujours en administrateur.
+- Nouvelle installation : premier lancement dans la langue de Windows (anglais si elle n'est pas proposée) ; un choix fait dans les Options n'est jamais modifié.
+- Rouvrir sur le dernier onglet au démarrage (Options › Démarrage et accès, activé par défaut) ; nouvel ordre des sections des Options.
+- Tableaux : le clic droit ne propose que les actions possibles pour la ligne, chacune avec son icône ; listes des sites, domaines et e-mails sans ligne d'en-tête.
+- Fenêtres sans barre de titre : plus de double cadre.
+- Socle 3.5 : les modules Gaming 1.0.19, Pare-feu 1.0.8, Partages 1.0.4, Serveurs 1.1.9, Terminal 1.1.2, Tor 1.0.13 et Vulnérabilités 1.0.9 demandent la 4.0.3 ou plus.
+- Module Vulnérabilités : « Appliquer la correction » et « Copier la commande » aussi dans les Actions prioritaires ; mises à jour winget suivies dans une petite fenêtre de progression ; onglets PC, Réseau local, Exposition, Sites et Domaines à jour après un scan du Tableau de bord.
+- Module Serveurs : bascule du réseau entre Public et Privé.
+- Module Terminal : invite sur deux lignes.
+- Module Tor : pays des relais, carte du circuit et choix par pays aussi avec le tor.exe de Tor Browser (fichiers GeoIP).
+- Licences et remerciements complétés : Microsoft WebView2, flag-icons, Microsoft.Xaml.Behaviors, winget.
+
 ## 4.1.0.0 « Phénix » (Microsoft Store) — 20/12/2026
 
 - Version Microsoft Store : l'outil s'ouvre sans droits administrateur (plus de fenêtre de contrôle de compte au démarrage). Une action qui modifie le système (réparation, cartes réseau, pare-feu, modules…) demande l'accord de Windows au moment du clic ; « Relancer en administrateur » pour le trafic par application et le pare-feu ; badge « Administrateur » à côté de la version quand l'outil a été relancé ainsi.
