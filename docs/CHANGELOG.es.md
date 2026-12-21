@@ -4,6 +4,25 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.0.5 «Sparky» — 21/12/2026
+
+- Una sola herramienta abierta a la vez: al abrirla de nuevo se muestra la ventana ya abierta.
+- Menú: número centrado en su círculo y descripción clara («1 problema detectado: Puerta de enlace», «3 alertas de tráfico»).
+- Tema «Auto»: la herramienta sigue el cambio de Windows a claro u oscuro sin volver a abrirla.
+- Actualizaciones: ya no se anuncia «actualizado» cuando GitHub no ha respondido; ajustes guardados al apagar Windows.
+- Contraseñas copiadas: fuera del historial del portapapeles (Windows + V) y del portapapeles sincronizado.
+- Enlaces y navegadores abiertos con los derechos normales del usuario, ya no como administrador.
+- Servicios: ocho pruebas a la vez; un servidor con error (5xx) queda «a vigilar», ya no en verde.
+- Wi-Fi: seguridad leída en todos los idiomas de Windows; una red protegida ya no se anuncia como «abierta».
+- Tarjeta principal: quitar la elección restablece la prioridad automática de Windows; IPv6 sigue la misma elección.
+- Diagnóstico: en modo automático se usan los umbrales del tipo de conexión detectado.
+- Interruptor VPN: la ventana ya no se congela. Memoria: sin fugas al cambiar de tema; el tráfico de las aplicaciones cerradas se olvida al cabo de una hora.
+- Firma de las aplicaciones: un archivo de la carpeta Windows ya no se considera firmado sin verificarlo.
+- Barra de noticias: se relee cada 30 minutos, sin duplicados; registros de más de 90 días eliminados.
+- Traducciones: nombres y descripciones de los módulos, consejos, mensajes y unidades (MB, GB) en inglés, español y catalán; misma palabra, misma traducción en todas partes.
+- Módulos: Tor 1.0.15 (perfiles de navegación borrados, identidad de navegador al día), SSL/TLS 1.1.2 (revocación verificada), Terminal 1.1.4 (argumentos de los comandos nunca escritos en el registro), DNS/WHOIS 1.0.3 (servidores del sistema releídos en cada consulta), Traceroute 1.1.2 (se detiene al cambiar de tema), Vulnerabilidades 1.0.11 (doble NAT y CGNAT reconocidos), Conexiones 1.3.3, Gaming 1.0.21, Cortafuegos 1.0.10, Recursos compartidos 1.0.6, Routers 1.0.5, Satélites 1.4.5, Servidores 1.1.11.
+- Núcleo 3.7: estos módulos requieren la 4.0.5 o posterior.
+
 ## 4.0.4 «Sparky» — 21/12/2026
 
 - Seguridad: la carpeta de datos (C:\ProgramData\Network Tools) solo la pueden modificar los administradores, salvo los informes; los programas de Windows se inician por su ruta completa; el Setup de una actualización se vuelve a verificar justo antes de ejecutarse.
