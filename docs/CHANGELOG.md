@@ -4,6 +4,25 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 4.0.5 « Sparky » — 21/12/2026
+
+- Un seul outil ouvert à la fois : une deuxième ouverture affiche la fenêtre déjà ouverte.
+- Menu : chiffre centré dans son cercle et info-bulle claire (« 1 problème détecté : Passerelle », « 3 alertes de trafic »).
+- Thème « Auto » : l'outil suit le passage de Windows en clair ou en sombre sans être rouvert.
+- Mises à jour : « à jour » n'est plus annoncé quand GitHub n'a pas répondu ; réglages enregistrés à l'arrêt de Windows.
+- Mots de passe copiés : absents de l'historique du presse-papiers (Windows + V) et du presse-papiers synchronisé.
+- Liens et navigateurs ouverts avec les droits ordinaires de l'utilisateur, plus en administrateur.
+- Services : huit tests à la fois ; un serveur en erreur (5xx) est « à surveiller », plus en vert.
+- Wi-Fi : sécurité lue dans toutes les langues de Windows ; un réseau protégé n'est plus annoncé « ouvert ».
+- Carte principale : retirer le choix remet la priorité automatique de Windows ; IPv6 suit le même choix.
+- Diagnostic : en mode automatique, les seuils du type de connexion détecté sont utilisés.
+- Interrupteur VPN : la fenêtre ne se fige plus. Mémoire : plus de fuite au changement de thème, trafic des applications fermées oublié après une heure.
+- Signature des applications : un fichier du dossier Windows n'est plus considéré comme signé sans vérification.
+- Barre défilante : relue toutes les 30 minutes, sans doublon ; journaux de plus de 90 jours effacés.
+- Traductions : noms et descriptions des modules, conseils, messages et unités (MB, GB) en anglais, espagnol et catalan ; même mot, même traduction partout.
+- Modules : Tor 1.0.15 (profils de navigation effacés, identité de navigateur à jour), SSL/TLS 1.1.2 (révocation vérifiée), Terminal 1.1.4 (arguments des commandes jamais écrits au journal), DNS/WHOIS 1.0.3 (serveurs du système relus à chaque requête), Traceroute 1.1.2 (arrêt au changement de thème), Vulnérabilités 1.0.11 (double NAT et CGNAT reconnus), Connexions 1.3.3, Gaming 1.0.21, Pare-feu 1.0.10, Partages 1.0.6, Routeurs 1.0.5, Satellites 1.4.5, Serveurs 1.1.11.
+- Socle 3.7 : ces modules demandent la 4.0.5 ou plus.
+
 ## 4.0.4 « Sparky » — 21/12/2026
 
 - Sécurité : le dossier des données (C:\ProgramData\Network Tools) n'est plus modifiable que par les administrateurs, sauf les rapports ; les programmes de Windows sont lancés par leur chemin complet ; le Setup d'une mise à jour est revérifié juste avant son exécution.
