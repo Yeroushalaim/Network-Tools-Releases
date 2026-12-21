@@ -4,6 +4,12 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 4.2.0 « Sparky » — 22/12/2026
+
+- Passage à .NET 10, suivi par Microsoft jusqu'en novembre 2028 : l'outil embarque de nouveau un moteur qui reçoit les correctifs de sécurité (.NET 8 n'en reçoit plus depuis le 10 novembre 2026).
+- Tous les modules sont recompilés en .NET 10 et demandent la 4.2.0 ou plus (socle 3.8). Mettre d'abord l'outil à jour, puis les modules : les modules déjà installés continuent de fonctionner entre-temps.
+- Bibliothèques de Microsoft (System.Management, ProtectedData) en version 10 ; aucune vulnérabilité connue dans les bibliothèques utilisées.
+
 ## 4.0.5 « Sparky » — 21/12/2026
 
 - Un seul outil ouvert à la fois : une deuxième ouverture affiche la fenêtre déjà ouverte.
