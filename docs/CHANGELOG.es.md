@@ -4,6 +4,21 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.0.4 «Sparky» — 21/12/2026
+
+- Seguridad: la carpeta de datos (C:\ProgramData\Network Tools) solo la pueden modificar los administradores, salvo los informes; los programas de Windows se inician por su ruta completa; el Setup de una actualización se vuelve a verificar justo antes de ejecutarse.
+- Ajustes: escritura segura (nunca un archivo a medio escribir); un archivo ilegible se guarda aparte y se recuperan los últimos ajustes legibles.
+- Reparación: «Olvidar y volver a unirse al Wi-Fi» comprueba cada paso y conserva el perfil si no se ha podido restaurar; cada reparación indica ahora un error cuando Windows la rechaza.
+- Tarjetas de red: una tarjeta «Realtek» o «2.5GbE» ya no se toma por una tarjeta móvil; «PCI Express» ya no se toma por ExpressVPN.
+- Escaneo de red: también se encuentran los dispositivos que no responden al ping; un PC HP ya no se clasifica como impresora.
+- Velocidad de subida: se mide durante el envío, por lo que también es correcta en una línea lenta; un envío rechazado por el servidor ya no se cuenta.
+- Iniciar con Windows: funciona también con batería, sin detenerse a las 72 horas.
+- Desinstalación: Windows queda como antes (cortafuegos, Windows Update, tareas programadas en todos los idiomas).
+- Módulo Tor 1.0.14: firma del Tor Project verificada antes de instalar; kill-switch: la copia del cortafuegos solo se borra cuando todo está restaurado.
+- Módulo Gaming 1.0.20: el estado de Windows se guarda antes de cada cambio; Windows Update ya no puede quedar desactivado tras una parada brusca; estado de los servicios leído en todos los idiomas de Windows.
+- Módulo Vulnerabilidades 1.0.10: el análisis programado inicia realmente la herramienta (derechos de administrador), oculta en el área de notificación, y también se realiza cuando la herramienta sigue abierta.
+- Núcleo 3.6: estos módulos, además de Terminal 1.1.3, Servidores 1.1.10, Cortafuegos 1.0.9 y Recursos compartidos 1.0.5, requieren la 4.0.4 o posterior.
+
 ## 4.0.3 «Sparky» — 20/12/2026
 
 - Incorpora las mejoras comunes de la 4.1.0.0 (Microsoft Store); la versión de GitHub sigue iniciándose como administrador.
