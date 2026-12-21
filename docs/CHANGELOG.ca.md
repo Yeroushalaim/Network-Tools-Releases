@@ -4,6 +4,12 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.2.0 «Sparky» — 22/12/2026
+
+- Pas a .NET 10, amb suport de Microsoft fins al novembre de 2028: l'eina torna a incloure un motor que rep correccions de seguretat (.NET 8 no en rep cap des del 10 de novembre de 2026).
+- Tots els mòduls s'han recompilat amb .NET 10 i requereixen la 4.2.0 o posterior (nucli 3.8). Actualitzeu primer l'eina i després els mòduls: els mòduls ja instal·lats continuen funcionant mentrestant.
+- Biblioteques de Microsoft (System.Management, ProtectedData) en versió 10; cap vulnerabilitat coneguda a les biblioteques utilitzades.
+
 ## 4.0.5 «Sparky» — 21/12/2026
 
 - Una sola eina oberta alhora: en tornar-la a obrir es mostra la finestra ja oberta.
