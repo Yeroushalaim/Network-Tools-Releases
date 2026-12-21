@@ -4,6 +4,25 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.0.5 “Sparky” — 21/12/2026
+
+- Only one tool open at a time: opening it again shows the window that is already open.
+- Menu: number centered in its circle and clear tooltip (“1 problem found: Gateway”, “3 traffic alerts”).
+- “Auto” theme: the tool follows Windows switching to light or dark without being reopened.
+- Updates: “up to date” is no longer shown when GitHub did not answer; settings saved when Windows shuts down.
+- Copied passwords: kept out of the clipboard history (Windows + V) and of the synced clipboard.
+- Links and browsers open with the user's standard rights, no longer as administrator.
+- Services: eight tests at a time; a server in error (5xx) is “to watch”, no longer green.
+- Wi-Fi: security read in all Windows languages; a protected network is no longer reported as “open”.
+- Main adapter: removing the choice restores the automatic Windows priority; IPv6 follows the same choice.
+- Diagnostics: in automatic mode, the thresholds of the detected connection type are used.
+- VPN switch: the window no longer freezes. Memory: no more leak when changing theme, traffic of closed applications forgotten after one hour.
+- Application signature: a file in the Windows folder is no longer considered signed without a check.
+- Ticker: read again every 30 minutes, without duplicates; logs older than 90 days deleted.
+- Translations: module names and descriptions, advice, messages and units (MB, GB) in English, Spanish and Catalan; same word, same translation everywhere.
+- Modules: Tor 1.0.15 (browsing profiles deleted, browser identity up to date), SSL/TLS 1.1.2 (revocation checked), Terminal 1.1.4 (command arguments never written to the log), DNS/WHOIS 1.0.3 (system servers read again for each query), Traceroute 1.1.2 (stops when the theme changes), Vulnerabilities 1.0.11 (double NAT and CGNAT recognized), Connections 1.3.3, Gaming 1.0.21, Firewall 1.0.10, Shares 1.0.6, Routers 1.0.5, Satellites 1.4.5, Servers 1.1.11.
+- Core 3.7: these modules need 4.0.5 or later.
+
 ## 4.0.4 “Sparky” — 21/12/2026
 
 - Security: the data folder (C:\ProgramData\Network Tools) can now only be changed by administrators, except for the reports; Windows programs are started by their full path; the Setup of an update is checked again just before it runs.
