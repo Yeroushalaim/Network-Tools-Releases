@@ -4,6 +4,21 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 4.0.4 « Sparky » — 21/12/2026
+
+- Sécurité : le dossier des données (C:\ProgramData\Network Tools) n'est plus modifiable que par les administrateurs, sauf les rapports ; les programmes de Windows sont lancés par leur chemin complet ; le Setup d'une mise à jour est revérifié juste avant son exécution.
+- Réglages : écriture sûre (jamais de fichier à moitié écrit) ; un fichier illisible est gardé à côté et les derniers réglages lisibles sont repris.
+- Réparation : « Oublier et rejoindre le Wi-Fi » contrôle chaque étape et garde le profil s'il n'a pas pu être remis ; chaque réparation indique maintenant un échec quand Windows la refuse.
+- Cartes réseau : une carte « Realtek » ou « 2.5GbE » n'est plus prise pour une carte mobile ; « PCI Express » n'est plus pris pour ExpressVPN.
+- Scan réseau : les appareils qui ne répondent pas au ping sont trouvés aussi ; un PC HP n'est plus classé comme imprimante.
+- Débit montant : mesuré pendant l'envoi, donc juste aussi sur une ligne lente ; un envoi refusé par le serveur n'est plus compté.
+- Démarrer avec Windows : fonctionne aussi sur batterie, sans arrêt au bout de 72 heures.
+- Désinstallation : Windows est remis comme avant (pare-feu, Windows Update, tâches planifiées dans toutes les langues).
+- Module Tor 1.0.14 : signature du Tor Project vérifiée avant l'installation ; kill-switch : la sauvegarde du pare-feu n'est effacée que si tout est remis.
+- Module Gaming 1.0.20 : l'état de Windows est enregistré avant chaque changement ; Windows Update ne peut plus rester désactivé après un arrêt brutal ; état des services lu dans toutes les langues de Windows.
+- Module Vulnérabilités 1.0.10 : le scan planifié démarre vraiment l'outil (droits administrateur), caché dans la zone de notification, et se fait aussi quand l'outil reste ouvert.
+- Socle 3.6 : ces modules, ainsi que Terminal 1.1.3, Serveurs 1.1.10, Pare-feu 1.0.9 et Partages 1.0.5, demandent la 4.0.4 ou plus.
+
 ## 4.0.3 « Sparky » — 20/12/2026
 
 - Reprend les améliorations communes de la 4.1.0.0 (Microsoft Store) ; la version GitHub démarre toujours en administrateur.
