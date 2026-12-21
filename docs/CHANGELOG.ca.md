@@ -4,6 +4,25 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.0.5 «Sparky» — 21/12/2026
+
+- Una sola eina oberta alhora: en tornar-la a obrir es mostra la finestra ja oberta.
+- Menú: número centrat dins del cercle i descripció clara («1 problema detectat: Passarel·la», «3 alertes de trànsit»).
+- Tema «Auto»: l'eina segueix el canvi del Windows a clar o fosc sense tornar-la a obrir.
+- Actualitzacions: ja no s'anuncia «actualitzat» quan GitHub no ha respost; ajustos desats en apagar el Windows.
+- Contrasenyes copiades: fora de l'historial del porta-retalls (Windows + V) i del porta-retalls sincronitzat.
+- Enllaços i navegadors oberts amb els drets normals de l'usuari, ja no com a administrador.
+- Serveis: vuit proves alhora; un servidor amb error (5xx) queda «per vigilar», ja no en verd.
+- Wi-Fi: seguretat llegida en tots els idiomes del Windows; una xarxa protegida ja no s'anuncia com a «oberta».
+- Targeta principal: treure l'elecció restableix la prioritat automàtica del Windows; IPv6 segueix la mateixa elecció.
+- Diagnòstic: en mode automàtic es fan servir els llindars del tipus de connexió detectat.
+- Interruptor VPN: la finestra ja no es congela. Memòria: sense fuites en canviar de tema; el trànsit de les aplicacions tancades s'oblida al cap d'una hora.
+- Signatura de les aplicacions: un fitxer de la carpeta Windows ja no es considera signat sense verificar-lo.
+- Barra de notícies: es rellegeix cada 30 minuts, sense duplicats; registres de més de 90 dies esborrats.
+- Traduccions: noms i descripcions dels mòduls, consells, missatges i unitats (MB, GB) en anglès, espanyol i català; mateixa paraula, mateixa traducció a tot arreu.
+- Mòduls: Tor 1.0.15 (perfils de navegació esborrats, identitat de navegador al dia), SSL/TLS 1.1.2 (revocació verificada), Terminal 1.1.4 (arguments de les ordres mai escrits al registre), DNS/WHOIS 1.0.3 (servidors del sistema rellegits a cada consulta), Traceroute 1.1.2 (s'atura en canviar de tema), Vulnerabilitats 1.0.11 (doble NAT i CGNAT reconeguts), Connexions 1.3.3, Gaming 1.0.21, Tallafoc 1.0.10, Recursos compartits 1.0.6, Encaminadors 1.0.5, Satèl·lits 1.4.5, Servidors 1.1.11.
+- Nucli 3.7: aquests mòduls requereixen la 4.0.5 o posterior.
+
 ## 4.0.4 «Sparky» — 21/12/2026
 
 - Seguretat: la carpeta de dades (C:\ProgramData\Network Tools) només la poden modificar els administradors, excepte els informes; els programes del Windows s'inicien per la seva ruta completa; el Setup d'una actualització es torna a verificar just abans d'executar-se.
