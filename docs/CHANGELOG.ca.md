@@ -4,6 +4,21 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.0.4 «Sparky» — 21/12/2026
+
+- Seguretat: la carpeta de dades (C:\ProgramData\Network Tools) només la poden modificar els administradors, excepte els informes; els programes del Windows s'inicien per la seva ruta completa; el Setup d'una actualització es torna a verificar just abans d'executar-se.
+- Ajustos: escriptura segura (mai un fitxer a mig escriure); un fitxer il·legible es desa a part i es recuperen els últims ajustos llegibles.
+- Reparació: «Oblida i torna a unir-te al Wi-Fi» comprova cada pas i conserva el perfil si no s'ha pogut restaurar; cada reparació indica ara un error quan el Windows la rebutja.
+- Targetes de xarxa: una targeta «Realtek» o «2.5GbE» ja no es pren per una targeta mòbil; «PCI Express» ja no es pren per ExpressVPN.
+- Escaneig de xarxa: també es troben els dispositius que no responen al ping; un PC HP ja no es classifica com a impressora.
+- Velocitat de pujada: es mesura durant l'enviament, de manera que també és correcta en una línia lenta; un enviament rebutjat pel servidor ja no es compta.
+- Inicia amb el Windows: funciona també amb bateria, sense aturar-se al cap de 72 hores.
+- Desinstal·lació: el Windows queda com abans (tallafoc, Windows Update, tasques programades en tots els idiomes).
+- Mòdul Tor 1.0.14: signatura del Tor Project verificada abans d'instal·lar; kill-switch: la còpia del tallafoc només s'esborra quan tot està restaurat.
+- Mòdul Gaming 1.0.20: l'estat del Windows es desa abans de cada canvi; el Windows Update ja no pot quedar desactivat després d'una aturada sobtada; estat dels serveis llegit en tots els idiomes del Windows.
+- Mòdul Vulnerabilitats 1.0.10: l'anàlisi programada inicia realment l'eina (drets d'administrador), oculta a l'àrea de notificació, i també es fa quan l'eina es queda oberta.
+- Nucli 3.6: aquests mòduls, a més de Terminal 1.1.3, Servidors 1.1.10, Tallafoc 1.0.9 i Recursos compartits 1.0.5, requereixen la 4.0.4 o posterior.
+
 ## 4.0.3 «Sparky» — 20/12/2026
 
 - Incorpora les millores comunes de la 4.1.0.0 (Microsoft Store); la versió de GitHub continua iniciant-se com a administrador.
