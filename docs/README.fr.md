@@ -11,7 +11,7 @@ Version 4.0.2 « Sparky » stable (GitHub) · Microsoft Store : « Phénix » ·
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
-  <img src="https://img.shields.io/badge/.NET-8-F16E22?style=flat-square" alt=".NET 8">
+  <img src="https://img.shields.io/badge/.NET-10-F16E22?style=flat-square" alt=".NET 10">
   <img src="https://img.shields.io/badge/WPF-Material%20Design%203-F16E22?style=flat-square" alt="WPF Material Design 3">
   <img src="https://img.shields.io/badge/langues-FR%20%7C%20ES%20%7C%20CA%20%7C%20EN-F16E22?style=flat-square" alt="Langues">
   <img src="https://img.shields.io/badge/droits-administrateur-5A4C42?style=flat-square" alt="Droits administrateur">
@@ -109,7 +109,7 @@ Les réglages, journaux et rapports sont dans `C:\ProgramData\Network Tools`, co
 
 Branches : `main` (version stable), `3.0.x` (corrections), `3.1.0-betaN` (nouveautés).
 
-Compiler sur son poste, avec le SDK .NET 8 :
+Compiler sur son poste, avec le SDK .NET 10 :
 
 ```
 dotnet publish src/NetworkTools.App/NetworkTools.App.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -o publie
