@@ -4,6 +4,21 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.0.4 “Sparky” — 21/12/2026
+
+- Security: the data folder (C:\ProgramData\Network Tools) can now only be changed by administrators, except for the reports; Windows programs are started by their full path; the Setup of an update is checked again just before it runs.
+- Settings: safe writing (never a half-written file); an unreadable file is kept aside and the last readable settings are used.
+- Repair: “Forget and rejoin the Wi-Fi” checks each step and keeps the profile if it could not be restored; each repair now reports a failure when Windows refuses it.
+- Network adapters: a “Realtek” or “2.5GbE” adapter is no longer taken for a mobile adapter; “PCI Express” is no longer taken for ExpressVPN.
+- Network scan: devices that do not answer ping are found too; an HP PC is no longer listed as a printer.
+- Upload speed: measured while sending, so also right on a slow line; an upload refused by the server is no longer counted.
+- Start with Windows: also works on battery, without stopping after 72 hours.
+- Uninstall: Windows is put back as it was (firewall, Windows Update, scheduled tasks in all languages).
+- Tor module 1.0.14: Tor Project signature checked before installing; kill-switch: the firewall backup is only deleted once everything is restored.
+- Gaming module 1.0.20: the state of Windows is saved before each change; Windows Update can no longer stay disabled after a sudden stop; service state read in all Windows languages.
+- Vulnerabilities module 1.0.10: the scheduled scan really starts the tool (administrator rights), hidden in the notification area, and also runs when the tool stays open.
+- Core 3.6: these modules, and Terminal 1.1.3, Servers 1.1.10, Firewall 1.0.9 and Shares 1.0.5, need 4.0.4 or later.
+
 ## 4.0.3 “Sparky” — 20/12/2026
 
 - Brings the shared improvements of 4.1.0.0 (Microsoft Store); the GitHub version still starts as administrator.
