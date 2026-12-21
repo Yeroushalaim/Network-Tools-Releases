@@ -4,6 +4,17 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 4.2.1 « Sparky » — 22/12/2026
+
+- Menu : chiffre parfaitement centré dans son cercle.
+- Tâches planifiées : préparées aussi pour la version Microsoft Store (droits ordinaires, chemin stable).
+
+## 4.2.0.0 « Phénix » (Microsoft Store) — 22/12/2026
+
+- Reprend les améliorations de Sparky 4.0.4 à 4.2.1 : moteur .NET 10 suivi jusqu'en novembre 2028, réglages écrits sans risque de perte, réparations contrôlées, cartes réseau et scan plus justes, débit montant exact, une seule instance, thème « Auto » qui suit Windows, traductions complétées.
+- Modules inclus à jour ; le scan de vulnérabilités planifié fonctionne sans droits administrateur.
+- Mode Gaming, Tor et mises à jour : comportement propre au Store inchangé (rien n'est téléchargé, Windows Update n'est jamais désactivé).
+
 ## 4.2.0 « Sparky » — 22/12/2026
 
 - Passage à .NET 10, suivi par Microsoft jusqu'en novembre 2028 : l'outil embarque de nouveau un moteur qui reçoit les correctifs de sécurité (.NET 8 n'en reçoit plus depuis le 10 novembre 2026).
