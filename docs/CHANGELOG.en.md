@@ -4,6 +4,13 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.2.2 “Sparky” — 22/12/2026
+
+- Translations: English, Spanish and Catalan reviewed. Spanish and Catalan now address you the same way everywhere, and quotation marks and punctuation follow each language's usage.
+- Ticker: a feed that is temporarily unreachable (Zataz) keeps its latest headlines instead of disappearing.
+- WebView2 updated (built-in browser of the Tor module).
+- Modules Gaming 1.0.23, Shares 1.0.8, Routers 1.0.7 and Tor 1.0.17.
+
 ## 4.2.1 “Sparky” — 22/12/2026
 
 - Menu: number perfectly centered in its circle.
