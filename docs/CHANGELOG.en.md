@@ -4,6 +4,21 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.3.1 “Sparky” — 22/12/2026
+
+- Updates: the “Install” button always reads the latest list again; a list found earlier could be out of date and make the modules fail.
+- Updates: automatic check every 6 hours instead of once a day.
+- Options › Updates: the list is shown below the buttons, at full width.
+
+## 4.3.0 “Sparky” — 22/12/2026
+
+- New Monitoring module: websites, servers and devices tested continuously (ping, port, web page), even with the tool minimized. Alert on outage and on recovery, availability over 24 h, 7 and 30 days, certificate expiry, exportable history.
+- New Torrent module: .torrent files and magnet links, file selection, speed limits, sharing stops at the chosen ratio. By default, traffic only goes through the VPN and stops if it drops.
+- Full backup (Options › Data): settings, services, SSH hosts, histories and monitoring in a single file, without any password; restore on the same PC or another one.
+- One-step update: after the tool is updated, the modules that were waiting for it follow by themselves.
+- IPv6: step in the connection test, full diagnosis, IPv6 addresses of the devices in the Network scan, IPv4 or IPv6 choice in Traceroute.
+- Interface: Material Design 5.4. All modules are rebuilt (base 3.9) and updated with the tool.
+
 ## 4.2.2 “Sparky” — 22/12/2026
 
 - Translations: English, Spanish and Catalan reviewed. Spanish and Catalan now address you the same way everywhere, and quotation marks and punctuation follow each language's usage.
