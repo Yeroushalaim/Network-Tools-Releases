@@ -1,31 +1,36 @@
-Network Tools — License v1
- 
+Network Tools — License v2
+
 Copyright © 2026-2036 Yerou. All rights reserved.
-Contact: admin-network-tools@alejandro-nicolas.fr
- 
-All rights are reserved. No rights are granted by default.
- 
+Contact: from within the tool (Options › Version).
+
+All rights reserved. No rights are granted by default.
+
 1. Use
-Network Tools may be used free of charge for personal or non-commercial purposes, including by associations and non-profit organizations.
- 
-2. Copying and redistribution
-Copying and redistribution are permitted without modification, provided that the copyright notice above and this license text are kept.
- 
-3. Modification, resale and commercial use
-The following are prohibited without the prior written consent of the copyright holder:
-- any modification of the software, its code or its files;
-- any resale, including integration into a product sold or a service charged for;
+Network Tools and its modules are free for any non-commercial use: individuals, associations, NGOs and non-profit organisations. Donations (Buy Me a Coffee) are voluntary and grant no additional rights.
+
+2. Distribution
+Network Tools and its modules may only be downloaded from their official source (the Network-Tools-Releases GitHub repository and the updates built into the tool). Any redistribution, public copy, upload to another site, mirror or inclusion in another distribution is prohibited without the prior written consent of the rights holder.
+
+3. Attribution
+Any mention, screenshot, presentation or publication about Network Tools must credit "Network Tools — Yerou" and link to the official source. Removing, hiding or altering the copyright notice, the name of the tool or of its author is prohibited.
+
+4. Modification, resale and commercial use
+The following are prohibited without the prior written consent of the rights holder:
+- any modification of the software, its code or its files, as well as decompilation or reverse engineering, except to the extent expressly permitted by law;
+- any resale, including inclusion in a product that is sold or a service that is charged for;
 - any commercial use.
- 
-4. Reservation against text and data mining and AI training
-The copyright holder expressly reserves all rights against text and data mining (TDM) within the meaning of Directive (EU) 2019/790, and against any use of the software, its code, its documentation or its content to train, evaluate or feed an artificial intelligence model. This reservation applies independently of the copying permitted under section 2.
- 
-5. Warranty and liability
-The software is provided "as is", without warranty of any kind, express or implied. The copyright holder is not liable for any direct or indirect damage arising from its use, to the extent permitted by law.
- 
-6. Third-party libraries
-Each library and data source remains subject to its own license. The required notices appear in the "Sources and licenses" window of the tool and in docs/THIRD-PARTY-NOTICES.md.
- 
-7. Versions
-These terms apply version by version: a copy already distributed remains governed by the terms under which it was provided. Any change of terms results in a new license number.
- 
+
+5. Appropriate use
+Network Tools is intended for diagnosing and securing your own devices and networks, or those you are authorised to analyse. Using it for illegal purposes, to access a system without authorisation, or to harm third parties or infringe their rights is prohibited. The user is solely responsible for how they use it.
+
+6. Reservation against text and data mining and AI training
+The rights holder expressly reserves their rights against text and data mining (TDM) within the meaning of Directive (EU) 2019/790, and against any use of the software, its code, documentation or content to train, evaluate or feed an artificial intelligence model.
+
+7. Warranty and liability
+The software is provided "as is", without warranty of any kind, express or implied. The rights holder is not liable for any direct or indirect damage arising from its use, to the extent permitted by law.
+
+8. Third-party libraries
+Each library and data source remains subject to its own licence. The required notices appear in the tool's "Sources and licences" window and in docs/THIRD-PARTY-NOTICES.md.
+
+9. Versions
+These terms apply version by version: a copy that has been distributed remains governed by the terms under which it was provided. Any change of terms results in a new licence number. License v2 (tool version 3.5.5) replaces License v1: redistribution is no longer permitted, and attribution and appropriate use are specified.
