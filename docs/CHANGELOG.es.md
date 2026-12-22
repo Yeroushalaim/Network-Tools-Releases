@@ -4,6 +4,13 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.2.2 «Sparky» — 22/12/2026
+
+- Traducciones: inglés, español y catalán revisados. El español y el catalán le tratan igual en todas partes (de usted), y las comillas y la puntuación siguen el uso de cada idioma.
+- Barra de noticias: una fuente que no responde por un momento (Zataz) conserva sus últimos titulares en lugar de desaparecer.
+- WebView2 actualizado (navegador integrado del módulo Tor).
+- Módulos Gaming 1.0.23, Recursos compartidos 1.0.8, Routers 1.0.7 y Tor 1.0.17.
+
 ## 4.2.1 «Sparky» — 22/12/2026
 
 - Menú: número perfectamente centrado en su círculo.
