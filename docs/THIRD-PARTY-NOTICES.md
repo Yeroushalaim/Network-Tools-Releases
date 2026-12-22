@@ -247,6 +247,29 @@ https://github.com/stamparm/ipsum — by Miroslav Štampar, released under The U
 ### Emerging Threats compromised IPs (Traffic tab, address reputation, optional)
 https://rules.emergingthreats.net/blockrules/compromised-ips.txt — Proofpoint Emerging Threats. Third-party list distributed with ET Open, free to download and use under the GNU General Public License v2.0 according to Emerging Threats. Downloaded by each PC at most once a day and checked locally; not redistributed with Network Tools.
 
+### MonoTorrent 3.0.2, Mono.Nat 3.0.0 and ReusableTasks 4.0.0 (Torrent module)
+https://github.com/alanmcgovern/monotorrent — MIT License, embedded in the module file.
+
+Copyright (C) 2006 Alan McGovern, Olivier Dufour (MonoTorrent) · Copyright (C) 2006 Alan McGovern, 2007 Ben Motmans, 2013 Nicholas Terry (Mono.Nat) · Copyright (C) 2019 Alan McGovern (ReusableTasks)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
 ## Online services queried by Network Tools
 
 | Service | Used for | Terms |
@@ -275,6 +298,7 @@ Network Tools stands on the work of many people. Thank you to all the developers
 - **Material Design In XAML Toolkit** — James Willock, Mulholland Software and all its contributors — for the interface.
 - **Microsoft.Xaml.Behaviors** — Microsoft and its contributors — used by the interface.
 - **Microsoft WebView2** — for the built-in browser of the Tor module.
+- **MonoTorrent** — Alan McGovern and contributors — for the Torrent module.
 - **flag-icons** — Panayiotis Lipiridis and contributors — for the country flags.
 - **SGP.NET** — Colby Newman and contributors — for satellite predictions.
 - **Inter** — Rasmus Andersson and the Inter Project Authors — for the Aluminium theme typeface.
