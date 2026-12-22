@@ -4,6 +4,21 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.3.1 «Sparky» — 22/12/2026
+
+- Actualitzacions: el botó «Instal·la» torna a llegir sempre l'última llista; una llista trobada abans podia estar desfasada i fer fallar els mòduls.
+- Actualitzacions: cerca automàtica cada 6 hores en lloc d'un cop al dia.
+- Opcions › Actualitzacions: la llista es mostra sota els botons, a tota l'amplada.
+
+## 4.3.0 «Sparky» — 22/12/2026
+
+- Nou mòdul Supervisió: llocs web, servidors i dispositius provats de manera contínua (ping, port, pàgina web), fins i tot amb l'eina minimitzada. Alerta en cas de tall i quan torna, disponibilitat en 24 h, 7 i 30 dies, caducitat dels certificats, historial exportable.
+- Nou mòdul Torrent: fitxers .torrent i enllaços magnet, tria de fitxers, límits de velocitat, final de la compartició a la ràtio triada. Per defecte, el trànsit passa només per la VPN i s'atura si es talla.
+- Còpia de seguretat completa (Opcions › Dades): ajustos, serveis, amfitrions SSH, historials i supervisió en un sol fitxer, sense cap contrasenya; restauració al mateix PC o en un altre.
+- Actualització d'un sol cop: després d'actualitzar l'eina, els mòduls que l'esperaven s'actualitzen sols.
+- IPv6: pas a la prova de connexió, diagnòstic complet, adreces IPv6 dels dispositius a l'Escaneig de xarxa, tria IPv4 o IPv6 al Traceroute.
+- Interfície: Material Design 5.4. Tots els mòduls s'han recompilat (base 3.9) i s'actualitzen amb l'eina.
+
 ## 4.2.2 «Sparky» — 22/12/2026
 
 - Traduccions: anglès, espanyol i català revisats. L'espanyol i el català us tracten igual a tot arreu (de vós), i les cometes i la puntuació segueixen l'ús de cada llengua.
