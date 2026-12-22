@@ -4,6 +4,13 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 4.2.2 « Sparky » — 22/12/2026
+
+- Traductions : anglais, espagnol et catalan relus. L'espagnol et le catalan s'adressent partout à vous de la même façon (vouvoiement), les guillemets et la ponctuation suivent l'usage de chaque langue.
+- Barre défilante : un flux momentanément injoignable (Zataz) garde ses derniers titres au lieu de disparaître.
+- WebView2 à jour (navigateur intégré du module Tor).
+- Modules Gaming 1.0.23, Partages 1.0.8, Routeurs 1.0.7 et Tor 1.0.17.
+
 ## 4.2.1 « Sparky » — 22/12/2026
 
 - Menu : chiffre parfaitement centré dans son cercle.
