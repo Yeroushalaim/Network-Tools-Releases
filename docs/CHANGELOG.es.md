@@ -4,6 +4,17 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.1.0 «Phénix» (Microsoft Store) — 23/12/2026
+
+- Los mismos cambios que Sparky 4.4.1.
+
+## 4.4.1 «Sparky» — 23/12/2026
+
+- Búsqueda: campo redondeado con lupa y texto en el interior, y una cruz para borrar, en el menú de la izquierda y en el panel. Ctrl + F coloca el cursor en él desde cualquier página.
+- Menú de la izquierda: un clic en el título de un grupo (Red, Herramientas, Módulos) lo pliega o lo despliega; el estado se conserva. Plegado, muestra el total de sus alertas; abrir una de sus páginas lo despliega.
+- Menú de la izquierda: la flecha que pliega el menú vuelve a verse en el tema oscuro.
+- Ajustes dañados: una vez recuperados, el archivo se repara enseguida.
+
 ## 4.4.0.0 «Phénix» (Microsoft Store) — 23/12/2026
 
 - Servicios en línea: se pide su consentimiento antes de cualquier envío, como en Sparky 4.4.0.
