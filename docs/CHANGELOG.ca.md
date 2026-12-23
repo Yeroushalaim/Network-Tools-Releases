@@ -4,6 +4,17 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.3.0 «Phénix» (Microsoft Store) — 23/12/2026
+
+- Cap canvi visible: les actualitzacions arriben per la Store. Número alineat amb Sparky 4.4.3.
+
+## 4.4.3 «Sparky» — 23/12/2026
+
+- Opcions › Actualitzacions: l'estat i l'avanç de la baixada es mostren al costat dels botons.
+- Actualització: l'eina demana el vostre acord un cop baixat i verificat el fitxer, abans de tancar-se. Si responeu No, continua oberta i el fitxer es conserva fins que es tanqui.
+- L'instal·lador ara és visible durant l'actualització, en l'idioma de l'eina.
+- Instal·lador: les caselles «Crea una drecera al menú Inici» i «Crea una drecera a l'escriptori» conserven la vostra tria en les actualitzacions; desmarcar una casella treu la drecera.
+
 ## 4.4.2.0 «Phénix» (Microsoft Store) — 23/12/2026
 
 - El mateix canvi que Sparky 4.4.2.
