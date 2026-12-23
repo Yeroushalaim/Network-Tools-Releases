@@ -4,6 +4,17 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.3.0 «Phénix» (Microsoft Store) — 23/12/2026
+
+- Ningún cambio visible: las actualizaciones llegan por la Store. Número alineado con Sparky 4.4.3.
+
+## 4.4.3 «Sparky» — 23/12/2026
+
+- Opciones › Actualizaciones: el estado y el avance de la descarga se muestran junto a los botones.
+- Actualización: la herramienta pide su acuerdo una vez descargado y verificado el archivo, antes de cerrarse. Si responde No, sigue abierta y el archivo se guarda hasta que se cierre.
+- El instalador es ahora visible durante la actualización, en el idioma de la herramienta.
+- Instalador: las casillas «Crear un acceso directo en el menú Inicio» y «Crear un acceso directo en el escritorio» conservan su elección en las actualizaciones; desmarcar una casilla quita el acceso directo.
+
 ## 4.4.2.0 «Phénix» (Microsoft Store) — 23/12/2026
 
 - El mismo cambio que Sparky 4.4.2.
