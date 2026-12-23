@@ -4,6 +4,20 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.0.0 “Phénix” (Microsoft Store) — 23/12/2026
+
+- Online services: your consent is requested before anything is sent, as in Sparky 4.4.0.
+- Gaming mode: the tool no longer changes Windows notifications; buttons open Settings instead. Windows game settings that belong to your account are marked “set it in Windows Settings”.
+- Includes the changes of Sparky 4.2.2 to 4.3.1: full backup, IPv6, Monitoring module, Material Design 5.4, reviewed translations.
+
+## 4.4.0 “Sparky” — 23/12/2026
+
+- Online services: the tool asks for your consent before contacting any external service (public IP address, speed, news, maps, updates…). The list shows who receives what and when. With no answer or a refusal, nothing is sent and local features still work.
+- Options › Data: “Online services” switch to give or withdraw consent at any time, and “Show the list”.
+- Dashboard, “tabs” layout: “Search…” field on the right, before “Connection OK” (pages, modules, tools, settings). “wifi” also finds “Wi-Fi”.
+- Privacy policy completed: every service contacted is listed.
+- Modules Connections 1.3.6, DNS/WHOIS 1.0.6, Gaming 1.0.25, Firewall 1.0.13, VSAT pointing 1.0.9, Satellites 1.4.8, Monitoring 1.0.1, Tor 1.0.19, Traceroute 1.2.1 and Vulnerabilities 1.0.14 respect this consent (base 3.10).
+
 ## 4.3.1 “Sparky” — 22/12/2026
 
 - Updates: the “Install” button always reads the latest list again; a list found earlier could be out of date and make the modules fail.
