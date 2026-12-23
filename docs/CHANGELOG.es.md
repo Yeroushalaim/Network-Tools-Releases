@@ -4,6 +4,14 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.2.0 «Phénix» (Microsoft Store) — 23/12/2026
+
+- El mismo cambio que Sparky 4.4.2.
+
+## 4.4.2 «Sparky» — 23/12/2026
+
+- Menú de la izquierda: títulos de los grupos en el color del tema, con un icono y la flecha justo después; páginas con sangría detrás de una línea vertical.
+
 ## 4.4.1.0 «Phénix» (Microsoft Store) — 23/12/2026
 
 - Los mismos cambios que Sparky 4.4.1.
