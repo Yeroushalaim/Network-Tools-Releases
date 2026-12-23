@@ -4,6 +4,14 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.2.0 “Phénix” (Microsoft Store) — 23/12/2026
+
+- Same change as Sparky 4.4.2.
+
+## 4.4.2 “Sparky” — 23/12/2026
+
+- Left menu: group titles in the theme colour, with an icon and the arrow right after; pages indented behind a vertical line.
+
 ## 4.4.1.0 “Phénix” (Microsoft Store) — 23/12/2026
 
 - Same changes as Sparky 4.4.1.
