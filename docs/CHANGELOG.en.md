@@ -4,6 +4,17 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.1.0 “Phénix” (Microsoft Store) — 23/12/2026
+
+- Same changes as Sparky 4.4.1.
+
+## 4.4.1 “Sparky” — 23/12/2026
+
+- Search: rounded field with a magnifier and the text inside, and a cross to clear it, in the left menu and on the dashboard. Ctrl + F puts the cursor in it from any page.
+- Left menu: click a group title (Network, Tools, Modules) to collapse or expand it; the state is kept. When collapsed, it shows the total of its alerts; opening one of its pages expands it.
+- Left menu: the arrow that collapses the menu is visible again in the dark theme.
+- Damaged settings: once recovered, the file is repaired right away.
+
 ## 4.4.0.0 “Phénix” (Microsoft Store) — 23/12/2026
 
 - Online services: your consent is requested before anything is sent, as in Sparky 4.4.0.
