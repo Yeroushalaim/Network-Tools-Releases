@@ -4,6 +4,20 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.0.0 «Phénix» (Microsoft Store) — 23/12/2026
+
+- Servicios en línea: se pide su consentimiento antes de cualquier envío, como en Sparky 4.4.0.
+- Modo Gaming: la herramienta ya no cambia las notificaciones de Windows; hay botones hacia la Configuración. Los ajustes de juego de Windows que dependen de su cuenta se indican como «ajústelo en la Configuración de Windows».
+- Incluye las novedades de Sparky 4.2.2 a 4.3.1: copia de seguridad completa, IPv6, módulo Supervisión, Material Design 5.4 y traducciones revisadas.
+
+## 4.4.0 «Sparky» — 23/12/2026
+
+- Servicios en línea: la herramienta pide su consentimiento antes de contactar con un servicio externo (dirección IP pública, velocidad, noticias, mapas, actualizaciones…). La lista muestra quién recibe qué y cuándo. Sin respuesta o si lo rechaza, no se envía nada y las funciones locales siguen disponibles.
+- Opciones › Datos: interruptor «Servicios en línea» para dar o retirar el consentimiento en cualquier momento, y «Ver la lista».
+- Panel, presentación «pestañas»: campo «Buscar…» a la derecha, antes de «Conexión OK» (páginas, módulos, herramientas, ajustes). «wifi» también encuentra «Wi-Fi».
+- Política de privacidad completada: figuran todos los servicios contactados.
+- Los módulos Conexiones 1.3.6, DNS/WHOIS 1.0.6, Gaming 1.0.25, Cortafuegos 1.0.13, Apuntamiento VSAT 1.0.9, Satélites 1.4.8, Supervisión 1.0.1, Tor 1.0.19, Traceroute 1.2.1 y Vulnerabilidades 1.0.14 respetan este consentimiento (base 3.10).
+
 ## 4.3.1 «Sparky» — 22/12/2026
 
 - Actualizaciones: el botón «Instalar» vuelve a leer siempre la última lista; una lista encontrada antes podía estar anticuada y hacer fallar los módulos.
