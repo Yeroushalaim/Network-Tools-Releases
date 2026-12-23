@@ -4,6 +4,17 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.1.0 «Phénix» (Microsoft Store) — 23/12/2026
+
+- Els mateixos canvis que Sparky 4.4.1.
+
+## 4.4.1 «Sparky» — 23/12/2026
+
+- Cerca: camp arrodonit amb lupa i text a l'interior, i una creu per esborrar, al menú de l'esquerra i al tauler. Ctrl + F hi col·loca el cursor des de qualsevol pàgina.
+- Menú de l'esquerra: un clic al títol d'un grup (Xarxa, Eines, Mòduls) el plega o el desplega; l'estat es conserva. Plegat, mostra el total de les seves alertes; obrir una de les seves pàgines el desplega.
+- Menú de l'esquerra: la fletxa que plega el menú torna a ser visible en el tema fosc.
+- Configuració malmesa: un cop recuperada, el fitxer es repara de seguida.
+
 ## 4.4.0.0 «Phénix» (Microsoft Store) — 23/12/2026
 
 - Serveis en línia: es demana el vostre consentiment abans de qualsevol enviament, com a Sparky 4.4.0.
