@@ -4,6 +4,17 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.3.0 “Phénix” (Microsoft Store) — 23/12/2026
+
+- No visible change: updates come from the Store. Number aligned with Sparky 4.4.3.
+
+## 4.4.3 “Sparky” — 23/12/2026
+
+- Options › Updates: the status and the download progress are shown next to the buttons.
+- Update: the tool asks for your agreement once the file is downloaded and verified, before closing. If you answer No, it stays open and the file is kept until it closes.
+- The installer is now visible during the update, in the language of the tool.
+- Installer: the “Create a Start menu shortcut” and “Create a desktop shortcut” boxes keep your choice for later updates; unticking a box removes the shortcut.
+
 ## 4.4.2.0 “Phénix” (Microsoft Store) — 23/12/2026
 
 - Same change as Sparky 4.4.2.
