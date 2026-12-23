@@ -4,6 +4,20 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.0.0 «Phénix» (Microsoft Store) — 23/12/2026
+
+- Serveis en línia: es demana el vostre consentiment abans de qualsevol enviament, com a Sparky 4.4.0.
+- Mode Gaming: l'eina ja no canvia les notificacions de Windows; hi ha botons cap a la Configuració. Els ajustos de joc de Windows que depenen del vostre compte s'indiquen com a «ajusteu-ho a la Configuració de Windows».
+- Inclou les novetats de Sparky 4.2.2 a 4.3.1: còpia de seguretat completa, IPv6, mòdul Supervisió, Material Design 5.4 i traduccions revisades.
+
+## 4.4.0 «Sparky» — 23/12/2026
+
+- Serveis en línia: l'eina demana el vostre consentiment abans de contactar amb un servei extern (adreça IP pública, velocitat, notícies, mapes, actualitzacions…). La llista mostra qui rep què i quan. Sense resposta o si ho rebutgeu, no s'envia res i les funcions locals continuen disponibles.
+- Opcions › Dades: interruptor «Serveis en línia» per donar o retirar el consentiment en qualsevol moment, i «Veure la llista».
+- Tauler, presentació «pestanyes»: camp «Cerca…» a la dreta, abans de «Connexió OK» (pàgines, mòduls, eines, ajustos). «wifi» també troba «Wi-Fi».
+- Política de privadesa completada: hi figuren tots els serveis contactats.
+- Els mòduls Connexions 1.3.6, DNS/WHOIS 1.0.6, Gaming 1.0.25, Tallafoc 1.0.13, Apuntament VSAT 1.0.9, Satèl·lits 1.4.8, Supervisió 1.0.1, Tor 1.0.19, Traceroute 1.2.1 i Vulnerabilitats 1.0.14 respecten aquest consentiment (base 3.10).
+
 ## 4.3.1 «Sparky» — 22/12/2026
 
 - Actualitzacions: el botó «Instal·la» torna a llegir sempre l'última llista; una llista trobada abans podia estar desfasada i fer fallar els mòduls.
