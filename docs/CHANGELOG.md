@@ -4,6 +4,17 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.3.0 « Phénix » (Microsoft Store) — 23/12/2026
+
+- Aucun changement visible : les mises à jour passent par le Store. Numéro aligné sur Sparky 4.4.3.
+
+## 4.4.3 « Sparky » — 23/12/2026
+
+- Options › Mises à jour : l'état et l'avancement du téléchargement s'affichent à côté des boutons.
+- Mise à jour : l'outil demande votre accord une fois le fichier téléchargé et vérifié, avant de se fermer. Si vous répondez Non, il reste ouvert et le fichier est gardé jusqu'à sa fermeture.
+- L'installateur est maintenant visible pendant la mise à jour, dans la langue de l'outil.
+- Installateur : les cases « Créer un raccourci dans le menu Démarrer » et « Créer un raccourci sur le Bureau » reprennent votre choix aux mises à jour ; décocher une case retire le raccourci.
+
 ## 4.4.2.0 « Phénix » (Microsoft Store) — 23/12/2026
 
 - Même changement que Sparky 4.4.2.
