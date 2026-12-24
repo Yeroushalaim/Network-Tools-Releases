@@ -4,6 +4,12 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.4 «Sparky» — 24/12/2026
+
+- Opciones › Actualizaciones: los módulos tienen su propia línea, con su estado y un botón «Actualizar los módulos»; se actualizan sin la herramienta.
+- Nueva opción «Actualizar los módulos automáticamente» (desactivada por defecto): se descargan durante la búsqueda y se usan en el siguiente inicio.
+- Nueva opción «Recibir las versiones beta» (desactivada por defecto): betas de la herramienta y de los módulos; una versión estable más reciente se sigue ofreciendo.
+
 ## 4.4.3.0 «Phénix» (Microsoft Store) — 23/12/2026
 
 - Ningún cambio visible: las actualizaciones llegan por la Store. Número alineado con Sparky 4.4.3.
