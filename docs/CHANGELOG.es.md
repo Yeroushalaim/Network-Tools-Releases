@@ -4,6 +4,10 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.6 «Sparky» — 24/12/2026
+
+- Menú de la izquierda: el grupo «Red» se llama ahora «Inicio», con un icono de casa.
+
 ## 4.4.5 «Sparky» — 24/12/2026
 
 - Encabezado: el icono que avisa de una actualización vuelve a estar alineado con el número de versión.
