@@ -4,6 +4,10 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.5 «Sparky» — 24/12/2026
+
+- Encabezado: el icono que avisa de una actualización vuelve a estar alineado con el número de versión.
+
 ## 4.4.4 «Sparky» — 24/12/2026
 
 - Opciones › Actualizaciones: los módulos tienen su propia línea, con su estado y un botón «Actualizar los módulos»; se actualizan sin la herramienta.
