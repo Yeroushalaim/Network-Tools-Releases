@@ -4,6 +4,10 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.5 “Sparky” — 24/12/2026
+
+- Header: the icon that signals an update is aligned with the version number again.
+
 ## 4.4.4 “Sparky” — 24/12/2026
 
 - Options › Updates: modules have their own line, with their status and an “Update the modules” button; they update without the tool.
