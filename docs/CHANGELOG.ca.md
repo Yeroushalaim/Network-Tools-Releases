@@ -4,6 +4,10 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.5 «Sparky» — 24/12/2026
+
+- Capçalera: la icona que avisa d'una actualització torna a estar alineada amb el número de versió.
+
 ## 4.4.4 «Sparky» — 24/12/2026
 
 - Opcions › Actualitzacions: els mòduls tenen la seva pròpia línia, amb el seu estat i un botó «Actualitzar els mòduls»; s'actualitzen sense l'eina.
