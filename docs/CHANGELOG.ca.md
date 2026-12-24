@@ -4,6 +4,10 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.6 «Sparky» — 24/12/2026
+
+- Menú de l'esquerra: el grup «Xarxa» es diu ara «Inici», amb una icona de casa.
+
 ## 4.4.5 «Sparky» — 24/12/2026
 
 - Capçalera: la icona que avisa d'una actualització torna a estar alineada amb el número de versió.
