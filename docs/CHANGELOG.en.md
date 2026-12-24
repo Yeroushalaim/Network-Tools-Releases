@@ -4,6 +4,10 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.6 “Sparky” — 24/12/2026
+
+- Left menu: the “Network” group is now called “Home”, with a house icon.
+
 ## 4.4.5 “Sparky” — 24/12/2026
 
 - Header: the icon that signals an update is aligned with the version number again.
