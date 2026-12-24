@@ -4,6 +4,12 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.4 «Sparky» — 24/12/2026
+
+- Opcions › Actualitzacions: els mòduls tenen la seva pròpia línia, amb el seu estat i un botó «Actualitzar els mòduls»; s'actualitzen sense l'eina.
+- Nova opció «Actualitzar els mòduls automàticament» (desactivada per defecte): es baixen durant la cerca i s'utilitzen en el proper inici.
+- Nova opció «Rebre les versions beta» (desactivada per defecte): betes de l'eina i dels mòduls; una versió estable més recent es continua oferint.
+
 ## 4.4.3.0 «Phénix» (Microsoft Store) — 23/12/2026
 
 - Cap canvi visible: les actualitzacions arriben per la Store. Número alineat amb Sparky 4.4.3.
