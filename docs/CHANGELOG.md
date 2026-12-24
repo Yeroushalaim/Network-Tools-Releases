@@ -4,6 +4,10 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.6 « Sparky » — 24/12/2026
+
+- Menu à gauche : le groupe « Réseau » s'appelle maintenant « Accueil », avec une icône maison.
+
 ## 4.4.5 « Sparky » — 24/12/2026
 
 - En-tête : l'icône qui signale une mise à jour est de nouveau alignée sur le numéro de version.
