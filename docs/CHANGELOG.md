@@ -4,6 +4,10 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.5 « Sparky » — 24/12/2026
+
+- En-tête : l'icône qui signale une mise à jour est de nouveau alignée sur le numéro de version.
+
 ## 4.4.4 « Sparky » — 24/12/2026
 
 - Options › Mises à jour : les modules ont leur propre ligne, avec leur état et un bouton « Mettre à jour les modules » ; ils se mettent à jour sans l'outil.
