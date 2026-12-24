@@ -7,7 +7,7 @@
 <h1 align="center">Network Tools</h1>
 
 <p align="center"><b>Network diagnostics for Windows, in Material Design 3 style</b><br>
-Version 4.0.2 "Sparky" stable (GitHub) · Microsoft Store : "Phénix" · 2.4.32: previous version, fixes only</p>
+Stable version "Sparky": <a href="https://github.com/Yeroushalaim/Network-Tools-Releases/releases/latest">latest Release</a> (GitHub) · Microsoft Store : "Phénix" · 2.4.32: previous version, fixes only</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-F16E22?style=flat-square" alt="Windows 10 | 11">
@@ -87,7 +87,7 @@ Stable versions are published in the **[Network-Tools-Releases Releases](https:/
 
 The exe is not signed: on first launch, Windows may show "Windows protected your PC"; click "More info" then "Run anyway".
 
-**Version 2.4**: latest version 2.4.32 (PowerShell and Windows Forms), kept in the `v2.4.32` branch of the private repository and published as the `2.4.32` Release (ZIP, restricted access). It only receives fixes. Unzip, copy the `Network Tools` folder to `C:\Program Files`, then run `Network-Tools.lnk` (the shortcut points to that folder).
+**Version 2.4**: latest version 2.4.32 (PowerShell and Windows Forms), published as the `2.4.32` Release of the private repository (ZIP, restricted access). It only receives fixes. Unzip, copy the `Network Tools` folder to `C:\Program Files`, then run `Network-Tools.lnk` (the shortcut points to that folder).
 
 Settings, logs and reports are in `C:\ProgramData\Network Tools`, shared by all versions.
 
