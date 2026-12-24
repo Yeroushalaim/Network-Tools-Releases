@@ -4,6 +4,12 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.4 « Sparky » — 24/12/2026
+
+- Options › Mises à jour : les modules ont leur propre ligne, avec leur état et un bouton « Mettre à jour les modules » ; ils se mettent à jour sans l'outil.
+- Nouvelle option « Mettre à jour les modules automatiquement » (désactivée par défaut) : téléchargés pendant la recherche, utilisés au prochain démarrage.
+- Nouvelle option « Recevoir les versions bêta » (désactivée par défaut) : bêtas de l'outil et des modules ; une version stable plus récente reste proposée.
+
 ## 4.4.3.0 « Phénix » (Microsoft Store) — 23/12/2026
 
 - Aucun changement visible : les mises à jour passent par le Store. Numéro aligné sur Sparky 4.4.3.
