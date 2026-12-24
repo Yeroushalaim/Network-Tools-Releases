@@ -4,6 +4,12 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.4 “Sparky” — 24/12/2026
+
+- Options › Updates: modules have their own line, with their status and an “Update the modules” button; they update without the tool.
+- New option “Update the modules automatically” (off by default): downloaded during the search, used at the next start.
+- New option “Receive beta versions” (off by default): betas of the tool and of the modules; a newer stable version is still offered.
+
 ## 4.4.3.0 “Phénix” (Microsoft Store) — 23/12/2026
 
 - No visible change: updates come from the Store. Number aligned with Sparky 4.4.3.
