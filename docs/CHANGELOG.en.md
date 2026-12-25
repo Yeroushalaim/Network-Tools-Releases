@@ -4,6 +4,13 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.8 “Sparky” — 25/12/2026
+
+- Scrolling bar: the text no longer moves in one-pixel jumps.
+- Icon near the clock: the hover window appears at once, with smaller text and without the Windows title box.
+- After an update, the tool no longer restarts by itself for the modules: they are used the next time it opens (unless an installed module cannot load).
+- Faster restart; opening time written to the log.
+
 ## 4.4.7 “Sparky” — 25/12/2026
 
 - Dashboard: a network adapter no longer appears several times (“QoS Packet Scheduler”, “WFP…”): these internal Windows filters are ignored everywhere, including in the Options.
