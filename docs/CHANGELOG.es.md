@@ -4,6 +4,14 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.7 «Sparky» — 25/12/2026
+
+- Panel: una tarjeta de red ya no aparece varias veces («QoS Packet Scheduler», «WFP…»): estos filtros internos de Windows se descartan en todas partes, también en las Opciones.
+- Barra de desplazamiento: movimiento regular, sin tirones.
+- Opciones › Actualizaciones: la búsqueda se hace al abrir la página, que ya no está vacía; se muestra el número de la versión instalada y el botón «Actualizar los módulos» está a la derecha.
+- Nueva opción «Actualización automática» (desactivada por defecto): la nueva versión se descarga en cuanto se encuentra; la instalación siempre pide confirmación.
+- Módulo Gaming 1.0.26: el tráfico ya no se cuenta varias veces.
+
 ## 4.4.6 «Sparky» — 24/12/2026
 
 - Menú de la izquierda: el grupo «Red» se llama ahora «Inicio», con un icono de casa.
