@@ -4,6 +4,11 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.10 « Sparky » — 25/12/2026
+
+- Tableau de bord : « Trafic en direct » et « Ping continu » ne redessinent plus que ce qui change ; la petite saccade de la barre défilante, une fois par seconde environ, est réduite.
+- Fermeture de l'outil plus rapide : le module Serveurs ne cherche plus de règles de pare-feu à retirer quand aucun serveur n'a été démarré (Serveurs 1.1.14).
+
 ## 4.4.9 « Sparky » — 25/12/2026
 
 - Tableau de bord plus fluide : « Débit en direct » est beaucoup plus léger à afficher et suit le rythme de l'écran ; la barre défilante et les info-bulles ne sont plus ralenties.
