@@ -4,6 +4,11 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.9 «Sparky» — 25/12/2026
+
+- Tauler més fluid: «Cabal en directe» és molt més lleuger de mostrar i segueix el ritme de la pantalla; la barra de desplaçament i els missatges emergents ja no s'alenteixen.
+- «Cabal en directe» aturat amb el seu interruptor: l'animació s'atura de veritat.
+
 ## 4.4.8 «Sparky» — 25/12/2026
 
 - Barra de desplaçament: el text ja no avança a salts d'un píxel.
