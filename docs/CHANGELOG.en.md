@@ -4,6 +4,14 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.7 “Sparky” — 25/12/2026
+
+- Dashboard: a network adapter no longer appears several times (“QoS Packet Scheduler”, “WFP…”): these internal Windows filters are ignored everywhere, including in the Options.
+- Scrolling bar: smooth, steady movement.
+- Options › Updates: the search runs as soon as the page opens, so it is no longer empty; the installed version number is shown and the “Update the modules” button is on the right.
+- New option “Automatic update” (off by default): the new version is downloaded as soon as it is found; installing always asks for confirmation.
+- Gaming module 1.0.26: traffic is no longer counted several times.
+
 ## 4.4.6 “Sparky” — 24/12/2026
 
 - Left menu: the “Network” group is now called “Home”, with a house icon.
