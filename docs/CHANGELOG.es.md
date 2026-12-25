@@ -4,6 +4,12 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.11 «Sparky» — 26/12/2026
+
+- Barra de desplazamiento: el texto se mantiene nítido en movimiento y ya no parece vibrar; las velocidades se ajustan ligeramente según la pantalla.
+- Ventana Opciones: botón «Minimizar» eliminado.
+- «© 2026-2036 Yerou» en la parte inferior de la ventana y en las páginas creadas por la herramienta (Terminal 1.1.7).
+
 ## 4.4.10 « Sparky » — 25/12/2026
 
 - Panel: «Tráfico en directo» y «Ping continuo» solo redibujan lo que cambia; se reduce el pequeño tirón de la barra de desplazamiento, aproximadamente una vez por segundo.
