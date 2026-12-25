@@ -4,6 +4,11 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.9 “Sparky” — 25/12/2026
+
+- Smoother dashboard: “Live throughput” is much lighter to display and follows the screen's pace; the scrolling bar and tooltips are no longer slowed down.
+- “Live throughput” turned off with its switch: the animation really stops.
+
 ## 4.4.8 “Sparky” — 25/12/2026
 
 - Scrolling bar: the text no longer moves in one-pixel jumps.
