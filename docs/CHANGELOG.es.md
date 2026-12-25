@@ -4,6 +4,13 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.8 «Sparky» — 25/12/2026
+
+- Barra de desplazamiento: el texto ya no avanza a saltos de un píxel.
+- Icono junto al reloj: la ventana al pasar el ratón aparece enseguida, con un texto más pequeño y sin el recuadro de título de Windows.
+- Después de una actualización, la herramienta ya no se reinicia sola por los módulos: se usan en la siguiente apertura (salvo si un módulo instalado no puede cargarse).
+- Reinicio más rápido; el tiempo de apertura se anota en el registro.
+
 ## 4.4.7 «Sparky» — 25/12/2026
 
 - Panel: una tarjeta de red ya no aparece varias veces («QoS Packet Scheduler», «WFP…»): estos filtros internos de Windows se descartan en todas partes, también en las Opciones.
