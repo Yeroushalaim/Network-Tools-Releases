@@ -4,6 +4,14 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.7 «Sparky» — 25/12/2026
+
+- Tauler: una targeta de xarxa ja no apareix diverses vegades («QoS Packet Scheduler», «WFP…»): aquests filtres interns de Windows es descarten a tot arreu, també a les Opcions.
+- Barra de desplaçament: moviment regular, sense estrebades.
+- Opcions › Actualitzacions: la cerca es fa en obrir la pàgina, que ja no és buida; es mostra el número de la versió instal·lada i el botó «Actualitzar els mòduls» és a la dreta.
+- Nova opció «Actualització automàtica» (desactivada per defecte): la nova versió es baixa tan bon punt es troba; la instal·lació sempre demana confirmació.
+- Mòdul Gaming 1.0.26: el trànsit ja no es compta diverses vegades.
+
 ## 4.4.6 «Sparky» — 24/12/2026
 
 - Menú de l'esquerra: el grup «Xarxa» es diu ara «Inici», amb una icona de casa.
