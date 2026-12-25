@@ -4,6 +4,13 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.8 «Sparky» — 25/12/2026
+
+- Barra de desplaçament: el text ja no avança a salts d'un píxel.
+- Icona al costat del rellotge: la finestra en passar el ratolí apareix de seguida, amb un text més petit i sense el requadre de títol de Windows.
+- Després d'una actualització, l'eina ja no es reinicia sola pels mòduls: es fan servir en la següent obertura (excepte si un mòdul instal·lat no es pot carregar).
+- Reinici més ràpid; el temps d'obertura s'anota al registre.
+
 ## 4.4.7 «Sparky» — 25/12/2026
 
 - Tauler: una targeta de xarxa ja no apareix diverses vegades («QoS Packet Scheduler», «WFP…»): aquests filtres interns de Windows es descarten a tot arreu, també a les Opcions.
