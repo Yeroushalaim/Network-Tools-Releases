@@ -4,6 +4,12 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.11 «Sparky» — 26/12/2026
+
+- Barra de desplaçament: el text es manté nítid en moviment i ja no sembla vibrar; les velocitats s'ajusten lleugerament segons la pantalla.
+- Finestra Opcions: botó «Minimitza» eliminat.
+- «© 2026-2036 Yerou» a la part inferior de la finestra i a les pàgines creades per l'eina (Terminal 1.1.7).
+
 ## 4.4.10 « Sparky » — 25/12/2026
 
 - Tauler: «Trànsit en directe» i «Ping continu» només redibuixen el que canvia; es redueix la petita estrebada de la barra de desplaçament, aproximadament un cop per segon.
