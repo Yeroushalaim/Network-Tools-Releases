@@ -4,6 +4,12 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.11 « Sparky » — 26/12/2026
+
+- Barre défilante : le texte reste net en mouvement et ne semble plus vibrer ; les vitesses sont légèrement ajustées selon l'écran.
+- Fenêtre Options : bouton « Réduire » retiré.
+- « © 2026-2036 Yerou » en bas de la fenêtre et dans les pages créées par l'outil (Terminal 1.1.7).
+
 ## 4.4.10 « Sparky » — 25/12/2026
 
 - Tableau de bord : « Trafic en direct » et « Ping continu » ne redessinent plus que ce qui change ; la petite saccade de la barre défilante, une fois par seconde environ, est réduite.
