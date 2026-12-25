@@ -4,6 +4,11 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.10 « Sparky » — 25/12/2026
+
+- Dashboard: “Live traffic” and “Continuous ping” only redraw what changes; the small stutter of the scrolling bar, about once a second, is reduced.
+- The tool closes faster: the Servers module no longer looks for firewall rules to remove when no server was started (Servers 1.1.14).
+
 ## 4.4.9 “Sparky” — 25/12/2026
 
 - Smoother dashboard: “Live throughput” is much lighter to display and follows the screen's pace; the scrolling bar and tooltips are no longer slowed down.
