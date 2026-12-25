@@ -4,6 +4,11 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.10 « Sparky » — 25/12/2026
+
+- Panel: «Tráfico en directo» y «Ping continuo» solo redibujan lo que cambia; se reduce el pequeño tirón de la barra de desplazamiento, aproximadamente una vez por segundo.
+- Cierre de la herramienta más rápido: el módulo Servidores ya no busca reglas de firewall que retirar cuando no se ha iniciado ningún servidor (Servidores 1.1.14).
+
 ## 4.4.9 «Sparky» — 25/12/2026
 
 - Panel más fluido: «Caudal en directo» es mucho más ligero de mostrar y sigue el ritmo de la pantalla; la barra de desplazamiento y los mensajes emergentes ya no se ralentizan.
