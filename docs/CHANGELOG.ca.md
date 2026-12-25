@@ -4,6 +4,11 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.10 « Sparky » — 25/12/2026
+
+- Tauler: «Trànsit en directe» i «Ping continu» només redibuixen el que canvia; es redueix la petita estrebada de la barra de desplaçament, aproximadament un cop per segon.
+- Tancament de l'eina més ràpid: el mòdul Servidors ja no busca regles de tallafoc per retirar quan no s'ha iniciat cap servidor (Servidors 1.1.14).
+
 ## 4.4.9 «Sparky» — 25/12/2026
 
 - Tauler més fluid: «Cabal en directe» és molt més lleuger de mostrar i segueix el ritme de la pantalla; la barra de desplaçament i els missatges emergents ja no s'alenteixen.
