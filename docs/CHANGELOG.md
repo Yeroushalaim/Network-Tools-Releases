@@ -4,6 +4,14 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.7 « Sparky » — 25/12/2026
+
+- Tableau de bord : une carte réseau n'apparaît plus en plusieurs exemplaires (« QoS Packet Scheduler », « WFP… ») : ces filtres internes de Windows sont écartés partout, aussi dans les Options.
+- Barre défilante : défilement régulier, sans saccades.
+- Options › Mises à jour : la recherche se fait dès l'ouverture de la page, qui n'est plus vide ; numéro de la version installée affiché, bouton « Mettre à jour les modules » à droite.
+- Nouvelle option « Mise à jour automatique » (désactivée par défaut) : la nouvelle version est téléchargée dès qu'elle est trouvée ; l'installation demande toujours une confirmation.
+- Module Gaming 1.0.26 : le trafic n'est plus compté plusieurs fois.
+
 ## 4.4.6 « Sparky » — 24/12/2026
 
 - Menu à gauche : le groupe « Réseau » s'appelle maintenant « Accueil », avec une icône maison.
