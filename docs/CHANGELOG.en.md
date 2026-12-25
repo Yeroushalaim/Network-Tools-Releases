@@ -4,6 +4,12 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.11 “Sparky” — 26/12/2026
+
+- Scrolling bar: the text stays sharp while moving and no longer seems to vibrate; speeds are slightly adjusted to suit the screen.
+- Options window: “Minimize” button removed.
+- “© 2026-2036 Yerou” at the bottom of the window and in the pages created by the tool (Terminal 1.1.7).
+
 ## 4.4.10 « Sparky » — 25/12/2026
 
 - Dashboard: “Live traffic” and “Continuous ping” only redraw what changes; the small stutter of the scrolling bar, about once a second, is reduced.
