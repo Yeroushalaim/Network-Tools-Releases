@@ -4,6 +4,13 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.8 « Sparky » — 25/12/2026
+
+- Barre défilante : le texte n'avance plus par sauts d'un pixel.
+- Icône près de l'horloge : la fenêtre au survol s'affiche tout de suite, avec un texte plus petit et sans le cadre de titre de Windows.
+- Après une mise à jour, l'outil ne redémarre plus tout seul pour les modules : ils servent à l'ouverture suivante (sauf si un module installé ne peut pas se charger).
+- Redémarrage plus rapide ; durée d'ouverture notée dans le journal.
+
 ## 4.4.7 « Sparky » — 25/12/2026
 
 - Tableau de bord : une carte réseau n'apparaît plus en plusieurs exemplaires (« QoS Packet Scheduler », « WFP… ») : ces filtres internes de Windows sont écartés partout, aussi dans les Options.
