@@ -4,6 +4,11 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.9 « Sparky » — 25/12/2026
+
+- Tableau de bord plus fluide : « Débit en direct » est beaucoup plus léger à afficher et suit le rythme de l'écran ; la barre défilante et les info-bulles ne sont plus ralenties.
+- « Débit en direct » arrêté avec son interrupteur : l'animation s'arrête vraiment.
+
 ## 4.4.8 « Sparky » — 25/12/2026
 
 - Barre défilante : le texte n'avance plus par sauts d'un pixel.
