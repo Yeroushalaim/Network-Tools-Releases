@@ -4,6 +4,11 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.9 «Sparky» — 25/12/2026
+
+- Panel más fluido: «Caudal en directo» es mucho más ligero de mostrar y sigue el ritmo de la pantalla; la barra de desplazamiento y los mensajes emergentes ya no se ralentizan.
+- «Caudal en directo» detenido con su interruptor: la animación se para de verdad.
+
 ## 4.4.8 «Sparky» — 25/12/2026
 
 - Barra de desplazamiento: el texto ya no avanza a saltos de un píxel.
