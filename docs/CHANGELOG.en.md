@@ -4,6 +4,13 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.12 “Sparky” — 26/12/2026
+
+- Sharper text in Options, messages, tooltips and modules opened in a window; text and cards aligned to the screen's pixels.
+- Dashboard tiles: letters without colored fringes, titles very slightly smaller.
+- Scrolling bar: it no longer speeds up to catch up on a missed frame.
+- Matrix and Green Code themes: the character rain is much lighter to display.
+
 ## 4.4.11 “Sparky” — 26/12/2026
 
 - Scrolling bar: the text stays sharp while moving and no longer seems to vibrate; speeds are slightly adjusted to suit the screen.
