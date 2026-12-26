@@ -4,6 +4,12 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.13 «Sparky» — 26/12/2026
+
+- Pantalla demasiado pequeña (por ejemplo, un portátil de 1920 × 1080 al 175 %): ninguna ventana supera el espacio libre, sin contar la barra de tareas. Si falta espacio, el contenido se desplaza y los botones inferiores siguen visibles; el menú izquierdo pasa a iconos, sin cambiar su elección.
+- Nada cambia cuando todo cabe en la pantalla.
+- Barra de desplazamiento: velocidad correcta desde la apertura, incluso con un inicio cargado.
+
 ## 4.4.12 «Sparky» — 26/12/2026
 
 - Texto más nítido en Opciones, los mensajes, la información emergente y los módulos abiertos en una ventana; textos y tarjetas alineados con los píxeles de la pantalla.
