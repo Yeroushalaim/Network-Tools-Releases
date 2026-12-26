@@ -4,6 +4,12 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.5.1 “Sparky” — 26/12/2026
+
+- Tables: the colour bar on the left of each row (green, yellow, red, grey) is visible again, without shifting the rows.
+- Options window: page detached from the edges, larger help texts and switches, texts and buttons aligned.
+- Options › Updates: the new version number is no longer repeated next to the “Install” button.
+
 ## 4.5.0 “Sparky” — 26/12/2026
 
 - Torrent module 1.1.0: filters on the left with their number of torrents, coloured statuses, actions on several rows at once, Start and Pause filled when the action is possible.
