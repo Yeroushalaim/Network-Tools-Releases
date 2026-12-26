@@ -4,6 +4,11 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.6.0 «Sparky» — 26/12/2026
+
+- Mòdul Torrent 1.2.0: obertura dels enllaços magnet i dels fitxers .torrent des del Chrome, l'Edge o l'Explorador (configuració del mòdul, opció que s'activa). No s'afegeix res sense la vostra confirmació, i la vostra aplicació predeterminada només canvia si la canvieu al Windows.
+- Pregunta sobre els serveis en línia: «Accepta» i «Rebutja» no responen durant el primer segon, perquè un clic accidental no valgui com a acord; el registre anota com s'ha donat la resposta.
+
 ## 4.5.1 «Sparky» — 26/12/2026
 
 - Taules: la barra de color a l'esquerra de cada línia (verd, groc, vermell, gris) torna a veure's, sense desplaçar les línies.
