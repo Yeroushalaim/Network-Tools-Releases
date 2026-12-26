@@ -4,6 +4,11 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.6.0 «Sparky» — 26/12/2026
+
+- Módulo Torrent 1.2.0: apertura de los enlaces magnet y de los archivos .torrent desde Chrome, Edge o el Explorador (ajustes del módulo, opción que se activa). No se añade nada sin su confirmación, y su aplicación predeterminada solo cambia si la cambia en Windows.
+- Pregunta sobre los servicios en línea: «Aceptar» y «Rechazar» no responden durante el primer segundo, para que un clic accidental no valga como acuerdo; el registro anota cómo se dio la respuesta.
+
 ## 4.5.1 «Sparky» — 26/12/2026
 
 - Tablas: la barra de color a la izquierda de cada línea (verde, amarillo, rojo, gris) vuelve a verse, sin desplazar las líneas.
