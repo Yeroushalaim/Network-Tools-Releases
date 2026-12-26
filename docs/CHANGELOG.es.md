@@ -4,6 +4,11 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.7.0 «Sparky» — 27/12/2026
+
+- Módulo Torrent 1.3.0: nuevo mosaico «Trackers» debajo de los filtros. Muestra cada tracker, su número de torrents y si responde. Un clic deja solo sus torrents, además del filtro de arriba. La misma flecha pliega los dos mosaicos.
+- Módulo Torrent: un torrent de varios archivos movido a otra carpeta se encuentra siempre al volver a abrir la herramienta; antes, su carpeta a veces era incorrecta.
+
 ## 4.6.0 «Sparky» — 26/12/2026
 
 - Módulo Torrent 1.2.0: apertura de los enlaces magnet y de los archivos .torrent desde Chrome, Edge o el Explorador (ajustes del módulo, opción que se activa). No se añade nada sin su confirmación, y su aplicación predeterminada solo cambia si la cambia en Windows.
