@@ -4,6 +4,13 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.12 «Sparky» — 26/12/2026
+
+- Texto más nítido en Opciones, los mensajes, la información emergente y los módulos abiertos en una ventana; textos y tarjetas alineados con los píxeles de la pantalla.
+- Mosaicos del panel: letras sin bordes de color, títulos ligeramente más pequeños.
+- Barra de desplazamiento: ya no acelera para recuperar una imagen perdida.
+- Temas Matrix y Código Verde: la lluvia de caracteres es mucho más ligera de mostrar.
+
 ## 4.4.11 «Sparky» — 26/12/2026
 
 - Barra de desplazamiento: el texto se mantiene nítido en movimiento y ya no parece vibrar; las velocidades se ajustan ligeramente según la pantalla.
