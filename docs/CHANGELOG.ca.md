@@ -4,6 +4,13 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.12 «Sparky» — 26/12/2026
+
+- Text més nítid a Opcions, els missatges, la informació emergent i els mòduls oberts en una finestra; textos i targetes alineats amb els píxels de la pantalla.
+- Mosaics del tauler: lletres sense vores de color, títols lleugerament més petits.
+- Barra de desplaçament: ja no accelera per recuperar una imatge perduda.
+- Temes Matrix i Codi Verd: la pluja de caràcters és molt més lleugera de mostrar.
+
 ## 4.4.11 «Sparky» — 26/12/2026
 
 - Barra de desplaçament: el text es manté nítid en moviment i ja no sembla vibrar; les velocitats s'ajusten lleugerament segons la pantalla.
