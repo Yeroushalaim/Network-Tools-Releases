@@ -4,6 +4,12 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.13 «Sparky» — 26/12/2026
+
+- Pantalla massa petita (per exemple, un portàtil de 1920 × 1080 al 175 %): cap finestra supera l'espai lliure, sense comptar la barra de tasques. Si falta espai, el contingut es desplaça i els botons inferiors continuen visibles; el menú esquerre passa a icones, sense canviar la vostra elecció.
+- Res no canvia quan tot cap a la pantalla.
+- Barra de desplaçament: velocitat correcta des de l'obertura, fins i tot amb un inici carregat.
+
 ## 4.4.12 «Sparky» — 26/12/2026
 
 - Text més nítid a Opcions, els missatges, la informació emergent i els mòduls oberts en una finestra; textos i targetes alineats amb els píxels de la pantalla.
