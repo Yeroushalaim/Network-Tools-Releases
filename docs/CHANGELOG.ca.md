@@ -4,6 +4,18 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.5.0 «Sparky» — 26/12/2026
+
+- Mòdul Torrent 1.1.0: filtres a l'esquerra amb el nombre de torrents, estats en color, accions sobre diverses línies alhora, Inicia i Pausa plens quan l'acció és possible.
+- Torrent, clic dret: mou, canvia el nom, baixa en ordre, límits de velocitat, servidors de seguiment, cerca més fonts, verifica els fitxers, copia el nom o l'empremta, exporta el fitxer .torrent.
+- Torrent: petita finestra de seguiment sempre visible, botó per obrir el mòdul a la seva finestra, baixades en curs en passar per la icona al costat del rellotge.
+- Torrent: es pot deixar anar un fitxer .torrent a l'eina encara que sigui administrador; casella «Esborra també els fitxers baixats» en treure; l'obertura ja no bloqueja l'eina.
+- Barra lliscant: mateixa velocitat a totes les pestanyes, sigui quin sigui el ritme de la pantalla (60, 120 o 240 Hz).
+- Icona al costat del rellotge: contorn gris, tancament immediat, mesures en pausa no mostrades.
+- Tema Alumini en Segoe UI (Temes 1.1.6).
+- Obertura de l'eina: mòduls llegits alhora en lloc d'un darrere l'altre.
+- Taules: un clic dret tria la línia o conserva les línies ja triades.
+
 ## 4.4.13 «Sparky» — 26/12/2026
 
 - Pantalla massa petita (per exemple, un portàtil de 1920 × 1080 al 175 %): cap finestra supera l'espai lliure, sense comptar la barra de tasques. Si falta espai, el contingut es desplaça i els botons inferiors continuen visibles; el menú esquerre passa a icones, sense canviar la vostra elecció.
