@@ -4,6 +4,12 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 4.5.1 « Sparky » — 26/12/2026
+
+- Tableaux : la barre de couleur à gauche de chaque ligne (vert, jaune, rouge, gris) est de nouveau visible, sans décaler les lignes.
+- Fenêtre Options : page détachée des bords, textes d'aide et interrupteurs plus grands, textes et boutons alignés.
+- Options › Mises à jour : le numéro de la nouvelle version n'est plus répété à côté du bouton « Installer ».
+
 ## 4.5.0 « Sparky » — 26/12/2026
 
 - Module Torrent 1.1.0 : filtres à gauche avec leur nombre de torrents, états en couleur, actions sur plusieurs lignes à la fois, Démarrer et Pause pleins quand l'action est possible.
