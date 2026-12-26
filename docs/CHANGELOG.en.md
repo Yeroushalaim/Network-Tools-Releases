@@ -4,6 +4,18 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.5.0 “Sparky” — 26/12/2026
+
+- Torrent module 1.1.0: filters on the left with their number of torrents, coloured statuses, actions on several rows at once, Start and Pause filled when the action is possible.
+- Torrent, right-click: move, rename, download in order, speed limits, trackers, look for more peers, check the files, copy the name or info hash, export the .torrent file.
+- Torrent: small monitor window always visible, button to open the module in its own window, running downloads shown when hovering the icon near the clock.
+- Torrent: a .torrent file can be dropped into the tool even when it runs as administrator; “Also delete the downloaded files” check box when removing; opening no longer blocks the tool.
+- Scrolling bar: same speed on every tab, whatever the display rate of the screen (60, 120 or 240 Hz).
+- Icon near the clock: grey outline, closes immediately, paused measurements not shown.
+- Aluminium theme in Segoe UI (Themes 1.1.6).
+- Tool opening: modules read at the same time instead of one after another.
+- Tables: a right-click selects the row or keeps the rows already selected.
+
 ## 4.4.13 “Sparky” — 26/12/2026
 
 - Screen too small (for example a 1920 × 1080 laptop set to 175%): no window is larger than the free space, excluding the taskbar. If space is short, the content scrolls and the bottom buttons stay visible; the side menu switches to icons without changing your choice.
