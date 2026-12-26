@@ -4,6 +4,11 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.7.0 «Sparky» — 27/12/2026
+
+- Mòdul Torrent 1.3.0: nou mosaic «Trackers» sota els filtres. Mostra cada tracker, el seu nombre de torrents i si respon. Un clic deixa només els seus torrents, a més del filtre de dalt. La mateixa fletxa plega els dos mosaics.
+- Mòdul Torrent: un torrent de diversos fitxers mogut a una altra carpeta es troba sempre en tornar a obrir l'eina; abans, la seva carpeta de vegades era incorrecta.
+
 ## 4.6.0 «Sparky» — 26/12/2026
 
 - Mòdul Torrent 1.2.0: obertura dels enllaços magnet i dels fitxers .torrent des del Chrome, l'Edge o l'Explorador (configuració del mòdul, opció que s'activa). No s'afegeix res sense la vostra confirmació, i la vostra aplicació predeterminada només canvia si la canvieu al Windows.
