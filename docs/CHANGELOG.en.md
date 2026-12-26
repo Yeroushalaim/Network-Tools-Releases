@@ -4,6 +4,11 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.7.0 “Sparky” — 27/12/2026
+
+- Torrent module 1.3.0: new “Trackers” tile below the filters. It shows each tracker, its number of torrents and whether it answers. A click keeps only its torrents, on top of the filter above. The same arrow folds both tiles.
+- Torrent module: a torrent with several files moved to another folder is always found when the tool is reopened; before, its folder was sometimes wrong.
+
 ## 4.6.0 “Sparky” — 26/12/2026
 
 - Torrent module 1.2.0: open magnet links and .torrent files from Chrome, Edge or File Explorer (module settings, option to turn on). Nothing is added without your confirmation, and your default app only changes if you change it in Windows.
