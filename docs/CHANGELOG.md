@@ -4,6 +4,13 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.12 « Sparky » — 26/12/2026
+
+- Texte plus net dans les Options, les messages, les info-bulles et les modules ouverts dans une fenêtre ; textes et cartes alignés sur les pixels de l'écran.
+- Tuiles du tableau de bord : lettres sans franges de couleur, titres très légèrement plus petits.
+- Barre défilante : elle n'accélère plus pour rattraper une image manquée.
+- Thèmes Matrix et Code Vert : la pluie de caractères est beaucoup plus légère à afficher.
+
 ## 4.4.11 « Sparky » — 26/12/2026
 
 - Barre défilante : le texte reste net en mouvement et ne semble plus vibrer ; les vitesses sont légèrement ajustées selon l'écran.
