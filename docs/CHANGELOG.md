@@ -4,6 +4,18 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 4.5.0 « Sparky » — 26/12/2026
+
+- Module Torrent 1.1.0 : filtres à gauche avec leur nombre de torrents, états en couleur, actions sur plusieurs lignes à la fois, Démarrer et Pause pleins quand l'action est possible.
+- Torrent, clic droit : déplacer, renommer, télécharger dans l'ordre, limites de débit, serveurs de suivi, chercher d'autres sources, vérifier les fichiers, copier le nom ou l'empreinte, exporter le fichier .torrent.
+- Torrent : petite fenêtre de suivi toujours visible, bouton pour ouvrir le module dans sa fenêtre, téléchargements en cours au survol de l'icône près de l'horloge.
+- Torrent : un fichier .torrent peut être déposé dans l'outil même quand il est administrateur ; case « Effacer aussi les fichiers téléchargés » au retrait ; l'ouverture ne bloque plus l'outil.
+- Barre défilante : même vitesse sur tous les onglets, quel que soit le rythme d'affichage de l'écran (60, 120 ou 240 Hz).
+- Icône près de l'horloge : contour gris, fermeture immédiate, mesures en pause non affichées.
+- Thème Aluminium en Segoe UI (Thèmes 1.1.6).
+- Ouverture de l'outil : modules lus en même temps au lieu de l'un après l'autre.
+- Tableaux : un clic droit choisit la ligne ou garde les lignes déjà choisies.
+
 ## 4.4.13 « Sparky » — 26/12/2026
 
 - Écran trop petit (par exemple un portable en 1920 × 1080 réglé à 175 %) : aucune fenêtre n'est plus grande que la place libre, barre des tâches déduite. Si la place manque, le contenu défile et les boutons du bas restent visibles ; le menu de gauche passe en icônes, sans changer votre choix.
