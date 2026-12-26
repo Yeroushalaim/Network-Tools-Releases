@@ -4,6 +4,12 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.13 « Sparky » — 26/12/2026
+
+- Écran trop petit (par exemple un portable en 1920 × 1080 réglé à 175 %) : aucune fenêtre n'est plus grande que la place libre, barre des tâches déduite. Si la place manque, le contenu défile et les boutons du bas restent visibles ; le menu de gauche passe en icônes, sans changer votre choix.
+- Rien ne change quand tout tient à l'écran.
+- Barre défilante : vitesse juste dès l'ouverture, même quand le démarrage est chargé.
+
 ## 4.4.12 « Sparky » — 26/12/2026
 
 - Texte plus net dans les Options, les messages, les info-bulles et les modules ouverts dans une fenêtre ; textes et cartes alignés sur les pixels de l'écran.
