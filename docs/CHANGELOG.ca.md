@@ -4,6 +4,12 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.5.1 «Sparky» — 26/12/2026
+
+- Taules: la barra de color a l'esquerra de cada línia (verd, groc, vermell, gris) torna a veure's, sense desplaçar les línies.
+- Finestra Opcions: pàgina separada de les vores, textos d'ajuda i interruptors més grans, textos i botons alineats.
+- Opcions › Actualitzacions: el número de la nova versió ja no es repeteix al costat del botó «Instal·la».
+
 ## 4.5.0 «Sparky» — 26/12/2026
 
 - Mòdul Torrent 1.1.0: filtres a l'esquerra amb el nombre de torrents, estats en color, accions sobre diverses línies alhora, Inicia i Pausa plens quan l'acció és possible.
