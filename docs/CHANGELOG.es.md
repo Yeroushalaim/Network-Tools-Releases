@@ -4,6 +4,12 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.5.1 «Sparky» — 26/12/2026
+
+- Tablas: la barra de color a la izquierda de cada línea (verde, amarillo, rojo, gris) vuelve a verse, sin desplazar las líneas.
+- Ventana Opciones: página separada de los bordes, textos de ayuda e interruptores más grandes, textos y botones alineados.
+- Opciones › Actualizaciones: el número de la nueva versión ya no se repite junto al botón «Instalar».
+
 ## 4.5.0 «Sparky» — 26/12/2026
 
 - Módulo Torrent 1.1.0: filtros a la izquierda con su número de torrents, estados en color, acciones sobre varias líneas a la vez, Iniciar y Pausa rellenos cuando la acción es posible.
