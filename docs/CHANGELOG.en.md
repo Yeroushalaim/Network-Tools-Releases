@@ -4,6 +4,12 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.4.13 “Sparky” — 26/12/2026
+
+- Screen too small (for example a 1920 × 1080 laptop set to 175%): no window is larger than the free space, excluding the taskbar. If space is short, the content scrolls and the bottom buttons stay visible; the side menu switches to icons without changing your choice.
+- Nothing changes when everything fits on the screen.
+- Scrolling bar: correct speed right from opening, even when startup is busy.
+
 ## 4.4.12 “Sparky” — 26/12/2026
 
 - Sharper text in Options, messages, tooltips and modules opened in a window; text and cards aligned to the screen's pixels.
