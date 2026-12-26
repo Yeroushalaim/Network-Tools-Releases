@@ -4,6 +4,11 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.6.0 “Sparky” — 26/12/2026
+
+- Torrent module 1.2.0: open magnet links and .torrent files from Chrome, Edge or File Explorer (module settings, option to turn on). Nothing is added without your confirmation, and your default app only changes if you change it in Windows.
+- Question about online services: “Accept” and “Refuse” do not respond during the first second, so that an accidental click does not count as consent; the log records how the answer was given.
+
 ## 4.5.1 “Sparky” — 26/12/2026
 
 - Tables: the colour bar on the left of each row (green, yellow, red, grey) is visible again, without shifting the rows.
