@@ -4,6 +4,12 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.7.1 “Sparky” — 27/12/2026
+
+- Torrent module 1.3.1: in the “Trackers” tile, a line separates the filters from the servers, and a “Servers” row folds or unfolds their list. When folded, the chosen server stays visible.
+- Torrent module: the text below the tile no longer exceeds its width, and a sentence in the settings is aligned.
+- Modules: up to three modules at the top (side menu) or pinned as tabs, instead of two.
+
 ## 4.7.0 “Sparky” — 27/12/2026
 
 - Torrent module 1.3.0: new “Trackers” tile below the filters. It shows each tracker, its number of torrents and whether it answers. A click keeps only its torrents, on top of the filter above. The same arrow folds both tiles.
