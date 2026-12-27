@@ -4,6 +4,12 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 4.7.1 « Sparky » — 27/12/2026
+
+- Module Torrent 1.3.1 : dans la tuile « Trackers », un trait sépare les filtres des serveurs, et une ligne « Serveurs » replie ou déplie leur liste. Liste repliée, le serveur choisi reste affiché.
+- Module Torrent : le texte sous la tuile ne dépasse plus sa largeur, et une phrase des réglages est alignée.
+- Modules : trois modules au plus en tête (menu à gauche) ou épinglés comme onglets, au lieu de deux.
+
 ## 4.7.0 « Sparky » — 27/12/2026
 
 - Module Torrent 1.3.0 : nouvelle tuile « Trackers » sous les filtres. Elle montre chaque tracker, son nombre de torrents et s'il répond. Un clic ne garde que ses torrents, en plus du filtre du haut. La même flèche replie les deux tuiles.
