@@ -4,6 +4,14 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 4.8.0 « Sparky » — 27/12/2026
+
+- Taille de l'affichage (Options › Apparence) : Auto, 100, 90, 80 ou 70 %. En Auto, l'outil se réduit seul quand l'écran est trop petit (par exemple un portable en 1920 × 1080 réglé à 175 %), et le texte reste net. Rien ne change quand tout tient à l'écran.
+- Couleur, thème clair ou sombre, thèmes supplémentaires, logo et animation : appliqués tout de suite, sans fermer l'outil ni les Options. Un test ou un téléchargement en cours continue.
+- Langue, présentation et barre de titre : les Options se rouvrent toutes seules au même endroit.
+- « Masquer la barre de titre Windows » est maintenant dans Options › Apparence.
+- Modules Torrent, Vulnérabilités et Pointage VSAT : petites fenêtres bien placées quand l'outil est réduit.
+
 ## 4.7.1 « Sparky » — 27/12/2026
 
 - Module Torrent 1.3.1 : dans la tuile « Trackers », un trait sépare les filtres des serveurs, et une ligne « Serveurs » replie ou déplie leur liste. Liste repliée, le serveur choisi reste affiché.
