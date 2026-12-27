@@ -4,6 +4,14 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.8.0 “Sparky” — 27/12/2026
+
+- Display size (Options › Appearance): Auto, 100, 90, 80 or 70%. In Auto, the tool gets smaller by itself when the screen is too small (for example a 1920 × 1080 laptop set to 175%), and the text stays sharp. Nothing changes when everything fits on the screen.
+- Color, light or dark theme, additional themes, logo and animation: applied right away, without closing the tool or the Options. A running test or download continues.
+- Language, layout and title bar: the Options reopen by themselves in the same place.
+- “Hide the Windows title bar” is now in Options › Appearance.
+- Torrent, Vulnerabilities and VSAT Pointing modules: small windows placed correctly when the tool is reduced.
+
 ## 4.7.1 “Sparky” — 27/12/2026
 
 - Torrent module 1.3.1: in the “Trackers” tile, a line separates the filters from the servers, and a “Servers” row folds or unfolds their list. When folded, the chosen server stays visible.
