@@ -4,6 +4,12 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.7.1 «Sparky» — 27/12/2026
+
+- Mòdul Torrent 1.3.1: al mosaic «Trackers», una línia separa els filtres dels servidors, i una fila «Servidors» plega o desplega la llista. Amb la llista plegada, el servidor triat continua visible.
+- Mòdul Torrent: el text sota el mosaic ja no en supera l'amplada, i una frase de la configuració queda alineada.
+- Mòduls: fins a tres mòduls al capdavant (menú lateral) o fixats com a pestanyes, en lloc de dos.
+
 ## 4.7.0 «Sparky» — 27/12/2026
 
 - Mòdul Torrent 1.3.0: nou mosaic «Trackers» sota els filtres. Mostra cada tracker, el seu nombre de torrents i si respon. Un clic deixa només els seus torrents, a més del filtre de dalt. La mateixa fletxa plega els dos mosaics.
