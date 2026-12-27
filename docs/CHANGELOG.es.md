@@ -4,6 +4,14 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.8.0 «Sparky» — 27/12/2026
+
+- Tamaño de la interfaz (Opciones › Apariencia): Auto, 100, 90, 80 o 70 %. En Auto, la herramienta se reduce sola cuando la pantalla es demasiado pequeña (por ejemplo, un portátil de 1920 × 1080 al 175 %), y el texto sigue nítido. Nada cambia cuando todo cabe en la pantalla.
+- Color, tema claro u oscuro, temas adicionales, logotipo y animación: se aplican al momento, sin cerrar la herramienta ni las Opciones. Una prueba o una descarga en curso continúa.
+- Idioma, presentación y barra de título: las Opciones se vuelven a abrir solas en el mismo sitio.
+- «Ocultar la barra de título de Windows» está ahora en Opciones › Apariencia.
+- Módulos Torrent, Vulnerabilidades y Apuntamiento VSAT: ventanas pequeñas bien colocadas cuando la herramienta está reducida.
+
 ## 4.7.1 «Sparky» — 27/12/2026
 
 - Módulo Torrent 1.3.1: en el mosaico «Trackers», una línea separa los filtros de los servidores, y una fila «Servidores» pliega o despliega su lista. Con la lista plegada, el servidor elegido sigue visible.
