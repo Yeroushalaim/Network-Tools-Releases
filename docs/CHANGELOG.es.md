@@ -4,6 +4,12 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.7.1 «Sparky» — 27/12/2026
+
+- Módulo Torrent 1.3.1: en el mosaico «Trackers», una línea separa los filtros de los servidores, y una fila «Servidores» pliega o despliega su lista. Con la lista plegada, el servidor elegido sigue visible.
+- Módulo Torrent: el texto debajo del mosaico ya no supera su anchura, y una frase de los ajustes queda alineada.
+- Módulos: hasta tres módulos al principio (menú lateral) o fijados como pestañas, en lugar de dos.
+
 ## 4.7.0 «Sparky» — 27/12/2026
 
 - Módulo Torrent 1.3.0: nuevo mosaico «Trackers» debajo de los filtros. Muestra cada tracker, su número de torrents y si responde. Un clic deja solo sus torrents, además del filtro de arriba. La misma flecha pliega los dos mosaicos.
