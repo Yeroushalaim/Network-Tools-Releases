@@ -4,6 +4,14 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.8.0 «Sparky» — 27/12/2026
+
+- Mida de la interfície (Opcions › Aparença): Auto, 100, 90, 80 o 70 %. En Auto, l'eina es redueix sola quan la pantalla és massa petita (per exemple, un portàtil de 1920 × 1080 al 175 %), i el text continua nítid. Res no canvia quan tot cap a la pantalla.
+- Color, tema clar o fosc, temes addicionals, logotip i animació: s'apliquen de seguida, sense tancar l'eina ni les Opcions. Una prova o una baixada en curs continua.
+- Idioma, presentació i barra de títol: les Opcions es tornen a obrir soles al mateix lloc.
+- «Amaga la barra de títol del Windows» és ara a Opcions › Aparença.
+- Mòduls Torrent, Vulnerabilitats i Apuntament VSAT: finestres petites ben col·locades quan l'eina està reduïda.
+
 ## 4.7.1 «Sparky» — 27/12/2026
 
 - Mòdul Torrent 1.3.1: al mosaic «Trackers», una línia separa els filtres dels servidors, i una fila «Servidors» plega o desplega la llista. Amb la llista plegada, el servidor triat continua visible.
