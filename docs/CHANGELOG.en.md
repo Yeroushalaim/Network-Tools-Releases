@@ -4,6 +4,15 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.9.0 “Sparky” — 01/01/2027
+
+- Icon next to the clock: the information card can be pinned. It then stays displayed, can be moved with the mouse and returns to its place the next time the tool opens. Right-click the card to move it back near the clock or open the tool.
+- New option “Information card near the clock” (Options › Appearance). When off, the Windows tooltip gives the name of the tool and its version.
+- The small empty rectangle shown by Windows when hovering over the icon displays the name of the tool again.
+- Desktop and Start menu shortcuts: if the tool is already open, its window is shown, without another Windows authorization.
+- Options › Modules: a module's buttons fit on a single line, as icons with tooltips; “Install” and “Uninstall” keep their text.
+- “Detach the tab” becomes “Detach the module”.
+
 ## 4.8.0 “Sparky” — 27/12/2026
 
 - Display size (Options › Appearance): Auto, 100, 90, 80 or 70%. In Auto, the tool gets smaller by itself when the screen is too small (for example a 1920 × 1080 laptop set to 175%), and the text stays sharp. Nothing changes when everything fits on the screen.
