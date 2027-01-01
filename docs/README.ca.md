@@ -44,7 +44,7 @@ Les rajoles Wi-Fi, targetes i VPN porten un interruptor: connectar o desconnecta
 - Quatre colors dominants, cadascun amb el seu logotip i la seva icona.
 - Tema clar, fosc o automàtic (el de Windows).
 - Francès, espanyol, català i anglès.
-- Icona al costat del rellotge: velocitats i ping continu a la informació emergent, inici amagat amb Windows opcional.
+- Icona al costat del rellotge: targeta amb velocitats i ping continu, que es pot fixar on vulgueu, inici amagat amb Windows opcional.
 
 ## 🧰 Funcions
 
