@@ -44,7 +44,7 @@ Los mosaicos Wi-Fi, tarjetas y VPN llevan un interruptor: conectar o desconectar
 - Cuatro colores dominantes, cada uno con su logotipo y su icono.
 - Tema claro, oscuro o automático (el de Windows).
 - Francés, español, catalán e inglés.
-- Icono junto al reloj: velocidades y ping continuo en la información sobre herramientas, inicio oculto con Windows opcional.
+- Icono junto al reloj: tarjeta con velocidades y ping continuo, que se puede fijar donde quiera, inicio oculto con Windows opcional.
 
 ## 🧰 Funciones
 
