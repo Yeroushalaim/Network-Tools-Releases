@@ -4,6 +4,15 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.9.0 «Sparky» — 01/01/2027
+
+- Icona al costat del rellotge: la targeta d'informació es pot fixar. Llavors es manté visible, es mou amb el ratolí i recupera el seu lloc la propera vegada que s'obre l'eina. Clic dret a la targeta: tornar-la a posar al costat del rellotge o obrir l'eina.
+- Nova opció «Targeta d'informació al costat del rellotge» (Opcions › Aparença). Si està desactivada, Windows mostra el nom de l'eina i la versió.
+- El petit rectangle buit que Windows mostrava en passar el ratolí sobre la icona torna a mostrar el nom de l'eina.
+- Dreceres de l'escriptori i del menú Inici: si l'eina ja està oberta, se'n mostra la finestra, sense cap altra autorització de Windows.
+- Opcions › Mòduls: els botons d'un mòdul caben en una sola línia, com a icones amb descripció; «Instal·la» i «Desinstal·la» conserven el text.
+- «Desancora la pestanya» passa a ser «Desancora el mòdul».
+
 ## 4.8.0 «Sparky» — 27/12/2026
 
 - Mida de la interfície (Opcions › Aparença): Auto, 100, 90, 80 o 70 %. En Auto, l'eina es redueix sola quan la pantalla és massa petita (per exemple, un portàtil de 1920 × 1080 al 175 %), i el text continua nítid. Res no canvia quan tot cap a la pantalla.
