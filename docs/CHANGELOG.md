@@ -4,6 +4,15 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 4.9.0 « Sparky » — 01/01/2027
+
+- Icône près de l'horloge : la carte d'informations peut être épinglée. Elle reste alors affichée, se déplace à la souris et retrouve sa place à l'ouverture suivante. Clic droit sur la carte : la remettre près de l'horloge, ou ouvrir l'outil.
+- Nouvelle option « Carte d'informations près de l'horloge » (Options › Apparence). Désactivée, l'info-bulle de Windows donne le nom de l'outil et sa version.
+- Le petit rectangle vide affiché par Windows au survol de l'icône montre de nouveau le nom de l'outil.
+- Raccourcis du Bureau et du menu Démarrer : si l'outil est déjà ouvert, sa fenêtre est montrée, sans nouvelle autorisation de Windows.
+- Options › Modules : les boutons d'un module tiennent sur une seule ligne, en icônes avec info-bulle ; « Installer » et « Désinstaller » gardent leur texte.
+- « Détacher l'onglet » devient « Détacher le module ».
+
 ## 4.8.0 « Sparky » — 27/12/2026
 
 - Taille de l'affichage (Options › Apparence) : Auto, 100, 90, 80 ou 70 %. En Auto, l'outil se réduit seul quand l'écran est trop petit (par exemple un portable en 1920 × 1080 réglé à 175 %), et le texte reste net. Rien ne change quand tout tient à l'écran.
