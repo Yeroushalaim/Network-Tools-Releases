@@ -44,7 +44,7 @@ The Wi-Fi, adapter and VPN tiles have a switch: connect or disconnect Wi-Fi, ena
 - Four main colours, each with a matching logo and icon.
 - Light, dark or automatic theme (Windows' own).
 - French, Spanish, Catalan and English.
-- Icon next to the clock: throughput and continuous ping in the tooltip, optional hidden start with Windows.
+- Icon next to the clock: card with throughput and continuous ping that you can pin anywhere, optional hidden start with Windows.
 
 ## 🧰 Features
 
