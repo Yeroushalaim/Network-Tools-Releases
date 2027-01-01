@@ -44,7 +44,7 @@ Les tuiles Wi-Fi, cartes et VPN portent un interrupteur : connecter ou déconnec
 - Quatre couleurs dominantes, avec un logo et une icône assortis à chacune.
 - Thème clair, sombre, ou automatique (celui de Windows).
 - Français, espagnol, catalan et anglais.
-- Icône près de l'horloge : débits et ping continu en info-bulle, démarrage caché avec Windows possible.
+- Icône près de l'horloge : carte avec débits et ping continu, à épingler où vous voulez, démarrage caché avec Windows possible.
 
 ## 🧰 Fonctions
 
