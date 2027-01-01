@@ -4,6 +4,15 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.9.0 «Sparky» — 01/01/2027
+
+- Icono junto al reloj: la tarjeta de información se puede fijar. Entonces permanece visible, se mueve con el ratón y recupera su sitio la próxima vez que se abre la herramienta. Clic derecho en la tarjeta: volver a colocarla junto al reloj o abrir la herramienta.
+- Nueva opción «Tarjeta de información junto al reloj» (Opciones › Apariencia). Si está desactivada, Windows muestra el nombre de la herramienta y su versión.
+- El pequeño rectángulo vacío que Windows mostraba al pasar el ratón sobre el icono vuelve a mostrar el nombre de la herramienta.
+- Accesos directos del escritorio y del menú Inicio: si la herramienta ya está abierta, se muestra su ventana, sin otra autorización de Windows.
+- Opciones › Módulos: los botones de un módulo caben en una sola línea, como iconos con descripción; «Instalar» y «Desinstalar» conservan su texto.
+- «Desanclar la pestaña» pasa a ser «Desanclar el módulo».
+
 ## 4.8.0 «Sparky» — 27/12/2026
 
 - Tamaño de la interfaz (Opciones › Apariencia): Auto, 100, 90, 80 o 70 %. En Auto, la herramienta se reduce sola cuando la pantalla es demasiado pequeña (por ejemplo, un portátil de 1920 × 1080 al 175 %), y el texto sigue nítido. Nada cambia cuando todo cabe en la pantalla.
