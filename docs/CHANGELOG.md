@@ -4,6 +4,13 @@
 
 Contact : admin-network-tools@alejandro-nicolas.fr
 
+## 4.10.0 « Sparky » — 02/01/2027
+
+- Options › Mises à jour : un seul bloc pour l'outil et ses modules, avec l'heure de la dernière recherche et un seul bouton, « Tout mettre à jour » ou « Redémarrer maintenant ». Une seule option « Installer les mises à jour automatiquement » remplace les deux précédentes ; l'outil demande toujours votre accord avant de se fermer.
+- Icône près de l'horloge : le menu du clic droit prend les couleurs de l'outil et des bords arrondis. Nouvelles entrées : analyser maintenant, copier mon IP publique, épingler la carte, rechercher une mise à jour, options.
+- Nouvelle catégorie Options › Onglets : chaque page du groupe Outils et chaque module s'affiche ou se masque. Les pages du groupe Accueil, Trafic compris, restent toujours affichées.
+- Groupe Outils dans un nouvel ordre : Scan réseau, Mots de passe, Outils, Liens utiles, Réparation.
+
 ## 4.9.0 « Sparky » — 01/01/2027
 
 - Icône près de l'horloge : la carte d'informations peut être épinglée. Elle reste alors affichée, se déplace à la souris et retrouve sa place à l'ouverture suivante. Clic droit sur la carte : la remettre près de l'horloge, ou ouvrir l'outil.
