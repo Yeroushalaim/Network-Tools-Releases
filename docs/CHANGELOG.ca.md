@@ -4,6 +4,13 @@
 
 Contacte: admin-network-tools@alejandro-nicolas.fr
 
+## 4.10.0 «Sparky» — 02/01/2027
+
+- Opcions › Actualitzacions: un sol bloc per a l'eina i els seus mòduls, amb l'hora de l'última cerca i un sol botó, «Actualitza-ho tot» o «Reinicia ara». Una sola opció, «Instal·lar les actualitzacions automàticament», substitueix les dues anteriors; l'eina sempre demana el vostre acord abans de tancar-se.
+- Icona al costat del rellotge: el menú del clic dret té els colors de l'eina i vores arrodonides. Noves entrades: analitzar ara, copiar la meva IP pública, fixar la targeta, cercar actualitzacions, opcions.
+- Nova categoria Opcions › Pestanyes: cada pàgina del grup Eines i cada mòdul es pot mostrar o amagar. Les pàgines del grup Inici, Trànsit inclòs, sempre es mostren.
+- Grup Eines en un nou ordre: Escaneig de xarxa, Contrasenyes, Eines, Enllaços útils, Reparació.
+
 ## 4.9.0 «Sparky» — 01/01/2027
 
 - Icona al costat del rellotge: la targeta d'informació es pot fixar. Llavors es manté visible, es mou amb el ratolí i recupera el seu lloc la propera vegada que s'obre l'eina. Clic dret a la targeta: tornar-la a posar al costat del rellotge o obrir l'eina.
