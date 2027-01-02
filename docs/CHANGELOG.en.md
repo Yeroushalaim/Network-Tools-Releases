@@ -4,6 +4,13 @@
 
 Contact: admin-network-tools@alejandro-nicolas.fr
 
+## 4.10.0 “Sparky” — 02/01/2027
+
+- Options › Updates: a single block for the tool and its modules, with the time of the last check and a single button, “Update all” or “Restart now”. A single option, “Install updates automatically”, replaces the previous two; the tool always asks for your consent before closing.
+- Icon next to the clock: the right-click menu now has the colours of the tool and rounded corners. New entries: analyze now, copy my public IP, pin the card, check for updates, options.
+- New category Options › Tabs: each page of the Tools group and each module can be shown or hidden. The pages of the Home group, Traffic included, are always shown.
+- Tools group in a new order: Network scan, Passwords, Tools, Useful links, Repair.
+
 ## 4.9.0 “Sparky” — 01/01/2027
 
 - Icon next to the clock: the information card can be pinned. It then stays displayed, can be moved with the mouse and returns to its place the next time the tool opens. Right-click the card to move it back near the clock or open the tool.
