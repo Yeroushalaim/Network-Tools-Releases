@@ -4,6 +4,13 @@
 
 Contacto: admin-network-tools@alejandro-nicolas.fr
 
+## 4.10.0 «Sparky» — 02/01/2027
+
+- Opciones › Actualizaciones: un solo bloque para la herramienta y sus módulos, con la hora de la última búsqueda y un solo botón, «Actualizar todo» o «Reiniciar ahora». Una sola opción, «Instalar las actualizaciones automáticamente», sustituye a las dos anteriores; la herramienta siempre pide su acuerdo antes de cerrarse.
+- Icono junto al reloj: el menú del clic derecho tiene los colores de la herramienta y bordes redondeados. Nuevas entradas: analizar ahora, copiar mi IP pública, fijar la tarjeta, buscar actualizaciones, opciones.
+- Nueva categoría Opciones › Pestañas: cada página del grupo Herramientas y cada módulo se puede mostrar u ocultar. Las páginas del grupo Inicio, incluida Tráfico, se muestran siempre.
+- Grupo Herramientas en un nuevo orden: Escaneo de red, Contraseñas, Herramientas, Enlaces útiles, Reparación.
+
 ## 4.9.0 «Sparky» — 01/01/2027
 
 - Icono junto al reloj: la tarjeta de información se puede fijar. Entonces permanece visible, se mueve con el ratón y recupera su sitio la próxima vez que se abre la herramienta. Clic derecho en la tarjeta: volver a colocarla junto al reloj o abrir la herramienta.
